@@ -43,8 +43,8 @@
       "source": "manual",
       "readmeSection": "Flagship work",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-11-17",
-      "lastPortfolioUpdate": "2026-11-23",
+      "lastMeaningfulActivity": "2026-11-24",
+      "lastPortfolioUpdate": "2026-11-30",
       "technologyEvidence": {
         "FastAPI": {
           "kind": "framework",
@@ -102,6 +102,13 @@
           "date": "2026-10-28T14:09:19Z",
           "url": "https://github.com/kpdagrt22/kpdagrt22/blob/44ea5277331e2dfc3344c7611b3271405e0b431d/README.md",
           "title": "Owner-approved profile README, section \"Flagship work\""
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/strikehike-monorepo#64",
+          "date": "2026-11-23T21:10:04Z",
+          "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/64",
+          "title": "Live checks follow CSP_MODE (production now enforces the policy)"
         },
         {
           "type": "pr",
@@ -179,13 +186,6 @@
           "date": "2026-11-15T13:34:16Z",
           "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/53",
           "title": "B3: TBT cuts, orrery poster setting, CSP reports, deps-watch"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/strikehike-monorepo#52",
-          "date": "2026-11-15T09:41:11Z",
-          "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/52",
-          "title": "S3 + Q1 quality stack: server snapshot, ISR home, a11y, RUM sampling, CSP switch"
         }
       ]
     },
@@ -447,8 +447,8 @@
       "source": "manual",
       "readmeSection": "Flagship work / Also built end to end",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-11-17",
-      "lastPortfolioUpdate": "2026-11-23",
+      "lastMeaningfulActivity": "2026-11-24",
+      "lastPortfolioUpdate": "2026-11-30",
       "technologyEvidence": {
         "Astro": {
           "kind": "framework",
@@ -489,6 +489,41 @@
         },
         {
           "type": "pr",
+          "ref": "private:088046cac7cd323a",
+          "date": "2026-11-24T14:40:16Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:67bf4fbe4ea90946",
+          "date": "2026-11-24T13:37:22Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:869b689be33e79c1",
+          "date": "2026-11-24T13:25:47Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:f9afb7f1de2e27e7",
+          "date": "2026-11-24T12:54:52Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:f16a8e9302f7c456",
+          "date": "2026-11-24T12:39:48Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:8320ae5444780642",
+          "date": "2026-11-24T10:34:03Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:f59762e0a2b1f074",
+          "date": "2026-11-24T09:40:19Z"
+        },
+        {
+          "type": "pr",
           "ref": "private:71e55ebdbd680a63",
           "date": "2026-11-17T17:38:27Z"
         },
@@ -511,41 +546,6 @@
           "type": "pr",
           "ref": "private:b777060af2d94036",
           "date": "2026-11-16T18:06:52Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:58caffc2581ca0e3",
-          "date": "2026-11-16T15:08:46Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:c7e242daf979925a",
-          "date": "2026-11-16T14:49:42Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:d4507d4491ec7f73",
-          "date": "2026-11-16T12:46:56Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:67c186c0487db485",
-          "date": "2026-11-16T12:37:48Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:8f3090b43d63916a",
-          "date": "2026-11-16T12:12:20Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:b554596900e5f47a",
-          "date": "2026-11-16T10:15:20Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:6ea753487c0d1709",
-          "date": "2026-11-16T10:06:10Z"
         }
       ]
     },
