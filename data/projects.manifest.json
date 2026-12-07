@@ -43,8 +43,8 @@
       "source": "manual",
       "readmeSection": "Flagship work",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-11-24",
-      "lastPortfolioUpdate": "2026-11-30",
+      "lastMeaningfulActivity": "2026-12-05",
+      "lastPortfolioUpdate": "2026-12-07",
       "technologyEvidence": {
         "FastAPI": {
           "kind": "framework",
@@ -102,6 +102,20 @@
           "date": "2026-10-28T14:09:19Z",
           "url": "https://github.com/kpdagrt22/kpdagrt22/blob/44ea5277331e2dfc3344c7611b3271405e0b431d/README.md",
           "title": "Owner-approved profile README, section \"Flagship work\""
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/strikehike-monorepo#66",
+          "date": "2026-12-05T07:50:40Z",
+          "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/66",
+          "title": "Roundup: approve 2026-W50 (owner standing approval)"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/strikehike-monorepo#65",
+          "date": "2026-12-04T08:00:50Z",
+          "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/65",
+          "title": "Roundup: approve 2026-W49 (owner pre-approved)"
         },
         {
           "type": "pr",
@@ -172,20 +186,6 @@
           "date": "2026-11-15T18:27:09Z",
           "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/55",
           "title": "B5 (part 1): perf retry, pipeline health, weekly crawl, live deploy verification"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/strikehike-monorepo#54",
-          "date": "2026-11-15T16:27:57Z",
-          "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/54",
-          "title": "B4: orrery poster default, perf CI, fresh-watch, runtime backups, launch crawl, TBT-3, reflow"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/strikehike-monorepo#53",
-          "date": "2026-11-15T13:34:16Z",
-          "url": "https://github.com/kpdagrt22/strikehike-monorepo/pull/53",
-          "title": "B3: TBT cuts, orrery poster setting, CSP reports, deps-watch"
         }
       ]
     },
@@ -447,8 +447,8 @@
       "source": "manual",
       "readmeSection": "Flagship work / Also built end to end",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-11-24",
-      "lastPortfolioUpdate": "2026-11-30",
+      "lastMeaningfulActivity": "2026-12-05",
+      "lastPortfolioUpdate": "2026-12-07",
       "technologyEvidence": {
         "Astro": {
           "kind": "framework",
@@ -489,63 +489,63 @@
         },
         {
           "type": "pr",
+          "ref": "private:4359d441157e7556",
+          "date": "2026-12-05T11:11:03Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:dd1a85554e205f80",
+          "date": "2026-12-05T09:21:02Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:ebf1d32d75d89062",
+          "date": "2026-12-05T08:36:56Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:30486472822651a2",
+          "date": "2026-12-05T08:11:11Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:d0c0e25d8c7c3e19",
+          "date": "2026-12-04T15:37:20Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:d6c30e3cdb34ce04",
+          "date": "2026-12-04T15:09:52Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:d5a6f68e47592363",
+          "date": "2026-12-04T14:42:46Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:f0edc4ce2500bf82",
+          "date": "2026-12-04T14:21:08Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:1c61d6eb2900de81",
+          "date": "2026-12-04T13:19:35Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:c898ef71962c6d70",
+          "date": "2026-12-04T10:51:50Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:bf88f08fea2a82ea",
+          "date": "2026-12-04T08:08:44Z"
+        },
+        {
+          "type": "pr",
           "ref": "private:088046cac7cd323a",
           "date": "2026-11-24T14:40:16Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:67bf4fbe4ea90946",
-          "date": "2026-11-24T13:37:22Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:869b689be33e79c1",
-          "date": "2026-11-24T13:25:47Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:f9afb7f1de2e27e7",
-          "date": "2026-11-24T12:54:52Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:f16a8e9302f7c456",
-          "date": "2026-11-24T12:39:48Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:8320ae5444780642",
-          "date": "2026-11-24T10:34:03Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:f59762e0a2b1f074",
-          "date": "2026-11-24T09:40:19Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:71e55ebdbd680a63",
-          "date": "2026-11-17T17:38:27Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:1296f69aabc25682",
-          "date": "2026-11-17T14:36:14Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:2a0707870c38247f",
-          "date": "2026-11-16T22:32:35Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:8beaf0dd8b7071ff",
-          "date": "2026-11-16T22:11:27Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:b777060af2d94036",
-          "date": "2026-11-16T18:06:52Z"
         }
       ]
     },
