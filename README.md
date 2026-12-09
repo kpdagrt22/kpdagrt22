@@ -78,6 +78,12 @@ I built and run every layer: domain and DNS, an AWS Lightsail server, Docker Com
 - **Frontend:** Next.js 16, React 19, Tailwind CSS 4, three.js through React Three Fiber.
 - **Backend:** FastAPI with Swiss Ephemeris (pyswisseph), pandas and PyArrow, and scikit-learn; a SQLite store of 159 dated historical events and a Parquet artifact of macro and market series (FRED, plus daily S&P 500 and Nifty 50 history), built by an ingestion job and committed with the code.
 - **Delivery:** Docker Compose (backend, frontend, Caddy) with health checks and log rotation; GitHub Actions deploys over SSH once the tests pass, then probes health, TLS and the API.
+- **Since November 2026:**
+  - A weekly roundup that a scheduled job drafts and I approve before it publishes, with an append-only ledger of what went out ([#48](https://github.com/kpdagrt22/strikehike-monorepo/pull/48), [#42](https://github.com/kpdagrt22/strikehike-monorepo/pull/42)).
+  - A weekly email digest with double opt-in ([#41](https://github.com/kpdagrt22/strikehike-monorepo/pull/41)).
+  - A Content-Security-Policy enforced in production since 24 Nov 2026 ([#64](https://github.com/kpdagrt22/strikehike-monorepo/pull/64)).
+  - A restore drill ([#56](https://github.com/kpdagrt22/strikehike-monorepo/pull/56)).
+  - When the backend fails, a page serves its last good copy, or a 503 with Retry-After if there isn't one, instead of a 404 ([#61](https://github.com/kpdagrt22/strikehike-monorepo/pull/61)).
 - **History:** the first version, an options-analytics build, ran on Azure App Service in April and May 2026 and then on Docker Compose on AWS Lightsail. The current engine replaced it on 25 Oct 2026. An earlier research build reported a 97.67% "crash accuracy"; a model that always answers "no crash" scores the same, so I'm withdrawing the number.
 
 </details>
@@ -171,6 +177,14 @@ Material moves from request through two approvals, purchase order, receipt and i
 **[thisiskp.in](https://thisiskp.in)**&nbsp;·&nbsp;my portfolio and case-study site<br>
 Astro on AWS Lightsail behind Caddy, deployed by GitHub Actions with a live check after each release. Claims are tracked in a claims register, and the deploy's launch check fails while any page still carries an unconfirmed-fact marker.
 
+Since November 2026 it also has [the Hangar](https://thisiskp.in/hangar), a three.js walk-through of my work set in an aircraft maintenance bay, with a cat that walks between the stations.
+- A loading screen compiles and warms everything before the visitor enters.
+- The room then runs at an even 60 fps on desktop, and 30 on low-memory phones.
+- It draws nothing while the tab is hidden, the room is off screen or the visitor has been idle for a minute.
+- Every deploy first runs the Hangar's size budgets and a software-GPU smoke test.
+
+[How it's built](https://thisiskp.in/notes/how-the-hangar-is-built).
+
 ## Case studies
 
 Each one separates what I built from what the team built, and says what its numbers don't prove.
@@ -233,7 +247,26 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 
 The four prototypes are from June 2026: I specified, directed and reviewed them, and they have never been deployed.
 
-**Upstream:** a documentation fix merged into Kubernetes, [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729) (cloud-provider, October 2026).
+### Upstream contributions
+
+**Merged**
+- [ggml-org/llama.cpp#34095](https://github.com/ggml-org/llama.cpp/pull/34095): gguf-py can copy empty arrays (December 2026).
+- [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
+
+**In review** <sub>(opened 8–9 Dec 2026; listed until each is merged or closed)</sub>
+- **Prometheus:**
+  - [prometheus#20786](https://github.com/prometheus/prometheus/pull/20786): reject a zero `remote_timeout`.
+  - [client_golang#2277](https://github.com/prometheus/client_golang/pull/2277): decode API errors sent with any status code.
+  - [node_exporter#3946](https://github.com/prometheus/node_exporter/pull/3946): hwmon power-meter accuracy parsing and scaling.
+  - [mysqld_exporter#1137](https://github.com/prometheus/mysqld_exporter/pull/1137): `/-/reload` returns 500 when the reload fails.
+  - [statsd_exporter#781](https://github.com/prometheus/statsd_exporter/pull/781): the relay keeps relaying after a failed send.
+  - [snmp_exporter#1747](https://github.com/prometheus/snmp_exporter/pull/1747): reject a non-hex `snmp_engineid` with 400.
+  - [helm-charts#7711](https://github.com/prometheus-community/helm-charts/pull/7711): kube-prometheus-stack uses the distroless Alertmanager image by default.
+- **Argo CD:** [argo-cd#31606](https://github.com/argoproj/argo-cd/pull/31606): trim spaces around `exec.shells` and `resource.customLabels` entries.
+- **Supabase:**
+  - [supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
+  - [supabase#54855](https://github.com/supabase/supabase/pull/54855): fix the `onAuthStateChange` destructuring in the custom-claims guide.
+- **Kubernetes:** [website#60449](https://github.com/kubernetes/website/pull/60449): container GC settings are kubelet flags, not config fields.
 
 <details>
 <summary>Learning projects</summary>
