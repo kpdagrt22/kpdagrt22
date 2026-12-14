@@ -447,8 +447,8 @@
       "source": "manual",
       "readmeSection": "Flagship work / Also built end to end",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-12-05",
-      "lastPortfolioUpdate": "2026-12-07",
+      "lastMeaningfulActivity": "2026-12-10",
+      "lastPortfolioUpdate": "2026-12-15",
       "technologyEvidence": {
         "Astro": {
           "kind": "framework",
@@ -489,6 +489,51 @@
         },
         {
           "type": "pr",
+          "ref": "private:c90dc6d11bcf61fc",
+          "date": "2026-12-10T13:11:31Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:35c1776cc3cd90c5",
+          "date": "2026-12-10T10:10:24Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:0d421485bdada116",
+          "date": "2026-12-09T19:17:26Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:be07d3112cff6448",
+          "date": "2026-12-09T18:55:44Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:c0a2ccb765f7397d",
+          "date": "2026-12-09T12:22:15Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:7963b541af1b6c31",
+          "date": "2026-12-09T05:39:37Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:aa5c206fe6151276",
+          "date": "2026-12-08T17:03:35Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:0ca14f3f806c84f7",
+          "date": "2026-12-08T13:30:48Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:ff7a0ce945872f72",
+          "date": "2026-12-08T11:59:30Z"
+        },
+        {
+          "type": "pr",
           "ref": "private:4359d441157e7556",
           "date": "2026-12-05T11:11:03Z"
         },
@@ -501,51 +546,6 @@
           "type": "pr",
           "ref": "private:ebf1d32d75d89062",
           "date": "2026-12-05T08:36:56Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:30486472822651a2",
-          "date": "2026-12-05T08:11:11Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:d0c0e25d8c7c3e19",
-          "date": "2026-12-04T15:37:20Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:d6c30e3cdb34ce04",
-          "date": "2026-12-04T15:09:52Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:d5a6f68e47592363",
-          "date": "2026-12-04T14:42:46Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:f0edc4ce2500bf82",
-          "date": "2026-12-04T14:21:08Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:1c61d6eb2900de81",
-          "date": "2026-12-04T13:19:35Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:c898ef71962c6d70",
-          "date": "2026-12-04T10:51:50Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:bf88f08fea2a82ea",
-          "date": "2026-12-04T08:08:44Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:088046cac7cd323a",
-          "date": "2026-11-24T14:40:16Z"
         }
       ]
     },
@@ -1363,6 +1363,73 @@
           "type": "commit",
           "ref": "private:1ca816f5e99062f6",
           "date": "2026-11-06T05:54:22Z"
+        }
+      ]
+    },
+    {
+      "id": "upstream-ggml-org-llama-cpp",
+      "name": "ggml-org/llama.cpp",
+      "shortDescription": "Merged pull requests to an upstream repository.",
+      "detailedDescription": null,
+      "category": "upstream",
+      "role": "contributor",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [],
+      "repo": "ggml-org/llama.cpp",
+      "repoUrl": "https://github.com/ggml-org/llama.cpp",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-15",
+      "lastMeaningfulActivity": "2026-12-08",
+      "lastPortfolioUpdate": "2026-12-15",
+      "technologyEvidence": {},
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "ggml-org/llama.cpp#34095",
+          "date": "2026-12-08T15:46:14Z",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34095",
+          "title": "gguf-py : allow copying empty arrays"
+        }
+      ]
+    },
+    {
+      "id": "upstream-prometheus-community-helm-charts",
+      "name": "prometheus-community/helm-charts",
+      "shortDescription": "Merged pull requests to an upstream repository.",
+      "detailedDescription": null,
+      "category": "upstream",
+      "role": "contributor",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [],
+      "repo": "prometheus-community/helm-charts",
+      "repoUrl": "https://github.com/prometheus-community/helm-charts",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-15",
+      "lastMeaningfulActivity": "2026-12-11",
+      "lastPortfolioUpdate": "2026-12-15",
+      "technologyEvidence": {},
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7725",
+          "date": "2026-12-11T16:11:25Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7725",
+          "title": "[kube-prometheus-stack] Render kubeDns dnsmasqRelabelings with tpl"
+        },
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7711",
+          "date": "2026-12-11T07:26:47Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7711",
+          "title": "[kube-prometheus-stack] Use the distroless Alertmanager image by default"
         }
       ]
     }
