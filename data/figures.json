@@ -38,8 +38,8 @@
     },
     {
       "id": "upstream-merged-prs",
-      "value": 4,
-      "display": "4",
+      "value": 5,
+      "display": "5",
       "label": "merged upstream pull requests",
       "measuredAt": "2026-12-15",
       "method": "GitHub search: merged PRs authored by kpdagrt22 in repositories outside kpdagrt22 and outside the organisations KP works for",
@@ -49,8 +49,8 @@
     },
     {
       "id": "upstream-open-prs",
-      "value": 14,
-      "display": "14",
+      "value": 16,
+      "display": "16",
       "label": "upstream pull requests in review",
       "measuredAt": "2026-12-15",
       "method": "Open upstream PRs opened 8-15 Dec 2026, listed on the page; two older open PRs from October 2026 are not listed",

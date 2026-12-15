@@ -197,20 +197,21 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 
 ### Upstream contributions
 
-**4** merged · **14** in review · eight projects (Prometheus, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik) <sub>(status checked 15 Dec 2026)</sub>
+**5** merged · **16** in review · ten projects (Prometheus, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik, Grafana Loki, pandas) <sub>(status checked 15 Dec 2026)</sub>
 
 **Merged**
+- [prometheus/prometheus#20786](https://github.com/prometheus/prometheus/pull/20786): reject a zero `remote_timeout` in remote write and remote read, which `promtool check config` used to pass while every request failed (December 2026).
 - [prometheus-community/helm-charts#7725](https://github.com/prometheus-community/helm-charts/pull/7725): kube-prometheus-stack renders the kube-dns `dnsmasqRelabelings` with `tpl`, like every other relabeling value (December 2026).
 - [prometheus-community/helm-charts#7711](https://github.com/prometheus-community/helm-charts/pull/7711): kube-prometheus-stack uses the distroless Alertmanager image by default (December 2026).
 - [ggml-org/llama.cpp#34095](https://github.com/ggml-org/llama.cpp/pull/34095): gguf-py can copy empty arrays (December 2026).
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
 <details>
-<summary><b>14 in review</b> <sub>(opened 8–15 Dec 2026; listed until each is merged or closed)</sub></summary>
+<summary><b>16 in review</b> <sub>(opened 8–15 Dec 2026; listed until each is merged or closed)</sub></summary>
 <br>
 
 - **Prometheus:**
-  - [prometheus#20786](https://github.com/prometheus/prometheus/pull/20786): reject a zero `remote_timeout`.
+  - [prometheus#20871](https://github.com/prometheus/prometheus/pull/20871): reject a zero Alertmanager `timeout`, the follow-up to #20786.
   - [client_golang#2277](https://github.com/prometheus/client_golang/pull/2277): decode API errors sent with any status code.
   - [node_exporter#3946](https://github.com/prometheus/node_exporter/pull/3946): hwmon power-meter accuracy parsing and scaling.
   - [mysqld_exporter#1137](https://github.com/prometheus/mysqld_exporter/pull/1137): `/-/reload` returns 500 when the reload fails.
@@ -225,6 +226,8 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 - **Deno:** [denoland/deno#37324](https://github.com/denoland/deno/pull/37324): Node-compatible zstd decompression decodes every frame, not only the first.
 - **containerd:** [containerd/containerd#14778](https://github.com/containerd/containerd/pull/14778): `ctr pull --local` honours `--max-concurrent-downloads`.
 - **Traefik:** [traefik/traefik#14545](https://github.com/traefik/traefik/pull/14545): the OpenTelemetry last-config-reload-success gauge uses the `s` unit.
+- **Grafana Loki:** [grafana/loki#27184](https://github.com/grafana/loki/pull/27184): LogQL accepts `offset` as a label name, as in `unwrap offset`.
+- **pandas:** [pandas-dev/pandas#73089](https://github.com/pandas-dev/pandas/pull/73089): `json_normalize` no longer raises `TypeError` on a null partway along `record_path`.
 
 </details>
 
@@ -313,9 +316,9 @@ Based in Faridabad, Delhi NCR, India. Open to remote, hybrid and on-site roles, 
 From git, the GitHub API and CI logs, read-only: the headline numbers, contributions and upstream counts on 15 Dec 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
 
 - **5,644 commits:** default-branch commits in every repository I own or belong to, 15 Dec 2025 – 15 Dec 2026, across 37 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-15T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
-- **2,405 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including the four merged upstream ones.
+- **2,405 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including merged upstream ones.
 - **10,234 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API.
-- **Upstream, 4 merged and 14 in review:** pull requests I authored outside my own account and the organisations I work for. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"`. In review: the 14 I opened from 8 to 15 Dec 2026 that are still open; two older open pull requests from October 2026 are not listed.
+- **Upstream, 5 merged and 16 in review:** pull requests I authored outside my own account and the organisations I work for. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"`. In review: the 16 I opened from 8 to 15 Dec 2026 that are still open; two older open pull requests from October 2026 are not listed.
 - **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp. The root commit of each (`git rev-list --max-parents=0`) is mine, and each has a successful production deployment and answered on its live address on 15 Dec 2026.
 - **53% of commits change a test:** 2,119 of my 3,985 non-merge commits on the default branch across 20 product repositories touch a test file, all history (BadaBhai counted from 26 Jun 2026): `git log --no-merges --name-only`, with test paths such as `tests/`, `__tests__/`, `spec/`, `e2e/`, `*.test.*`, `*.spec.*`, `test_*.py` and `*_test.go`.
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, with `git ls-tree` and `git grep`: route registrations, routed page modules, timestamped SQL migrations; test totals from CI on `main` that day.
