@@ -130,9 +130,9 @@ On all four I am owner, lead and architect (BadaBhai with a team of three; the S
 - **Material control for a commercial-interiors contractor**&nbsp;·&nbsp;client-owned, internal (Sep–Oct 2026): request, two approvals, purchase order, receipt and issue, with issue stopped when issued and applied drift more than 10% apart; an offline-first PWA for site supervisors. 99 of its 100 commits are mine; usage isn't measured yet.
 - **[thisiskp.in](https://thisiskp.in)**&nbsp;·&nbsp;my portfolio: Astro on Lightsail behind Caddy, with a claims register and a deploy that fails while any page carries an unconfirmed fact, plus [the Hangar](https://thisiskp.in/hangar), a three.js walk-through of my work in an aircraft maintenance bay ([how it's built](https://thisiskp.in/notes/how-the-hangar-is-built)).
 
-## Case studies
-
-<sub>Each separates what I built from what the team built, and says what its numbers don't prove.</sub>
+<details>
+<summary><b>Case studies</b>: five write-ups on thisiskp.in, each separating what I built from what the team built</summary>
+<br>
 
 - [**Doors, not keys**](https://thisiskp.in/work/ai-read-only-access): read-only AI access to live data, with no database credential.
 - [**An AI trace store that treats its own data as dirty**](https://thisiskp.in/work/ai-trace-store): encrypted, erasable per worker, audited before decryption.
@@ -140,7 +140,13 @@ On all four I am owner, lead and architect (BadaBhai with a team of three; the S
 - [**Multi-tenancy without a migration**](https://thisiskp.in/work/tenancy-without-a-migration): fifteen tables re-scoped with no new column and no backfill.
 - [**Four SaaS prototypes for local service businesses**](https://thisiskp.in/work/agent-built-saas-prototypes): each degrades gracefully when an integration is missing.
 
-## How I work
+Each one also says what its numbers don't prove.
+
+</details>
+
+<details>
+<summary><b>How I work</b>: four rules I hold myself to</summary>
+<br>
 
 - **Write the decision down,** so the next engineer can disagree with something specific.
 - **Prefer a constraint in the database to a rule in a code review.**
@@ -148,6 +154,8 @@ On all four I am owner, lead and architect (BadaBhai with a team of three; the S
 - **Use AI agents, and say so.** Every change goes through my tests, CI gates and review.
 
 Aviation taught me that an inspection only counts if it could have found the fault. None of the AI systems I build are safety-certified, and I don't claim they are.
+
+</details>
 
 ## Stack
 
