@@ -249,7 +249,7 @@ The four prototypes are from June 2026: I specified, directed and reviewed them,
 
 ### Upstream contributions
 
-**4** merged · **12** in review · six projects (Prometheus, Kubernetes, llama.cpp, Argo CD, Supabase, Deno) <sub>(status checked 15 Dec 2026)</sub>
+**4** merged · **14** in review · eight projects (Prometheus, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik) <sub>(status checked 15 Dec 2026)</sub>
 
 **Merged**
 - [prometheus-community/helm-charts#7725](https://github.com/prometheus-community/helm-charts/pull/7725): kube-prometheus-stack renders the kube-dns `dnsmasqRelabelings` with `tpl`, like every other relabeling value (December 2026).
@@ -257,7 +257,7 @@ The four prototypes are from June 2026: I specified, directed and reviewed them,
 - [ggml-org/llama.cpp#34095](https://github.com/ggml-org/llama.cpp/pull/34095): gguf-py can copy empty arrays (December 2026).
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
-**In review** <sub>(opened 8–9 Dec 2026; listed until each is merged or closed)</sub>
+**In review** <sub>(opened 8–15 Dec 2026; listed until each is merged or closed)</sub>
 - **Prometheus:**
   - [prometheus#20786](https://github.com/prometheus/prometheus/pull/20786): reject a zero `remote_timeout`.
   - [client_golang#2277](https://github.com/prometheus/client_golang/pull/2277): decode API errors sent with any status code.
@@ -272,6 +272,8 @@ The four prototypes are from June 2026: I specified, directed and reviewed them,
 - **Kubernetes:** [kubernetes/website#60449](https://github.com/kubernetes/website/pull/60449): container GC settings are kubelet flags, not config fields.
 - **llama.cpp:** [ggml-org/llama.cpp#34199](https://github.com/ggml-org/llama.cpp/pull/34199): mtmd writes the video buffer to ffmpeg in 16 MiB chunks (a single write of 4 GiB or more fails on Windows).
 - **Deno:** [denoland/deno#37324](https://github.com/denoland/deno/pull/37324): Node-compatible zstd decompression decodes every frame, not only the first.
+- **containerd:** [containerd/containerd#14778](https://github.com/containerd/containerd/pull/14778): `ctr pull --local` honours `--max-concurrent-downloads`.
+- **Traefik:** [traefik/traefik#14545](https://github.com/traefik/traefik/pull/14545): the OpenTelemetry last-config-reload-success gauge uses the `s` unit.
 
 <details>
 <summary>Learning projects</summary>
@@ -380,7 +382,7 @@ Measured from git, the GitHub API and CI logs, read-only: commits, pull requests
 - **5,644 commits:** commits on the default branch of every repository I own or belong to, from 15 Dec 2025 to 15 Dec 2026, across 37 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-15T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus the commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
 - **2,405 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, across all repositories; four of them are the merged upstream pull requests listed under Upstream contributions. Re-measured 15 Dec 2026.
 - **10,234 contributions in the last year:** the number GitHub shows on the profile, from its contribution graph, which counts contributions to private repositories without showing them: `gh api graphql -f query='query { user(login: "kpdagrt22") { contributionsCollection { contributionCalendar { totalContributions } } } }'`. Measured 15 Dec 2026.
-- **4 merged upstream pull requests, 12 in review:** pull requests I authored in repositories outside my own account and the organisations I work for. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"`, all four listed under Upstream contributions. In review: the 12 I opened on 8–9 Dec 2026 that are still open; two older open pull requests from October 2026 are not listed. Status checked 15 Dec 2026.
+- **4 merged upstream pull requests, 14 in review:** pull requests I authored in repositories outside my own account and the organisations I work for. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"`, all four listed under Upstream contributions. In review: the 14 I opened from 8 to 15 Dec 2026 that are still open; two older open pull requests from October 2026 are not listed. Status checked 15 Dec 2026.
 - **5 deployed systems whose first commit is mine:** the first commit on the default branch of BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp is mine, and all five are deployed.
 - **47% of commits change a test:** 1,117 of my 2,397 non-merge commits across 20 product repositories touch a test file (BadaBhai counted from 26 Jun 2026).
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, read with `git ls-tree` and `git grep`. API routes are the `router.get/post/put/patch/delete` registrations, screens are the page modules routed in the frontend's `App.tsx`, migrations are the timestamped SQL files, and the current test totals come from the CI runs on `main` on 15 Nov 2026.

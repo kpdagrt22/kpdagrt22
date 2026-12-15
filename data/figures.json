@@ -49,11 +49,11 @@
     },
     {
       "id": "upstream-open-prs",
-      "value": 12,
-      "display": "12",
+      "value": 14,
+      "display": "14",
       "label": "upstream pull requests in review",
       "measuredAt": "2026-12-15",
-      "method": "Open upstream PRs opened 8-9 Dec 2026, listed on the page; two older open PRs from October 2026 are not listed",
+      "method": "Open upstream PRs opened 8-15 Dec 2026, listed on the page; two older open PRs from October 2026 are not listed",
       "scope": "GitHub",
       "claim": "C232",
       "cadence": "manual"
