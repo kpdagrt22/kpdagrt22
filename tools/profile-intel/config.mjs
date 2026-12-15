@@ -48,6 +48,8 @@ export const CONFIG = Object.freeze({
 
   // Rendering
   latestMaxEntries: 6,
+  // The README shows fewer than the site's data file, to keep the profile short.
+  readmeLatestMaxEntries: 4,
   activeWindowDays: 90,
   latestExcludeCategories: ['learning', 'case-study'],
   summaryMaxChars: 200,

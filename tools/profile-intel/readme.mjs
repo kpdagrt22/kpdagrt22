@@ -31,11 +31,11 @@ function mdLink(text, url) {
 const SEP = '&nbsp;·&nbsp;';
 
 export function renderRecent(manifest, cfg = CONFIG) {
-  const entries = recentEntries(manifest, cfg);
+  const entries = recentEntries(manifest, cfg, { limit: cfg.readmeLatestMaxEntries ?? cfg.latestMaxEntries });
   const lines = [
     '## Latest engineering work',
     '',
-    '<sub>Meaningful changes from my GitHub activity, refreshed weekly by an automated job that filters out noise (bots, merges, formatting, lockfiles, small docs edits, reverts). Public work links to its commit or pull request; private repositories are named without links or code.</sub>',
+    '<sub>Refreshed weekly from my GitHub activity by an automated job that filters out noise (bots, merges, formatting, lockfiles, small docs edits, reverts). Private repositories are named, never linked.</sub>',
     '',
   ];
   if (entries.length === 0) {

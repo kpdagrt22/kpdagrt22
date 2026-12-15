@@ -83,3 +83,21 @@ test('the real profile README: applying blocks changes no byte outside them', ()
   // The owner's own contact details live outside the blocks and are not "generated".
   assert.ok(!generatedBlocks(out.text).includes('mailto:'));
 });
+
+test('the README lists at most readmeLatestMaxEntries entries, the data file keeps latestMaxEntries', async () => {
+  const { CONFIG } = await import('../config.mjs');
+  const { recentEntries } = await import('../selection.mjs');
+  const entries = [1, 2, 3, 4, 5, 6].map((n) =>
+    manualEntry({
+      id: `demo-${n}`,
+      name: `Demo ${n}`,
+      lastMeaningfulActivity: `2026-11-0${n}`,
+      evidence: [{ type: 'pr', ref: `kpdagrt22/demo${n}#1`, date: `2026-11-0${n}T08:00:00Z`, url: `https://github.com/kpdagrt22/demo${n}/pull/1`, title: `feat: thing ${n}` }],
+    }),
+  );
+  const m = manifest(entries);
+  const cfg = { ...CONFIG, latestMaxEntries: 5, readmeLatestMaxEntries: 2 };
+  const shown = renderRecent(m, cfg).split('\n').filter((l) => l.startsWith('- **'));
+  assert.equal(shown.length, 2);
+  assert.equal(recentEntries(m, cfg).length, 5);
+});
