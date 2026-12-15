@@ -63,7 +63,7 @@
       "value": 5,
       "display": "5",
       "label": "deployed systems whose first commit is mine",
-      "measuredAt": "2026-11-15",
+      "measuredAt": "2026-12-15",
       "method": "Root commit and deployment check; manifest_extension not counted until launched",
       "scope": "GitHub",
       "claim": "C203",

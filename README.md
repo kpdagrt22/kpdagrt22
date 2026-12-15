@@ -17,7 +17,7 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
-  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API. Measured 15 December 2026: 5,644 commits to main branches in the last 12 months across 37 repositories; 2,405 merged pull requests authored, across all repositories. Measured 15 November 2026: 5 deployed systems whose first commit is mine; 47% of my commits also change a test file.">
+  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API, measured 15 December 2026: 5,644 commits to main branches in the last 12 months across 37 repositories; 2,405 merged pull requests authored, across all repositories; 5 deployed systems whose first commit is mine; 53% of my commits also change a test file.">
 </picture>
 
 <sub>Method and commands at the end of the page.</sub>
@@ -310,14 +310,14 @@ Based in Faridabad, Delhi NCR, India. Open to remote, hybrid and on-site roles, 
 <summary><sub>How the numbers on this page were measured</sub></summary>
 <br>
 
-From git, the GitHub API and CI logs, read-only: commits, pull requests, contributions and upstream counts on 15 Dec 2026; the test share and first commits on 15 Nov 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
+From git, the GitHub API and CI logs, read-only: the headline numbers, contributions and upstream counts on 15 Dec 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
 
 - **5,644 commits:** default-branch commits in every repository I own or belong to, 15 Dec 2025 – 15 Dec 2026, across 37 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-15T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
 - **2,405 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including the four merged upstream ones.
 - **10,234 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API.
 - **Upstream, 4 merged and 14 in review:** pull requests I authored outside my own account and the organisations I work for. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"`. In review: the 14 I opened from 8 to 15 Dec 2026 that are still open; two older open pull requests from October 2026 are not listed.
-- **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp, all deployed.
-- **47% of commits change a test:** 1,117 of my 2,397 non-merge commits across 20 product repositories touch a test file (BadaBhai counted from 26 Jun 2026).
+- **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp. The root commit of each (`git rev-list --max-parents=0`) is mine, and each has a successful production deployment and answered on its live address on 15 Dec 2026.
+- **53% of commits change a test:** 2,119 of my 3,985 non-merge commits on the default branch across 20 product repositories touch a test file, all history (BadaBhai counted from 26 Jun 2026): `git log --no-merges --name-only`, with test paths such as `tests/`, `__tests__/`, `spec/`, `e2e/`, `*.test.*`, `*.spec.*`, `test_*.py` and `*_test.go`.
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, with `git ls-tree` and `git grep`: route registrations, routed page modules, timestamped SQL migrations; test totals from CI on `main` that day.
 - **Per-project figures** (commit and pull-request shares, migration commits, deployment records, test counts, connector tool counts) come from the same sources and each connector's tool registry, dated where they appear.
 
