@@ -17,14 +17,14 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
-  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API on 15 November 2026: 5 deployed systems whose first commit is mine; 47% of my commits also change a test file; 3,530 commits to main branches in the last 12 months across 37 repositories; 1,318 merged pull requests authored, across all repositories.">
+  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API. Measured 15 December 2026: 5,644 commits to main branches in the last 12 months across 37 repositories; 2,405 merged pull requests authored, across all repositories. Measured 15 November 2026: 5 deployed systems whose first commit is mine; 47% of my commits also change a test file.">
 </picture>
 
 <sub>Method and commands at the end of the page.</sub>
 
 <!-- profile-intel:figures:start -->
 **Live figures** <sub>(measured 15 Dec 2026)</sub><br>
-**3,530** commits in 12 months · **1,318** merged pull requests · **5** deployed systems whose first commit is mine
+**5,644** commits in 12 months · **2,405** merged pull requests · **10,234** GitHub contributions in the last year · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
 - **Four platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the RVM CAD Job Portal (live), the RVM CAD Scheduler (live, internal) and Team RVM (backend live, pilot next).
@@ -249,7 +249,11 @@ The four prototypes are from June 2026: I specified, directed and reviewed them,
 
 ### Upstream contributions
 
+**4** merged · **12** in review · six projects (Prometheus, Kubernetes, llama.cpp, Argo CD, Supabase, Deno) <sub>(status checked 15 Dec 2026)</sub>
+
 **Merged**
+- [prometheus-community/helm-charts#7725](https://github.com/prometheus-community/helm-charts/pull/7725): kube-prometheus-stack renders the kube-dns `dnsmasqRelabelings` with `tpl`, like every other relabeling value (December 2026).
+- [prometheus-community/helm-charts#7711](https://github.com/prometheus-community/helm-charts/pull/7711): kube-prometheus-stack uses the distroless Alertmanager image by default (December 2026).
 - [ggml-org/llama.cpp#34095](https://github.com/ggml-org/llama.cpp/pull/34095): gguf-py can copy empty arrays (December 2026).
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
@@ -261,12 +265,13 @@ The four prototypes are from June 2026: I specified, directed and reviewed them,
   - [mysqld_exporter#1137](https://github.com/prometheus/mysqld_exporter/pull/1137): `/-/reload` returns 500 when the reload fails.
   - [statsd_exporter#781](https://github.com/prometheus/statsd_exporter/pull/781): the relay keeps relaying after a failed send.
   - [snmp_exporter#1747](https://github.com/prometheus/snmp_exporter/pull/1747): reject a non-hex `snmp_engineid` with 400.
-  - [helm-charts#7711](https://github.com/prometheus-community/helm-charts/pull/7711): kube-prometheus-stack uses the distroless Alertmanager image by default.
-- **Argo CD:** [argo-cd#31606](https://github.com/argoproj/argo-cd/pull/31606): trim spaces around `exec.shells` and `resource.customLabels` entries.
+- **Argo CD:** [argoproj/argo-cd#31606](https://github.com/argoproj/argo-cd/pull/31606): trim spaces around `exec.shells` and `resource.customLabels` entries.
 - **Supabase:**
-  - [supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
-  - [supabase#54855](https://github.com/supabase/supabase/pull/54855): fix the `onAuthStateChange` destructuring in the custom-claims guide.
-- **Kubernetes:** [website#60449](https://github.com/kubernetes/website/pull/60449): container GC settings are kubelet flags, not config fields.
+  - [supabase/supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
+  - [supabase/supabase#54855](https://github.com/supabase/supabase/pull/54855): fix the `onAuthStateChange` destructuring in the custom-claims guide.
+- **Kubernetes:** [kubernetes/website#60449](https://github.com/kubernetes/website/pull/60449): container GC settings are kubelet flags, not config fields.
+- **llama.cpp:** [ggml-org/llama.cpp#34199](https://github.com/ggml-org/llama.cpp/pull/34199): mtmd writes the video buffer to ffmpeg in 16 MiB chunks (a single write of 4 GiB or more fails on Windows).
+- **Deno:** [denoland/deno#37324](https://github.com/denoland/deno/pull/37324): Node-compatible zstd decompression decodes every frame, not only the first.
 
 <details>
 <summary>Learning projects</summary>
@@ -370,10 +375,12 @@ Based in Faridabad, Delhi NCR, India. Open to remote, hybrid and on-site roles, 
 <summary><sub>How the numbers on this page were measured</sub></summary>
 <br>
 
-Measured on 15 Nov 2026 from git, the GitHub API and CI logs, read-only. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
+Measured from git, the GitHub API and CI logs, read-only: commits, pull requests, contributions and upstream counts on 15 Dec 2026; the test share and first commits on 15 Nov 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
 
-- **3,530 commits:** commits on the default branch of every repository I own or belong to, from 15 Nov 2025 to 15 Nov 2026, across 37 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-11-15T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus the commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
-- **1,318 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, across all repositories; one of them is the upstream Kubernetes fix. Re-measured 15 Nov 2026.
+- **5,644 commits:** commits on the default branch of every repository I own or belong to, from 15 Dec 2025 to 15 Dec 2026, across 37 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-15T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus the commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
+- **2,405 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, across all repositories; four of them are the merged upstream pull requests listed under Upstream contributions. Re-measured 15 Dec 2026.
+- **10,234 contributions in the last year:** the number GitHub shows on the profile, from its contribution graph, which counts contributions to private repositories without showing them: `gh api graphql -f query='query { user(login: "kpdagrt22") { contributionsCollection { contributionCalendar { totalContributions } } } }'`. Measured 15 Dec 2026.
+- **4 merged upstream pull requests, 12 in review:** pull requests I authored in repositories outside my own account and the organisations I work for. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"`, all four listed under Upstream contributions. In review: the 12 I opened on 8–9 Dec 2026 that are still open; two older open pull requests from October 2026 are not listed. Status checked 15 Dec 2026.
 - **5 deployed systems whose first commit is mine:** the first commit on the default branch of BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp is mine, and all five are deployed.
 - **47% of commits change a test:** 1,117 of my 2,397 non-merge commits across 20 product repositories touch a test file (BadaBhai counted from 26 Jun 2026).
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, read with `git ls-tree` and `git grep`. API routes are the `router.get/post/put/patch/delete` registrations, screens are the page modules routed in the frontend's `App.tsx`, migrations are the timestamped SQL files, and the current test totals come from the CI runs on `main` on 15 Nov 2026.

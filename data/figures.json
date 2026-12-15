@@ -5,25 +5,58 @@
   "figures": [
     {
       "id": "commits-12m",
-      "value": 3530,
-      "display": "3,530",
+      "value": 5644,
+      "display": "5,644",
       "label": "commits in 12 months",
-      "measuredAt": "2026-11-15",
-      "method": "Default-branch commits, 15 Nov 2025 - 15 Nov 2026, every repo KP owns or belongs to; excludes automated profile-intel commits and two snapshot copies; unlinked-author aliases from FIGURES_SOURCES included",
+      "measuredAt": "2026-12-15",
+      "method": "Default-branch commits, 15 Dec 2025 - 15 Dec 2026, every repo KP owns or belongs to; excludes automated profile-intel commits and two snapshot copies; unlinked-author aliases from FIGURES_SOURCES included",
       "scope": "GitHub",
       "claim": "C201",
       "cadence": "weekly"
     },
     {
       "id": "merged-prs",
-      "value": 1318,
-      "display": "1,318",
+      "value": 2405,
+      "display": "2,405",
       "label": "merged pull requests",
-      "measuredAt": "2026-11-15",
+      "measuredAt": "2026-12-15",
       "method": "GitHub search: is:pr is:merged author:kpdagrt22",
       "scope": "GitHub",
       "claim": "C202",
       "cadence": "weekly"
+    },
+    {
+      "id": "github-contributions-12m",
+      "value": 10234,
+      "display": "10,234",
+      "label": "GitHub contributions in the last year",
+      "measuredAt": "2026-12-15",
+      "method": "GitHub contribution graph total for the last year on github.com/kpdagrt22 (contributionCalendar.totalContributions); GitHub counts private-repository contributions without showing them",
+      "scope": "GitHub",
+      "claim": "C230",
+      "cadence": "weekly"
+    },
+    {
+      "id": "upstream-merged-prs",
+      "value": 4,
+      "display": "4",
+      "label": "merged upstream pull requests",
+      "measuredAt": "2026-12-15",
+      "method": "GitHub search: merged PRs authored by kpdagrt22 in repositories outside kpdagrt22 and outside the organisations KP works for",
+      "scope": "GitHub",
+      "claim": "C231",
+      "cadence": "manual"
+    },
+    {
+      "id": "upstream-open-prs",
+      "value": 12,
+      "display": "12",
+      "label": "upstream pull requests in review",
+      "measuredAt": "2026-12-15",
+      "method": "Open upstream PRs opened 8-9 Dec 2026, listed on the page; two older open PRs from October 2026 are not listed",
+      "scope": "GitHub",
+      "claim": "C232",
+      "cadence": "manual"
     },
     {
       "id": "deployed-systems",

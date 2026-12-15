@@ -2,6 +2,7 @@
 // and never publish a bad or partial file. Pure guard functions are exported for tests.
 import { writeFile, rename } from 'node:fs/promises';
 import path from 'node:path';
+import { humanDate } from './util.mjs';
 
 export const MONOTONIC = new Set([
   'commits-12m', 'merged-prs', 'badabhai-prs-kp', 'badabhai-prs-all', 'badabhai-commits-kp',
@@ -106,23 +107,41 @@ export function serializeFigures(previous, guardResult, today) {
   return `${JSON.stringify(out, null, 2)}\n`;
 }
 
-export function renderFiguresBlock(figures, today) {
-  const get = (id) => figures.find((f) => f.id === id);
-  const bits = [];
-  for (const id of ['commits-12m', 'merged-prs', 'deployed-systems']) {
-    const f = get(id);
-    if (f) bits.push(`**${f.display}** ${f.label}`);
+/** The figures shown in the README block, in order. */
+export const README_FIGURES = ['commits-12m', 'merged-prs', 'github-contributions-12m', 'deployed-systems'];
+
+const dateOrNull = (ymd) => {
+  try {
+    return humanDate(ymd);
+  } catch {
+    return null;
   }
+};
+
+/**
+ * The README block. Dates come from the figures, never from the run: when every shown weekly
+ * figure carries the same measuredAt, the header gives that date; otherwise (one was HELD on
+ * an earlier run) the header has no date and each weekly figure carries its own. Manual
+ * figures stay undated.
+ */
+export function renderFiguresBlock(figures) {
+  const shown = README_FIGURES.map((id) => figures.find((f) => f.id === id)).filter(Boolean);
+  const weeklyDates = new Set(shown.filter((f) => f.cadence === 'weekly').map((f) => f.measuredAt));
+  const sharedDate = weeklyDates.size === 1 ? dateOrNull([...weeklyDates][0]) : null;
+  const bits = shown.map((f) => {
+    const own = !sharedDate && f.cadence === 'weekly' ? dateOrNull(f.measuredAt) : null;
+    return `**${f.display}** ${f.label}${own ? ` <sub>(${own})</sub>` : ''}`;
+  });
   return [
     '<!-- profile-intel:figures:start -->',
-    `**Live figures** <sub>(measured ${today})</sub><br>`,
+    sharedDate ? `**Live figures** <sub>(measured ${sharedDate})</sub><br>` : '**Live figures**<br>',
     bits.join(' · '),
     '<!-- profile-intel:figures:end -->',
   ].join('\n');
 }
 
-export function updateFiguresBlock(readmeText, figures, humanToday) {
-  const block = renderFiguresBlock(figures, humanToday);
+export function updateFiguresBlock(readmeText, figures) {
+  const block = renderFiguresBlock(figures);
   const re = /<!-- profile-intel:figures:start -->[\s\S]*?<!-- profile-intel:figures:end -->/;
   if (!re.test(readmeText)) return { text: readmeText, changed: false };
   const eol = readmeText.includes('\r\n') ? '\r\n' : '\n';
@@ -229,6 +248,9 @@ async function searchIssueCount(client, q, alias = 'figure') {
   }
 }
 
+export const CONTRIBUTIONS_QUERY =
+  'query { user(login: "kpdagrt22") { contributionsCollection { contributionCalendar { totalContributions } } } }';
+
 const configError = (alias) => Object.assign(new Error(`${alias}: not configured`), { configured: true });
 const isAccessError = (err) =>
   err && (err.status === 401 || err.status === 403 || err.status === 404 || /HTTP (401|403|404)/.test(String(err.message)));
@@ -272,6 +294,22 @@ export async function measureWeekly(gh, { figuresGh = null, today = '2026-11-15'
     if (pr !== null) measured['merged-prs'] = pr;
   } catch (err) {
     log(`merged-prs error: ${err.message}`);
+  }
+
+  // GitHub's contribution-graph total for the last year (owner's token). A rolling year can
+  // shrink, so this is not MONOTONIC; anything unexpected leaves it unmeasured (HELD).
+  if (typeof gh?.post !== 'function') {
+    log('github-contributions-12m: the client cannot POST; left unmeasured.');
+  } else {
+    try {
+      const res = await gh.post('/graphql', { query: CONTRIBUTIONS_QUERY });
+      const total = res?.data?.user?.contributionsCollection?.contributionCalendar?.totalContributions;
+      if (Array.isArray(res?.errors) && res.errors.length) log('github-contributions-12m: GraphQL returned errors; left unmeasured.');
+      else if (typeof total === 'number' && Number.isFinite(total)) measured['github-contributions-12m'] = total;
+      else log('github-contributions-12m: no total in the response; left unmeasured.');
+    } catch (err) {
+      log(`github-contributions-12m error: ${err.message}`);
+    }
   }
 
   try {

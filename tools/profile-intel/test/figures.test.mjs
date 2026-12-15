@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
-import { applyGuards, measureWeekly, parseSources, renderFiguresBlock, serializeFigures, updateFiguresBlock } from '../figures.mjs';
+import { applyGuards, measureWeekly, MONOTONIC, parseSources, renderFiguresBlock, serializeFigures, updateFiguresBlock } from '../figures.mjs';
 
 const email = (user) => [user, 'example.com'].join('@');
 
@@ -75,14 +75,58 @@ test('UNCONFIGURED figures keep their last value and are ignored by the one-thir
   assert.equal(json.figures[0].status, undefined);
 });
 
-test('README block renders and updates the three headline figures', () => {
-  const text = renderFiguresBlock(previous.figures, '15 Nov 2026');
-  assert.match(text, /profile-intel:figures:start/);
-  assert.match(text, /100/);
-  assert.match(text, /profile-intel:figures:end/);
-  const updated = updateFiguresBlock(`before\n${text}\nafter`, previous.figures, '16 Nov 2026');
+const headline = (dates = {}) => [
+  { id: 'commits-12m', value: 5644, display: '5,644', label: 'commits in 12 months', cadence: 'weekly', measuredAt: dates['commits-12m'] ?? '2026-12-15' },
+  { id: 'merged-prs', value: 2405, display: '2,405', label: 'merged pull requests', cadence: 'weekly', measuredAt: dates['merged-prs'] ?? '2026-12-15' },
+  { id: 'upstream-merged-prs', value: 4, display: '4', label: 'merged upstream pull requests', cadence: 'manual', measuredAt: '2026-12-15' },
+  { id: 'deployed-systems', value: 5, display: '5', label: 'deployed systems whose first commit is mine', cadence: 'manual', measuredAt: '2026-11-15' },
+  { id: 'github-contributions-12m', value: 10234, display: '10,234', label: 'GitHub contributions in the last year', cadence: 'weekly', measuredAt: dates['github-contributions-12m'] ?? '2026-12-15' },
+];
+
+test('README block shows the four headline figures in order, dated once when the weekly ones share a date', () => {
+  const text = renderFiguresBlock(headline());
+  assert.equal(
+    text,
+    [
+      '<!-- profile-intel:figures:start -->',
+      '**Live figures** <sub>(measured 15 Dec 2026)</sub><br>',
+      '**5,644** commits in 12 months · **2,405** merged pull requests · **10,234** GitHub contributions in the last year · **5** deployed systems whose first commit is mine',
+      '<!-- profile-intel:figures:end -->',
+    ].join('\n'),
+  );
+});
+
+test('README block dates each weekly figure when their dates differ, and never the manual one', () => {
+  const text = renderFiguresBlock(headline({ 'merged-prs': '2026-11-15', 'github-contributions-12m': '2026-12-08' }));
+  const [, header, line] = text.split('\n');
+  assert.equal(header, '**Live figures**<br>');
+  assert.equal(
+    line,
+    '**5,644** commits in 12 months <sub>(15 Dec 2026)</sub> · **2,405** merged pull requests <sub>(15 Nov 2026)</sub> · **10,234** GitHub contributions in the last year <sub>(8 Dec 2026)</sub> · **5** deployed systems whose first commit is mine',
+  );
+});
+
+test('a HELD weekly figure keeps its old date, so the header stops claiming the run date', () => {
+  const prev = { figures: headline({ 'commits-12m': '2026-12-08', 'merged-prs': '2026-12-08', 'github-contributions-12m': '2026-12-08' }) };
+  const r = applyGuards(prev, { 'commits-12m': 5700, 'merged-prs': 2410 }, { today: '2026-12-15' });
+  assert.equal(r.publish, true);
+  assert.equal(r.statuses.find((s) => s.id === 'github-contributions-12m').status, 'HELD');
+  const text = renderFiguresBlock(r.figures);
+  assert.doesNotMatch(text, /measured 15 Dec 2026/);
+  assert.match(text, /\*\*10,234\*\* GitHub contributions in the last year <sub>\(8 Dec 2026\)<\/sub>/);
+  assert.match(text, /\*\*5,700\*\* commits in 12 months <sub>\(15 Dec 2026\)<\/sub>/);
+});
+
+test('README block updates in place and keeps CRLF line endings', () => {
+  const old = renderFiguresBlock(headline({ 'commits-12m': '2026-11-15', 'merged-prs': '2026-11-15', 'github-contributions-12m': '2026-11-15' }));
+  const readme = `before\r\n${old.replace(/\n/g, '\r\n')}\r\nafter\r\n`;
+  const updated = updateFiguresBlock(readme, headline());
   assert.equal(updated.changed, true);
-  assert.match(updated.text, /16 Nov 2026/);
+  assert.match(updated.text, /\(measured 15 Dec 2026\)/);
+  assert.ok(!/[^\r]\n/.test(updated.text), 'a bare LF crept in');
+  assert.ok(updated.text.startsWith('before\r\n') && updated.text.endsWith('\r\nafter\r\n'));
+  assert.equal(updateFiguresBlock(updated.text, headline()).changed, false);
+  assert.equal(updateFiguresBlock('no markers here', headline()).changed, false);
 });
 
 function fakeClient(failOn) {
@@ -153,6 +197,76 @@ test('the commits method says when unlinked authors are absent', async () => {
     if (old === undefined) delete process.env.FIGURES_SOURCES;
     else process.env.FIGURES_SOURCES = old;
   }
+});
+
+async function withSources(value, fn) {
+  const old = process.env.FIGURES_SOURCES;
+  if (value === undefined) delete process.env.FIGURES_SOURCES;
+  else process.env.FIGURES_SOURCES = value;
+  try {
+    return await fn();
+  } finally {
+    if (old === undefined) delete process.env.FIGURES_SOURCES;
+    else process.env.FIGURES_SOURCES = old;
+  }
+}
+const withoutSources = (fn) => withSources(undefined, fn);
+
+test('github-contributions-12m is measured weekly through GraphQL with the owner client', async () => {
+  const posts = [];
+  const gh = {
+    ...fakeClient(),
+    async post(p, body) {
+      posts.push({ p, body });
+      return { data: { user: { contributionsCollection: { contributionCalendar: { totalContributions: 10234 } } } } };
+    },
+  };
+  const orgPosts = [];
+  const figuresGh = { ...fakeClient(), async post(p, body) { orgPosts.push(JSON.stringify(body)); return {}; } };
+  const sources = JSON.stringify({ badabhai: 'owner/repo', 'snapshot-copies': [] });
+  const r = await withSources(sources, () => measureWeekly(gh, { figuresGh, today: '2026-12-15', log: () => {} }));
+  assert.equal(r.measured['github-contributions-12m'], 10234);
+  assert.equal(r.unconfigured.has('github-contributions-12m'), false);
+  assert.equal(posts.length, 1);
+  assert.equal(posts[0].p, '/graphql');
+  assert.match(posts[0].body.query, /user\(login: "kpdagrt22"\)/);
+  assert.match(posts[0].body.query, /contributionsCollection \{ contributionCalendar \{ totalContributions \} \}/);
+  assert.ok(orgPosts.length > 0, 'the organisation client was not exercised');
+  assert.ok(!orgPosts.some((b) => b.includes('contributionsCollection')), 'the organisation client must not be used for contributions');
+});
+
+test('github-contributions-12m is left unmeasured (then HELD) on any error or a client without post', async () => {
+  const ok = { data: { user: { contributionsCollection: { contributionCalendar: { totalContributions: 1 } } } } };
+  const cases = {
+    'POST fails': fakeClient(),
+    'no post': (() => { const c = fakeClient(); delete c.post; return c; })(),
+    'GraphQL errors': { ...fakeClient(), async post() { return { ...ok, errors: [{ message: 'x' }] }; } },
+    'no total': { ...fakeClient(), async post() { return { data: { user: null } }; } },
+    'non-number total': { ...fakeClient(), async post() { return { data: { user: { contributionsCollection: { contributionCalendar: { totalContributions: '10' } } } } }; } },
+  };
+  for (const [name, gh] of Object.entries(cases)) {
+    const logs = [];
+    const r = await withoutSources(() => measureWeekly(gh, { today: '2026-12-15', log: (m) => logs.push(m) }));
+    assert.equal(r.measured['github-contributions-12m'], undefined, name);
+    assert.ok(logs.some((l) => l.startsWith('github-contributions-12m')), `${name}: nothing logged`);
+    const g = applyGuards(
+      { figures: [{ id: 'github-contributions-12m', value: 10234, display: '10,234', cadence: 'weekly', measuredAt: '2026-12-08' }] },
+      r.measured,
+      { today: '2026-12-15', maxHeldRatio: 1 },
+    );
+    assert.equal(g.statuses[0].status, 'HELD', name);
+    assert.equal(g.figures[0].value, 10234, name);
+    assert.equal(g.figures[0].measuredAt, '2026-12-08', name);
+  }
+});
+
+test('github-contributions-12m may shrink (a rolling year), within the drop guard', () => {
+  assert.equal(MONOTONIC.has('github-contributions-12m'), false);
+  const prev = { figures: [{ id: 'github-contributions-12m', value: 10234, display: '10,234', cadence: 'weekly', measuredAt: '2026-12-08' }] };
+  const r = applyGuards(prev, { 'github-contributions-12m': 9800 }, { today: '2026-12-15' });
+  assert.equal(r.statuses[0].status, 'measured');
+  assert.equal(r.figures[0].display, '9,800');
+  assert.equal(r.figures[0].measuredAt, '2026-12-15');
 });
 
 test('display uses the site grouping', () => {

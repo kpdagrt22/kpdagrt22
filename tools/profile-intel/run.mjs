@@ -348,7 +348,7 @@ async function main() {
       if (f) f.method = `${String(f.method).replace(/; unlinked-author aliases .*$/, '')}; ${method}`;
     }
     newFiguresText = serializeFigures(previousFigures, figuresGuard, today);
-    const figBlock = updateFiguresBlock(readme.text, figuresGuard.figures, humanDate(today));
+    const figBlock = updateFiguresBlock(readme.text, figuresGuard.figures);
     if (figBlock.changed) {
       readme.text = figBlock.text;
       readme.changed = readme.text !== readmeBase;
