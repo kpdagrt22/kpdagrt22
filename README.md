@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Prakash Kantumutchu (KP), Faridabad, Delhi NCR, India. Technical Product Manager at RVM CAD, where I own, lead and architect its four platforms. Roles: technical lead, backend and data, frontend, DevOps and infrastructure, AI guardrails, architecture, and product management. Former Air India A320 aircraft maintenance engineer. My rule: I verify, then ship.">
+  <img src="assets/hero-light.svg" width="100%" alt="Prakash Kantumutchu (KP), Faridabad, Delhi NCR, India. Technical Product Manager at RVM CAD, where I own, lead and architect its four platforms. Also builds a public cloud, platform and Kubernetes security portfolio: zero-trust AWS in Terraform, Go security services for MCP, EKS GitOps, and Kubernetes supply-chain and runtime hardening. Roles: technical lead, backend and data, frontend, DevOps and infrastructure, cloud and Kubernetes security, AI guardrails, architecture, and product management. Former Air India A320 aircraft maintenance engineer. My rule: I verify, then ship.">
 </picture>
 
 ### I build production platforms, and the guardrails that let AI touch them safely.
 
-**Roles I cover:** technical lead · architecture · full-stack (backend, frontend, data) · DevOps and infrastructure · AI guardrails · technical product management
+**Roles I cover:** technical lead · architecture · full-stack (backend, frontend, data) · DevOps and infrastructure · cloud and Kubernetes security · AI guardrails · technical product management
 
 By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and architect its four platforms. On my own products I run the whole chain myself, from DNS and mail records to the server, CI/CD, backend and frontend. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
 
@@ -17,7 +17,7 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
-  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API, measured 15 December 2026: 5,644 commits to main branches in the last 12 months across 37 repositories; 2,405 merged pull requests authored, across all repositories; 5 deployed systems whose first commit is mine; 53% of my commits also change a test file.">
+  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API, measured 15–21 December 2026: 5,644 commits to main branches in the last 12 months across 37 repositories; 2,405 merged pull requests authored, across all repositories; 11,280 GitHub contributions in the last year; 5 deployed systems whose first commit is mine.">
 </picture>
 
 <sub>Method and commands at the end of the page.</sub>
@@ -30,6 +30,37 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 - **Four platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal) and Team RVM (backend live, pilot next).
 - **Guardrails before AI touches data:** read-only MCP connectors with bound identities and logged calls, an encrypted AI trace store, and model routing that falls back and caps spend.
 - **Solo, end to end, in public:** [strikehike.com](https://strikehike.com) ships from a [public repository](https://github.com/kpdagrt22/strikehike-monorepo) on every push to `main`, tests first.
+
+- **Cloud, platform & Kubernetes security in public:** four linked repositories — zero-trust AWS in Terraform, a Go OAuth 2.1 gateway for MCP, an EKS GitOps blueprint, and Kubernetes supply-chain and runtime hardening. Architecture, verified proof and stack follow below.
+
+## Cloud, Platform & Kubernetes Security Portfolio
+
+**Platform & Security Engineer** focused on zero-trust AWS, Go security services, production-oriented EKS GitOps, and Kubernetes supply-chain and runtime hardening. Public case studies with sources: **[thisiskp.in](https://thisiskp.in)**.
+
+| # | Project | Verified engineering proof |
+| --- | --- | --- |
+| 1 | **[aws-zero-trust-landing-zone-tf](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf)** | GitHub Actions OIDC plan/apply roles (no static keys) with a permissions boundary, a NAT-less two-AZ VPC with S3/STS/ECR endpoints, a rotating KMS CMK, and a multi-region CloudTrail / GuardDuty / AWS Config / Security Hub baseline. CI runs Gitleaks, `terraform fmt`/`validate`, TFLint and Checkov; one-command teardown fails if any resource remains in state. |
+| 2 | **[mcp-oauth21-security-gateway](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)** | Go OAuth 2.1 + PKCE `S256` + RFC 8707 audience binding, Ed25519 JWTs, rotating SHA-256 refresh-token families that revoke on reuse, deny-overrides-allow tool policy, and AES-256-GCM envelope-encrypted append-only audit in PostgreSQL 16. `go test -race` with real PostgreSQL 16 integration: 83.2%–100% statement coverage across the nine core app packages; distroless, non-root runtime. |
+| 3 | **[eks-gitops-platform-blueprint](https://github.com/kpdagrt22/eks-gitops-platform-blueprint)** | Terraform EKS `1.36` foundation with KMS envelope encryption and Pod Identity, Argo CD App-of-Apps, Cilium `1.20.6` (kube-proxy replacement), Karpenter, External Secrets Operator, a hardened gateway Helm chart, and Prometheus/Loki/Alloy observability. CI lints and renders 10 charts; strict kubeconform reports 0 invalid across 353 resources, and Checkov passes Terraform 102/0 and rendered gateway 182/0. |
+| 4 | **[k8s-runtime-supplychain-hardening](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)** | Syft SPDX SBOM → Trivy CRITICAL gates → keyless Cosign + Rekor verification (threshold 1); Kyverno `v1.20.0` CEL admission; gVisor `runsc` sandboxing; Falco modern-eBPF runtime rules; kube-bench EKS and Trivy Operator `eks-cis-1.4` benchmarks. Offline red-team harness: 9/9 checks passed in CI. |
+
+<sub>All four are public, CI-validated lab blueprints, not live production clusters; CI never runs `terraform apply`. Reproducible evidence is in each repository and its case study on thisiskp.in.</sub>
+
+```mermaid
+flowchart TB
+  P1["1 · AWS zero-trust landing zone<br/>OIDC · KMS · NAT-less two-AZ VPC · audit and detection baseline"]
+  P2["2 · Go MCP security gateway<br/>OAuth 2.1 + PKCE · RFC 8707 · tool policy · encrypted audit"]
+  P3["3 · EKS GitOps platform<br/>EKS 1.36 · Cilium KPR · Karpenter · Argo CD · ESO · observability"]
+  P4["4 · Supply-chain and runtime hardening<br/>Syft / Trivy / Cosign + Rekor · Kyverno CEL · gVisor · Falco · kube-bench"]
+  P1 --> P2 --> P3 --> P4
+```
+
+**Core Tech Stack**
+
+- **Cloud & IaC:** AWS (IAM OIDC, VPC, KMS, Security Hub, GuardDuty, CloudTrail, RDS, ECS, EKS), Terraform (tested 1.17.3), TFLint, Checkov
+- **Backend & AppSec:** Go (1.27), OAuth 2.1 + PKCE, RFC 8707, Ed25519 JWT, AES-256-GCM envelope encryption, PostgreSQL 16, OpenAPI 3.1, OpenTelemetry, Prometheus
+- **Kubernetes & GitOps:** Amazon EKS (1.36), Cilium (eBPF / KPR), Karpenter, Argo CD, Helm, External Secrets Operator, Grafana, Loki, Alloy
+- **Supply-Chain & Runtime Security:** Syft (SPDX SBOM), Trivy, Cosign (keyless OIDC + Rekor), Kyverno (CEL), Falco (modern eBPF), gVisor (`runsc`), `kube-bench`
 
 ## From the domain to the product
 
@@ -162,7 +193,7 @@ Aviation taught me that an inspection only counts if it could have found the fau
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Stack used in production or public code; daily drivers marked. Languages: TypeScript (daily), JavaScript, Python (daily), SQL and PL/pgSQL. Frontend: Next.js (daily), React, Vite, Tailwind CSS, TanStack Query, Astro, three.js. Backend: Node.js, NestJS, Express and FastAPI (daily), Fastify, OpenAPI, Zod and Pydantic. Data: PostgreSQL, Supabase and Drizzle ORM (daily), row-level security, Redis, SQLite and Parquet. AI systems: MCP servers, OAuth 2.1 with PKCE, Gemini with Claude fallback, encrypted AI traces, scikit-learn, AI coding agents. Infra and DevOps: AWS Lightsail, Docker Compose and GitHub Actions (daily), Caddy, Nginx, PM2, GHCR and ECR, Render. Mail, SMS and payments: Resend, mail API with SMTP fallback, DKIM and DMARC, DLT-route SMS OTP, Razorpay. Quality gates: Vitest, pytest, Playwright, axe-core, gitleaks, semgrep, pnpm audit. Specialties (my roles, self-reported): AWS Glue, Azure Data Factory, Azure AI Foundry, Prometheus and Grafana.">
+  <img src="assets/stack-light.svg" width="100%" alt="Stack used in production or public code; daily drivers marked. Languages: TypeScript (daily), JavaScript, Python (daily), SQL and PL/pgSQL. Frontend: Next.js (daily), React, Vite, Tailwind CSS, TanStack Query, Astro, three.js. Backend: Node.js, NestJS, Express and FastAPI (daily), Fastify, OpenAPI, Zod and Pydantic. Data: PostgreSQL, Supabase and Drizzle ORM (daily), row-level security, Redis, SQLite and Parquet. AI systems: MCP servers, OAuth 2.1 with PKCE, Gemini with Claude fallback, encrypted AI traces, scikit-learn, AI coding agents. Infra and DevOps: AWS Lightsail, Docker Compose and GitHub Actions (daily), Caddy, Nginx, PM2, GHCR and ECR, Render. Mail, SMS and payments: Resend, mail API with SMTP fallback, DKIM and DMARC, DLT-route SMS OTP, Razorpay. Quality gates: Vitest, pytest, Playwright, axe-core, gitleaks, semgrep, pnpm audit. Platform and security (public repos): Go, Terraform, AWS, EKS, Cilium, Karpenter, Argo CD, Helm, External Secrets, Kyverno, Falco, Cosign, Trivy, Syft, gVisor, kube-bench and OpenTelemetry. Specialties (my roles, self-reported): AWS Glue, Azure Data Factory, Azure AI Foundry, Prometheus and Grafana.">
 </picture>
 
 <!-- profile-intel:stack:start -->
@@ -185,6 +216,7 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 | Infra and DevOps | AWS Lightsail, Docker Compose, Caddy, Nginx, PM2, certbot, GitHub Actions, GHCR, Amazon ECR, Render; Azure App Service earlier | every deployed system |
 | Mail, SMS, payments | Resend, transactional mail API with SMTP fallback, DKIM and DMARC, DLT-route SMS OTP, Razorpay | thisiskp.in, Job Portal, Scheduler, BadaBhai |
 | Quality and security gates | Vitest, pytest, Playwright, axe-core, gitleaks, semgrep, pnpm audit | across systems and the public prototypes |
+| Cloud & Kubernetes security (public repos) | Go, Terraform, AWS (OIDC, VPC, KMS, CloudTrail, GuardDuty, Config, Security Hub, EKS, ECS, RDS), OAuth 2.1 + PKCE, PostgreSQL 16, Cilium, Karpenter, Argo CD, Helm, External Secrets Operator, Kyverno, Falco, Cosign, Trivy, Syft, gVisor, kube-bench, OpenTelemetry, Prometheus, Grafana, Loki, Alloy | the four public flagship repositories |
 | Specialties (from my roles) | AWS Glue, Azure Data Factory, Azure AI Foundry, Prometheus, Grafana | my roles (self-reported) |
 
 </details>
@@ -197,9 +229,12 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 
 ### Upstream contributions
 
-**5** merged · **16** in review · ten projects (Prometheus, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik, Grafana Loki, pandas) <sub>(status checked 15 Dec 2026)</sub>
+**8** merged · **13** in review · ten projects (Prometheus, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik, Grafana Loki, pandas) <sub>(status checked 22 Dec 2026)</sub>
 
 **Merged**
+- [supabase/supabase#54855](https://github.com/supabase/supabase/pull/54855): fix the `onAuthStateChange` destructuring in the custom-claims guide (December 2026).
+- [ggml-org/llama.cpp#34199](https://github.com/ggml-org/llama.cpp/pull/34199): mtmd writes the video buffer to ffmpeg in 16 MiB chunks, so a single write of 4 GiB or more does not fail on Windows (December 2026).
+- [traefik/traefik#14545](https://github.com/traefik/traefik/pull/14545): the OpenTelemetry last-config-reload-success gauge uses the `s` unit (December 2026).
 - [prometheus/prometheus#20786](https://github.com/prometheus/prometheus/pull/20786): reject a zero `remote_timeout` in remote write and remote read, which `promtool check config` used to pass while every request failed (December 2026).
 - [prometheus-community/helm-charts#7725](https://github.com/prometheus-community/helm-charts/pull/7725): kube-prometheus-stack renders the kube-dns `dnsmasqRelabelings` with `tpl`, like every other relabeling value (December 2026).
 - [prometheus-community/helm-charts#7711](https://github.com/prometheus-community/helm-charts/pull/7711): kube-prometheus-stack uses the distroless Alertmanager image by default (December 2026).
@@ -207,7 +242,7 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
 <details>
-<summary><b>16 in review</b> <sub>(opened 8–15 Dec 2026; listed until each is merged or closed)</sub></summary>
+<summary><b>13 in review</b> <sub>(opened 8-15 Dec 2026; listed until each is merged or closed)</sub></summary>
 <br>
 
 - **Prometheus:**
@@ -218,14 +253,10 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
   - [statsd_exporter#781](https://github.com/prometheus/statsd_exporter/pull/781): the relay keeps relaying after a failed send.
   - [snmp_exporter#1747](https://github.com/prometheus/snmp_exporter/pull/1747): reject a non-hex `snmp_engineid` with 400.
 - **Argo CD:** [argoproj/argo-cd#31606](https://github.com/argoproj/argo-cd/pull/31606): trim spaces around `exec.shells` and `resource.customLabels` entries.
-- **Supabase:**
-  - [supabase/supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
-  - [supabase/supabase#54855](https://github.com/supabase/supabase/pull/54855): fix the `onAuthStateChange` destructuring in the custom-claims guide.
+- **Supabase:** [supabase/supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
 - **Kubernetes:** [kubernetes/website#60449](https://github.com/kubernetes/website/pull/60449): container GC settings are kubelet flags, not config fields.
-- **llama.cpp:** [ggml-org/llama.cpp#34199](https://github.com/ggml-org/llama.cpp/pull/34199): mtmd writes the video buffer to ffmpeg in 16 MiB chunks (a single write of 4 GiB or more fails on Windows).
 - **Deno:** [denoland/deno#37324](https://github.com/denoland/deno/pull/37324): Node-compatible zstd decompression decodes every frame, not only the first.
 - **containerd:** [containerd/containerd#14778](https://github.com/containerd/containerd/pull/14778): `ctr pull --local` honours `--max-concurrent-downloads`.
-- **Traefik:** [traefik/traefik#14545](https://github.com/traefik/traefik/pull/14545): the OpenTelemetry last-config-reload-success gauge uses the `s` unit.
 - **Grafana Loki:** [grafana/loki#27184](https://github.com/grafana/loki/pull/27184): LogQL accepts `offset` as a label name, as in `unwrap offset`.
 - **pandas:** [pandas-dev/pandas#73089](https://github.com/pandas-dev/pandas/pull/73089): `json_normalize` no longer raises `TypeError` on a null partway along `record_path`.
 
@@ -316,12 +347,12 @@ Based in Faridabad, Delhi NCR, India. Open to remote, hybrid and on-site roles, 
 <summary><sub>How the numbers on this page were measured</sub></summary>
 <br>
 
-From git, the GitHub API and CI logs, read-only: the headline numbers, contributions and upstream counts on 15 Dec 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
+From git, the GitHub API and CI logs, read-only: the headline numbers on 15 Dec 2026, contributions on 21 Dec 2026, and upstream counts on 22 Dec 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
 
 - **5,644 commits:** default-branch commits in every repository I own or belong to, 15 Dec 2025 – 15 Dec 2026, across 37 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-15T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
 - **2,405 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including merged upstream ones.
-- **10,234 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API.
-- **Upstream, 5 merged and 16 in review:** pull requests I authored outside my own account and the organisations I work for. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"`. In review: the 16 I opened from 8 to 15 Dec 2026 that are still open; two older open pull requests from October 2026 are not listed.
+- **11,280 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API, read 21 Dec 2026.
+- **Upstream, 8 merged and 13 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 22 Dec 2026. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (22 Dec 2026) plus the four earlier entries listed above. In review: the 13 I opened from 8 to 15 Dec 2026 that were still open on 22 Dec 2026; two older open pull requests from October 2026 are not listed.
 - **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp. The root commit of each (`git rev-list --max-parents=0`) is mine, and each has a successful production deployment and answered on its live address on 15 Dec 2026.
 - **53% of commits change a test:** 2,119 of my 3,985 non-merge commits on the default branch across 20 product repositories touch a test file, all history (BadaBhai counted from 26 Jun 2026): `git log --no-merges --name-only`, with test paths such as `tests/`, `__tests__/`, `spec/`, `e2e/`, `*.test.*`, `*.spec.*`, `test_*.py` and `*_test.go`.
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, with `git ls-tree` and `git grep`: route registrations, routed page modules, timestamped SQL migrations; test totals from CI on `main` that day.
