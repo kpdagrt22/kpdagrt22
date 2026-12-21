@@ -447,8 +447,8 @@
       "source": "manual",
       "readmeSection": "Flagship work / Also built end to end",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-12-10",
-      "lastPortfolioUpdate": "2026-12-15",
+      "lastMeaningfulActivity": "2026-12-15",
+      "lastPortfolioUpdate": "2026-12-21",
       "technologyEvidence": {
         "Astro": {
           "kind": "framework",
@@ -486,6 +486,21 @@
           "date": "2026-10-28T14:09:19Z",
           "url": "https://github.com/kpdagrt22/kpdagrt22/blob/44ea5277331e2dfc3344c7611b3271405e0b431d/README.md",
           "title": "Owner-approved profile README, section \"Flagship work / Also built end to end\""
+        },
+        {
+          "type": "pr",
+          "ref": "private:e304dfe6cfc736b6",
+          "date": "2026-12-15T11:51:11Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:580c98cfdbb0c9b4",
+          "date": "2026-12-15T11:05:25Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:96df339da7d1ad87",
+          "date": "2026-12-15T10:08:43Z"
         },
         {
           "type": "pr",
@@ -531,21 +546,6 @@
           "type": "pr",
           "ref": "private:ff7a0ce945872f72",
           "date": "2026-12-08T11:59:30Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:4359d441157e7556",
-          "date": "2026-12-05T11:11:03Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:dd1a85554e205f80",
-          "date": "2026-12-05T09:21:02Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:ebf1d32d75d89062",
-          "date": "2026-12-05T08:36:56Z"
         }
       ]
     },
@@ -1383,10 +1383,17 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-15",
-      "lastMeaningfulActivity": "2026-12-08",
-      "lastPortfolioUpdate": "2026-12-15",
+      "lastMeaningfulActivity": "2026-12-19",
+      "lastPortfolioUpdate": "2026-12-21",
       "technologyEvidence": {},
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "ggml-org/llama.cpp#34199",
+          "date": "2026-12-18T22:46:03Z",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34199",
+          "title": "mtmd : write the video buffer to ffmpeg in chunks"
+        },
         {
           "type": "pr",
           "ref": "ggml-org/llama.cpp#34095",
@@ -1430,6 +1437,182 @@
           "date": "2026-12-11T07:26:47Z",
           "url": "https://github.com/prometheus-community/helm-charts/pull/7711",
           "title": "[kube-prometheus-stack] Use the distroless Alertmanager image by default"
+        }
+      ]
+    },
+    {
+      "id": "repo-aws-zero-trust-landing-zone-tf",
+      "name": "aws-zero-trust-landing-zone-tf",
+      "shortDescription": "Modular Zero-Trust AWS Security Landing Zone in Terraform: GitHub Actions OIDC, KMS CMKs, VPC Endpoints, CloudTrail/GuardDuty/Security Hub, and ephemeral cost guardrails.",
+      "detailedDescription": null,
+      "category": "project",
+      "role": "repository owner",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [
+        "HCL"
+      ],
+      "repo": "kpdagrt22/aws-zero-trust-landing-zone-tf",
+      "repoUrl": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-21",
+      "lastMeaningfulActivity": "2026-12-21",
+      "lastPortfolioUpdate": "2026-12-21",
+      "technologyEvidence": {
+        "HCL": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        }
+      },
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#5",
+          "date": "2026-12-21T07:04:21Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/5",
+          "title": "fix(iam-oidc): support immutable GitHub OIDC subject IDs"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#4",
+          "date": "2026-12-20T14:13:56Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/4",
+          "title": "feat(security): add security baseline and portfolio documentation"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#3",
+          "date": "2026-12-20T13:51:35Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/3",
+          "title": "feat(foundation): add budgets, KMS, VPC, and live stacks"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#2",
+          "date": "2026-12-20T13:16:29Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/2",
+          "title": "feat(iam-oidc): add GitHub OIDC plan and apply roles"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#1",
+          "date": "2026-12-20T12:33:49Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/1",
+          "title": "feat(bootstrap): add hardened Terraform remote state backend"
+        },
+        {
+          "type": "repo",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf",
+          "date": "2026-12-20T11:37:26Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf",
+          "title": "Repository created"
+        }
+      ]
+    },
+    {
+      "id": "repo-mcp-oauth21-security-gateway",
+      "name": "mcp-oauth21-security-gateway",
+      "shortDescription": "Production-grade Go OAuth 2.1 + PKCE Security Gateway for Model Context Protocol (MCP) servers with bound agent identities, tool-level policy, and OpenTelemetry.",
+      "detailedDescription": null,
+      "category": "project",
+      "role": "repository owner",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [
+        "Go"
+      ],
+      "repo": "kpdagrt22/mcp-oauth21-security-gateway",
+      "repoUrl": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-21",
+      "lastMeaningfulActivity": "2026-12-21",
+      "lastPortfolioUpdate": "2026-12-21",
+      "technologyEvidence": {
+        "Go": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        }
+      },
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#2",
+          "date": "2026-12-21T09:30:43Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/2",
+          "title": "feat: OAuth 2.1 policy guardrails, encrypted audit, and MCP proxy"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#1",
+          "date": "2026-12-21T08:10:47Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/1",
+          "title": "feat: contract-first OAuth 2.1 MCP gateway scaffold"
+        }
+      ]
+    },
+    {
+      "id": "upstream-prometheus-prometheus",
+      "name": "prometheus/prometheus",
+      "shortDescription": "Merged pull requests to an upstream repository.",
+      "detailedDescription": null,
+      "category": "upstream",
+      "role": "contributor",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [],
+      "repo": "prometheus/prometheus",
+      "repoUrl": "https://github.com/prometheus/prometheus",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-21",
+      "lastMeaningfulActivity": "2026-12-15",
+      "lastPortfolioUpdate": "2026-12-21",
+      "technologyEvidence": {},
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "prometheus/prometheus#20786",
+          "date": "2026-12-15T11:27:56Z",
+          "url": "https://github.com/prometheus/prometheus/pull/20786",
+          "title": "config: reject a zero remote_timeout in remote write and remote read"
+        }
+      ]
+    },
+    {
+      "id": "upstream-traefik-traefik",
+      "name": "traefik/traefik",
+      "shortDescription": "Merged pull requests to an upstream repository.",
+      "detailedDescription": null,
+      "category": "upstream",
+      "role": "contributor",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [],
+      "repo": "traefik/traefik",
+      "repoUrl": "https://github.com/traefik/traefik",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-21",
+      "lastMeaningfulActivity": "2026-12-15",
+      "lastPortfolioUpdate": "2026-12-21",
+      "technologyEvidence": {},
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "traefik/traefik#14545",
+          "date": "2026-12-15T16:48:07Z",
+          "url": "https://github.com/traefik/traefik/pull/14545",
+          "title": "Use s unit for the OpenTelemetry last config reload success gauge"
         }
       ]
     }

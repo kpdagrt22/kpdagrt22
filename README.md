@@ -23,8 +23,8 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 <sub>Method and commands at the end of the page.</sub>
 
 <!-- profile-intel:figures:start -->
-**Live figures** <sub>(measured 15 Dec 2026)</sub><br>
-**5,644** commits in 12 months · **2,405** merged pull requests · **10,234** GitHub contributions in the last year · **5** deployed systems whose first commit is mine
+**Live figures**<br>
+**5,644** commits in 12 months <sub>(15 Dec 2026)</sub> · **2,405** merged pull requests <sub>(15 Dec 2026)</sub> · **11,280** GitHub contributions in the last year <sub>(21 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
 - **Four platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal) and Team RVM (backend live, pilot next).
@@ -166,8 +166,8 @@ Aviation taught me that an inspection only counts if it could have found the fau
 </picture>
 
 <!-- profile-intel:stack:start -->
-**In active use** <sub>(from projects with meaningful GitHub activity in the 90 days to 11 Dec 2026: languages by GitHub's byte count, frameworks only when a dependency manifest declares them and the code imports them)</sub><br>
-Languages: JavaScript, PLpgSQL, Python, TypeScript<br>
+**In active use** <sub>(from projects with meaningful GitHub activity in the 90 days to 21 Dec 2026: languages by GitHub's byte count, frameworks only when a dependency manifest declares them and the code imports them)</sub><br>
+Languages: Go, HCL, JavaScript, PLpgSQL, Python, TypeScript<br>
 Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwright, PyArrow, Pydantic, pytest, React, Supabase, Tailwind CSS, three.js, Vite, Vitest, Zod
 <!-- profile-intel:stack:end -->
 
@@ -236,21 +236,24 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 
 <sub>Refreshed weekly from my GitHub activity by an automated job that filters out noise (bots, merges, formatting, lockfiles, small docs edits, reverts). Private repositories are named, never linked.</sub>
 
-- **prometheus-community/helm-charts**&nbsp;·&nbsp;[upstream](https://github.com/prometheus-community/helm-charts)&nbsp;·&nbsp;last change 11 Dec 2026<br>
+- **aws-zero-trust-landing-zone-tf**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf)&nbsp;·&nbsp;last change 21 Dec 2026<br>
+  Modular Zero-Trust AWS Security Landing Zone in Terraform: GitHub Actions OIDC, KMS CMKs, VPC Endpoints, CloudTrail/GuardDuty/Security Hub, and ephemeral cost guardrails.<br>
+  Recent: [fix(iam-oidc): support immutable GitHub OIDC subject IDs](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/5) · [feat(security): add security baseline and portfolio documentation](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/4) · [feat(foundation): add budgets, KMS, VPC, and live stacks](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/3)<br>
+  <sub>HCL</sub>
+- **mcp-oauth21-security-gateway**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)&nbsp;·&nbsp;last change 21 Dec 2026<br>
+  Production-grade Go OAuth 2.1 + PKCE Security Gateway for Model Context Protocol (MCP) servers with bound agent identities, tool-level policy, and OpenTelemetry.<br>
+  Recent: [feat: OAuth 2.1 policy guardrails, encrypted audit, and MCP proxy](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/2) · [feat: contract-first OAuth 2.1 MCP gateway scaffold](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/1)<br>
+  <sub>Go</sub>
+- **ggml-org/llama.cpp**&nbsp;·&nbsp;[upstream](https://github.com/ggml-org/llama.cpp)&nbsp;·&nbsp;last change 19 Dec 2026<br>
   Merged pull requests to an upstream repository.<br>
-  Recent: [\[kube-prometheus-stack\] Render kubeDns dnsmasqRelabelings with tpl](https://github.com/prometheus-community/helm-charts/pull/7725) · [\[kube-prometheus-stack\] Use the distroless Alertmanager image by default](https://github.com/prometheus-community/helm-charts/pull/7711)
-- **[thisiskp.in](https://thisiskp.in)**&nbsp;·&nbsp;private repository&nbsp;·&nbsp;live&nbsp;·&nbsp;last change 10 Dec 2026<br>
-  <sub>Astro, JavaScript, Python, three.js, TypeScript, Vitest, Zod</sub>
-- **ggml-org/llama.cpp**&nbsp;·&nbsp;[upstream](https://github.com/ggml-org/llama.cpp)&nbsp;·&nbsp;last change 8 Dec 2026<br>
+  Recent: [mtmd : write the video buffer to ffmpeg in chunks](https://github.com/ggml-org/llama.cpp/pull/34199) · [gguf-py : allow copying empty arrays](https://github.com/ggml-org/llama.cpp/pull/34095)
+- **prometheus/prometheus**&nbsp;·&nbsp;[upstream](https://github.com/prometheus/prometheus)&nbsp;·&nbsp;last change 15 Dec 2026<br>
   Merged pull requests to an upstream repository.<br>
-  Recent: [gguf-py : allow copying empty arrays](https://github.com/ggml-org/llama.cpp/pull/34095)
-- **[StrikeHike](https://strikehike.com)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/strikehike-monorepo)&nbsp;·&nbsp;live, built and run solo&nbsp;·&nbsp;last change 5 Dec 2026<br>
-  Recent: [Roundup: approve 2026-W50 (owner standing approval)](https://github.com/kpdagrt22/strikehike-monorepo/pull/66) · [Roundup: approve 2026-W49 (owner pre-approved)](https://github.com/kpdagrt22/strikehike-monorepo/pull/65) · [Live checks follow CSP\_MODE (production now enforces the policy)](https://github.com/kpdagrt22/strikehike-monorepo/pull/64)<br>
-  <sub>FastAPI, JavaScript, Next.js, pandas, Playwright, PyArrow, Pydantic, pytest, Python, React, Tailwind CSS, TypeScript</sub>
+  Recent: [config: reject a zero remote\_timeout in remote write and remote read](https://github.com/prometheus/prometheus/pull/20786)
 <!-- profile-intel:recent:end -->
 
 <!-- profile-intel:updated:start -->
-<sub>Latest engineering work and In active use last changed on 15 Dec 2026, generated by <a href="https://github.com/kpdagrt22/kpdagrt22/tree/main/tools/profile-intel">profile-intel</a> from GitHub activity.</sub>
+<sub>Latest engineering work and In active use last changed on 21 Dec 2026, generated by <a href="https://github.com/kpdagrt22/kpdagrt22/tree/main/tools/profile-intel">profile-intel</a> from GitHub activity.</sub>
 <!-- profile-intel:updated:end -->
 
 ## Path
