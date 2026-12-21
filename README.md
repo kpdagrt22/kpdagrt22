@@ -27,7 +27,7 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 **5,644** commits in 12 months <sub>(15 Dec 2026)</sub> · **2,405** merged pull requests <sub>(15 Dec 2026)</sub> · **11,280** GitHub contributions in the last year <sub>(21 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
-- **Four platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal) and Team RVM (backend live, pilot next).
+- **Four platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal) and Team RVM ([live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam)).
 - **Guardrails before AI touches data:** read-only MCP connectors with bound identities and logged calls, an encrypted AI trace store, and model routing that falls back and caps spend.
 - **Solo, end to end, in public:** [strikehike.com](https://strikehike.com) ships from a [public repository](https://github.com/kpdagrt22/strikehike-monorepo) on every push to `main`, tests first.
 
@@ -118,7 +118,7 @@ A research site that sets the US macro record beside the planetary sky, date by 
 | **BadaBhai**: AI placement for skilled-trade workers; a Hinglish chat turns a worker with no résumé into a profile and a one-page trade résumé | live alpha | first commit mine; 869 of 1,812 merged PRs |
 | **[Job Portal](https://jobs.rvmcad.org)**: industrial hiring for candidates, verified employers and RVM's placement team | live | 399 of 866 commits, the most of anyone |
 | **Scheduler**: operations for a four-branch CAD/CAM training institute, from admissions and fees to attendance, HR and inventory | live, internal | API routes 116 → 692 and backend tests 0 → 3,640 since Apr 2026 |
-| **Team RVM**: RVM CAD's employee self-service Android app | backend live, pilot next | 31 green deploys since 16 Oct 2026 |
+| **Team RVM**: RVM CAD's employee self-service Android app, [live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) | live on Google Play | 31 green deploys since 16 Oct 2026 |
 
 On all four I am owner, lead and architect (BadaBhai with a team of three; the Scheduler since April 2026).
 
@@ -152,7 +152,7 @@ On all four I am owner, lead and architect (BadaBhai with a team of three; the S
 - A separate Express service on the Scheduler's database that writes Scheduler data in only six audited cases; one sign-in works for both.
 - Contract-first: OpenAPI 3.1 (137 paths, 163 operations), 1,321 contract tests, 2,735 tests on Node 20 and Node 24.
 - 41 additive, re-runnable migrations with rollback scripts; a merge to `main` deploys and waits until the health check reports the new commit.
-- Our mobile developer builds the Flutter app against my contract. Next: a two-week closed-testing pilot once Google Play approves RVM's organisation account. It has not been rolled out to employees yet.
+- Our mobile developer builds the Flutter app against my contract. The app is live on Google Play as [RVM Team](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) under RVM Beyond Private Limited (listing updated 21 Dec 2026). Push notifications are built and write to the log until the company's push-notification project is set up.
 
 </details>
 
@@ -298,8 +298,8 @@ M.Tech, Cryogenics and Vacuum Technology, NIT Rourkela (2015–17)&nbsp;·&nbsp;
 
 ## Now and next
 
-<sub>AS OF 28 OCT 2026</sub><br>
-**Now:** taking Team RVM from a live backend to its first users, starting with the closed-testing pilot.
+<sub>AS OF 22 DEC 2026</sub><br>
+**Now:** Team RVM is live on Google Play as [RVM Team](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) under RVM Beyond Private Limited (listing updated 21 Dec 2026).
 
 <sub>AS OF 14 NOV 2026</sub><br>
 **Next:** Kubernetes certification (in training; [upstream docs PR #142729](https://github.com/kubernetes/kubernetes/pull/142729)), a Terraform certification and in-house GPU inference (planned). Intentions, not experience.
