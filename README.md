@@ -27,6 +27,16 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 **5,644** commits in 12 months <sub>(15 Dec 2026)</sub> · **2,405** merged pull requests <sub>(15 Dec 2026)</sub> · **11,280** GitHub contributions in the last year <sub>(21 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
+<p align="center">
+  <a href="https://gitranks.com/profile/kpdagrt22">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/kpdagrt22/profile-card.svg?theme=dark">
+      <img src="https://gitranks.com/badge/user/kpdagrt22/profile-card.svg" width="400" height="140" alt="Live GitRanks card for kpdagrt22: GitHub rank by stars, contributions, country (India) and top language">
+    </picture>
+  </a><br>
+  <sub>Live ranking via <a href="https://gitranks.com/profile/kpdagrt22">GitRanks</a> · updates automatically</sub>
+</p>
+
 - **Four platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal) and Team RVM ([live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam)).
 - **Guardrails before AI touches data:** read-only MCP connectors with bound identities and logged calls, an encrypted AI trace store, and model routing that falls back and caps spend.
 - **Solo, end to end, in public:** [strikehike.com](https://strikehike.com) ships from a [public repository](https://github.com/kpdagrt22/strikehike-monorepo) on every push to `main`, tests first.
@@ -46,13 +56,23 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 
 <sub>All four are public, CI-validated lab blueprints, not live production clusters; CI never runs `terraform apply`. Reproducible evidence is in each repository and its case study on thisiskp.in.</sub>
 
-```mermaid
-flowchart TB
-  P1["1 · AWS zero-trust landing zone<br/>OIDC · KMS · NAT-less two-AZ VPC · audit and detection baseline"]
-  P2["2 · Go MCP security gateway<br/>OAuth 2.1 + PKCE · RFC 8707 · tool policy · encrypted audit"]
-  P3["3 · EKS GitOps platform<br/>EKS 1.36 · Cilium KPR · Karpenter · Argo CD · ESO · observability"]
-  P4["4 · Supply-chain and runtime hardening<br/>Syft / Trivy / Cosign + Rekor · Kyverno CEL · gVisor · Falco · kube-bench"]
-  P1 --> P2 --> P3 --> P4
+```text
+[1] AWS zero-trust landing zone
+    OIDC · KMS · NAT-less VPC · audit
+              │
+              ▼
+[2] Go MCP security gateway
+    PKCE S256 · RFC 8707 · encrypted audit
+              │
+              ▼
+[3] EKS GitOps platform
+    Cilium KPR · Karpenter · Argo CD
+    External Secrets · observability
+              │
+              ▼
+[4] Supply-chain & runtime hardening
+    Syft · Trivy · Cosign + Rekor
+    Kyverno · gVisor · Falco · kube-bench
 ```
 
 **Core Tech Stack**
