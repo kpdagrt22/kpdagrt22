@@ -41,8 +41,8 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 - **Security blueprints:** [zero-trust AWS](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf), [EKS GitOps](https://github.com/kpdagrt22/eks-gitops-platform-blueprint) and [Kubernetes supply-chain hardening](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)
 
 <!-- profile-intel:figures:start -->
-**Live figures**<br>
-**5,644** commits in 12 months <sub>(15 Dec 2026)</sub> · **2,405** merged pull requests <sub>(15 Dec 2026)</sub> · **11,280** GitHub contributions in the last year <sub>(21 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
+**Live figures** <sub>(measured 24 Dec 2026)</sub><br>
+**6,569** commits in 12 months · **2,802** merged pull requests · **11,706** GitHub contributions in the last year · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
 <details>
