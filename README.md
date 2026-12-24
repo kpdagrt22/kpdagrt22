@@ -71,7 +71,7 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
   Recent: [fix(iam-oidc): support immutable GitHub OIDC subject IDs](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/5) · [feat(security): add security baseline and portfolio documentation](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/4) · [feat(foundation): add budgets, KMS, VPC, and live stacks](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/3)<br>
   <sub>HCL</sub>
 - **mcp-oauth21-security-gateway**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)&nbsp;·&nbsp;last change 21 Dec 2026<br>
-  Production-grade Go OAuth 2.1 + PKCE Security Gateway for Model Context Protocol (MCP) servers with bound agent identities, tool-level policy, and OpenTelemetry.<br>
+  OAuth 2.1 gateway for MCP servers: per-agent tokens, per-tool policy and an encrypted audit trail.<br>
   Recent: [feat: OAuth 2.1 policy guardrails, encrypted audit, and MCP proxy](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/2) · [feat: contract-first OAuth 2.1 MCP gateway scaffold](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/1)<br>
   <sub>Go</sub>
 - **ggml-org/llama.cpp**&nbsp;·&nbsp;[upstream](https://github.com/ggml-org/llama.cpp)&nbsp;·&nbsp;last change 19 Dec 2026<br>
