@@ -1515,7 +1515,7 @@
     {
       "id": "repo-mcp-oauth21-security-gateway",
       "name": "mcp-oauth21-security-gateway",
-      "shortDescription": "Production-grade Go OAuth 2.1 + PKCE Security Gateway for Model Context Protocol (MCP) servers with bound agent identities, tool-level policy, and OpenTelemetry.",
+      "shortDescription": "OAuth 2.1 gateway for MCP servers: per-agent tokens, per-tool policy and an encrypted audit trail.",
       "detailedDescription": null,
       "category": "project",
       "role": "repository owner",
