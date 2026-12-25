@@ -64,7 +64,7 @@
       "display": "5",
       "label": "deployed systems whose first commit is mine",
       "measuredAt": "2026-12-24",
-      "method": "Root commit and deployment check; manifest_extension not counted until launched",
+      "method": "Root commit and deployment check; the Chrome extension AI Job Copilot is not counted: its first commit is by an AI coding agent, not under my name",
       "scope": "GitHub",
       "claim": "C203",
       "cadence": "manual"
