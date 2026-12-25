@@ -447,8 +447,8 @@
       "source": "manual",
       "readmeSection": "Flagship work / Also built end to end",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-12-15",
-      "lastPortfolioUpdate": "2026-12-21",
+      "lastMeaningfulActivity": "2026-12-25",
+      "lastPortfolioUpdate": "2026-12-25",
       "technologyEvidence": {
         "Astro": {
           "kind": "framework",
@@ -489,6 +489,36 @@
         },
         {
           "type": "pr",
+          "ref": "private:8699a380b1343e89",
+          "date": "2026-12-25T16:13:36Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:3ab18acfb5872e86",
+          "date": "2026-12-24T22:41:31Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:27008beb84b7b124",
+          "date": "2026-12-24T09:46:36Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:2c302ac9a46eaa0a",
+          "date": "2026-12-21T23:15:29Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:848bacbc9fc924f9",
+          "date": "2026-12-21T21:09:14Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:876d384a7d5cd480",
+          "date": "2026-12-21T20:49:46Z"
+        },
+        {
+          "type": "pr",
           "ref": "private:e304dfe6cfc736b6",
           "date": "2026-12-15T11:51:11Z"
         },
@@ -516,36 +546,6 @@
           "type": "pr",
           "ref": "private:0d421485bdada116",
           "date": "2026-12-09T19:17:26Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:be07d3112cff6448",
-          "date": "2026-12-09T18:55:44Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:c0a2ccb765f7397d",
-          "date": "2026-12-09T12:22:15Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:7963b541af1b6c31",
-          "date": "2026-12-09T05:39:37Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:aa5c206fe6151276",
-          "date": "2026-12-08T17:03:35Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:0ca14f3f806c84f7",
-          "date": "2026-12-08T13:30:48Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:ff7a0ce945872f72",
-          "date": "2026-12-08T11:59:30Z"
         }
       ]
     },
@@ -1420,10 +1420,17 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-15",
-      "lastMeaningfulActivity": "2026-12-11",
-      "lastPortfolioUpdate": "2026-12-15",
+      "lastMeaningfulActivity": "2026-12-25",
+      "lastPortfolioUpdate": "2026-12-25",
       "technologyEvidence": {},
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7780",
+          "date": "2026-12-25T12:22:15Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7780",
+          "title": "[prometheus-mongodb-exporter] Fix ServiceMonitor tlsConfig indentation with multiTarget"
+        },
         {
           "type": "pr",
           "ref": "prometheus-community/helm-charts#7725",
@@ -1454,13 +1461,13 @@
       ],
       "repo": "kpdagrt22/aws-zero-trust-landing-zone-tf",
       "repoUrl": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf",
-      "liveUrl": null,
+      "liveUrl": "https://thisiskp.in/work/aws-zero-trust-landing-zone",
       "visibility": "public",
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-21",
-      "lastMeaningfulActivity": "2026-12-21",
-      "lastPortfolioUpdate": "2026-12-21",
+      "lastMeaningfulActivity": "2026-12-25",
+      "lastPortfolioUpdate": "2026-12-25",
       "technologyEvidence": {
         "HCL": {
           "kind": "language",
@@ -1468,6 +1475,20 @@
         }
       },
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#7",
+          "date": "2026-12-25T16:16:30Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/7",
+          "title": "fix(iam): stop CI from changing audit logs and recorders"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#6",
+          "date": "2026-12-25T16:11:42Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/6",
+          "title": "fix(iam): stop the plan role from writing the state"
+        },
         {
           "type": "pr",
           "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#5",
@@ -1522,24 +1543,92 @@
       "status": null,
       "verifiedContributions": [],
       "technologies": [
-        "Go"
+        "Go",
+        "HCL"
       ],
       "repo": "kpdagrt22/mcp-oauth21-security-gateway",
       "repoUrl": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway",
-      "liveUrl": null,
+      "liveUrl": "https://thisiskp.in/work/mcp-oauth21-security-gateway",
       "visibility": "public",
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-21",
-      "lastMeaningfulActivity": "2026-12-21",
-      "lastPortfolioUpdate": "2026-12-21",
+      "lastMeaningfulActivity": "2026-12-25",
+      "lastPortfolioUpdate": "2026-12-25",
       "technologyEvidence": {
         "Go": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        },
+        "HCL": {
           "kind": "language",
           "reason": "GitHub linguist: at least 3% of the repository's code"
         }
       },
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#32",
+          "date": "2026-12-25T05:33:27Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/32",
+          "title": "release: prepare v0.2.0"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#30",
+          "date": "2026-12-24T16:58:29Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/30",
+          "title": "demo: add a script that steals a refresh token two ways"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#16",
+          "date": "2026-12-24T06:04:41Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/16",
+          "title": "docs: add runnable examples for Playwright MCP and GitHub MCP"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#8",
+          "date": "2026-12-23T14:30:20Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/8",
+          "title": "guardrails: refuse requests that parsers read differently"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#7",
+          "date": "2026-12-23T13:23:37Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/7",
+          "title": "release: build binaries and a container image from a version tag"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#6",
+          "date": "2026-12-23T13:10:56Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/6",
+          "title": "mcp: let standard MCP clients discover the gateway and connect"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#5",
+          "date": "2026-12-23T09:55:07Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/5",
+          "title": "oauth: require an approver to sign in before issuing a code"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#4",
+          "date": "2026-12-23T09:52:12Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/4",
+          "title": "docs: lead with a one-command demo and state the limitations"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#3",
+          "date": "2026-12-21T11:27:20Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/3",
+          "title": "feat: observability, Terraform deployment, and architecture docs"
+        },
         {
           "type": "pr",
           "ref": "kpdagrt22/mcp-oauth21-security-gateway#2",
@@ -1553,6 +1642,13 @@
           "date": "2026-12-21T08:10:47Z",
           "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/1",
           "title": "feat: contract-first OAuth 2.1 MCP gateway scaffold"
+        },
+        {
+          "type": "repo",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway",
+          "date": "2026-12-21T07:26:19Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway",
+          "title": "Repository created"
         }
       ]
     },
@@ -1613,6 +1709,143 @@
           "date": "2026-12-15T16:48:07Z",
           "url": "https://github.com/traefik/traefik/pull/14545",
           "title": "Use s unit for the OpenTelemetry last config reload success gauge"
+        }
+      ]
+    },
+    {
+      "id": "repo-eks-gitops-platform-blueprint",
+      "name": "eks-gitops-platform-blueprint",
+      "shortDescription": "EKS GitOps platform blueprint: Terraform EKS foundation, Cilium, Karpenter, Argo CD, External Secrets, observability, and CKA runbooks.",
+      "detailedDescription": null,
+      "category": "project",
+      "role": "repository owner",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [
+        "HCL"
+      ],
+      "repo": "kpdagrt22/eks-gitops-platform-blueprint",
+      "repoUrl": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint",
+      "liveUrl": "https://thisiskp.in/work/eks-gitops-platform-blueprint",
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-25",
+      "lastMeaningfulActivity": "2026-12-25",
+      "lastPortfolioUpdate": "2026-12-25",
+      "technologyEvidence": {
+        "HCL": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        }
+      },
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#4",
+          "date": "2026-12-25T06:16:11Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/4",
+          "title": "fix(gateway): give the gateway its approvers and use the published image"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#3",
+          "date": "2026-12-21T17:11:17Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/3",
+          "title": "feat: add gateway chart, observability stack, and CKA runbooks (Mega-PR #3)"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#2",
+          "date": "2026-12-21T16:09:33Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/2",
+          "title": "feat: add GitOps platform layer with Cilium, Karpenter, Argo CD, and ESO"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#1",
+          "date": "2026-12-21T12:10:31Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/1",
+          "title": "feat: add EKS foundation Terraform and CI validation"
+        },
+        {
+          "type": "repo",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint",
+          "date": "2026-12-21T11:55:35Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint",
+          "title": "Repository created"
+        }
+      ]
+    },
+    {
+      "id": "repo-k8s-runtime-supplychain-hardening",
+      "name": "k8s-runtime-supplychain-hardening",
+      "shortDescription": "CKS-aligned Kubernetes runtime, supply-chain, and sandboxing hardening blueprint (Kyverno, Cosign/Rekor, Syft, Trivy, Falco, gVisor)",
+      "detailedDescription": null,
+      "category": "project",
+      "role": "repository owner",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [],
+      "repo": "kpdagrt22/k8s-runtime-supplychain-hardening",
+      "repoUrl": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening",
+      "liveUrl": "https://thisiskp.in/work/k8s-runtime-supplychain-hardening",
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-25",
+      "lastMeaningfulActivity": "2026-12-25",
+      "lastPortfolioUpdate": "2026-12-25",
+      "technologyEvidence": {},
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#6",
+          "date": "2026-12-25T05:57:24Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/6",
+          "title": "fix(falco): alert on failed connections to the metadata service"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#5",
+          "date": "2026-12-25T05:50:52Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/5",
+          "title": "fix(policies): accept signed images and check debug containers"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#4",
+          "date": "2026-12-21T19:16:19Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/4",
+          "title": "feat: add red-team verification harness and portfolio synthesis (Mega-PR #3)"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#3",
+          "date": "2026-12-21T18:49:59Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/3",
+          "title": "feat: add gVisor sandboxing, Falco rules, and compliance benchmarks (Mega-PR #2)"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#2",
+          "date": "2026-12-21T18:12:38Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/2",
+          "title": "fix(ci): authenticate Cosign sign job to GHCR"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#1",
+          "date": "2026-12-21T18:07:32Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/1",
+          "title": "feat: add supply-chain pipeline and Kyverno admission policies (Mega-PR #1)"
+        },
+        {
+          "type": "repo",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening",
+          "date": "2026-12-21T17:29:55Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening",
+          "title": "Repository created"
         }
       ]
     }

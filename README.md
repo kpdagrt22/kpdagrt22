@@ -41,8 +41,8 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 - **Security blueprints:** [zero-trust AWS](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf), [EKS GitOps](https://github.com/kpdagrt22/eks-gitops-platform-blueprint) and [Kubernetes supply-chain hardening](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)
 
 <!-- profile-intel:figures:start -->
-**Live figures** <sub>(measured 24 Dec 2026)</sub><br>
-**6,569** commits in 12 months · **2,802** merged pull requests · **11,706** GitHub contributions in the last year · **5** deployed systems whose first commit is mine
+**Live figures**<br>
+**6,569** commits in 12 months <sub>(24 Dec 2026)</sub> · **2,802** merged pull requests <sub>(24 Dec 2026)</sub> · **12,135** GitHub contributions in the last year <sub>(25 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
 <details>
@@ -56,7 +56,7 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 </picture>
 
 <!-- profile-intel:stack:start -->
-**In active use** <sub>(from projects with meaningful GitHub activity in the 90 days to 21 Dec 2026: languages by GitHub's byte count, frameworks only when a dependency manifest declares them and the code imports them)</sub><br>
+**In active use** <sub>(from projects with meaningful GitHub activity in the 90 days to 25 Dec 2026: languages by GitHub's byte count, frameworks only when a dependency manifest declares them and the code imports them)</sub><br>
 Languages: Go, HCL, JavaScript, PLpgSQL, Python, TypeScript<br>
 Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwright, PyArrow, Pydantic, pytest, React, Supabase, Tailwind CSS, three.js, Vite, Vitest, Zod
 <!-- profile-intel:stack:end -->
@@ -66,24 +66,25 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 
 <sub>Refreshed weekly from my GitHub activity by an automated job that filters out noise (bots, merges, formatting, lockfiles, small docs edits, reverts). Private repositories are named, never linked.</sub>
 
-- **aws-zero-trust-landing-zone-tf**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf)&nbsp;·&nbsp;last change 21 Dec 2026<br>
+- **[aws-zero-trust-landing-zone-tf](https://thisiskp.in/work/aws-zero-trust-landing-zone)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf)&nbsp;·&nbsp;last change 25 Dec 2026<br>
   Modular Zero-Trust AWS Security Landing Zone in Terraform: GitHub Actions OIDC, KMS CMKs, VPC Endpoints, CloudTrail/GuardDuty/Security Hub, and ephemeral cost guardrails.<br>
-  Recent: [fix(iam-oidc): support immutable GitHub OIDC subject IDs](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/5) · [feat(security): add security baseline and portfolio documentation](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/4) · [feat(foundation): add budgets, KMS, VPC, and live stacks](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/3)<br>
+  Recent: [fix(iam): stop CI from changing audit logs and recorders](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/7) · [fix(iam): stop the plan role from writing the state](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/6) · [fix(iam-oidc): support immutable GitHub OIDC subject IDs](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/5)<br>
   <sub>HCL</sub>
-- **mcp-oauth21-security-gateway**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)&nbsp;·&nbsp;last change 21 Dec 2026<br>
+- **[eks-gitops-platform-blueprint](https://thisiskp.in/work/eks-gitops-platform-blueprint)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/eks-gitops-platform-blueprint)&nbsp;·&nbsp;last change 25 Dec 2026<br>
+  EKS GitOps platform blueprint: Terraform EKS foundation, Cilium, Karpenter, Argo CD, External Secrets, observability, and CKA runbooks.<br>
+  Recent: [fix(gateway): give the gateway its approvers and use the published image](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/4) · [feat: add gateway chart, observability stack, and CKA runbooks (Mega-PR #3)](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/3) · [feat: add GitOps platform layer with Cilium, Karpenter, Argo CD, and ESO](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/2)<br>
+  <sub>HCL</sub>
+- **[k8s-runtime-supplychain-hardening](https://thisiskp.in/work/k8s-runtime-supplychain-hardening)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)&nbsp;·&nbsp;last change 25 Dec 2026<br>
+  CKS-aligned Kubernetes runtime, supply-chain, and sandboxing hardening blueprint (Kyverno, Cosign/Rekor, Syft, Trivy, Falco, gVisor)<br>
+  Recent: [fix(falco): alert on failed connections to the metadata service](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/6) · [fix(policies): accept signed images and check debug containers](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/5) · [feat: add red-team verification harness and portfolio synthesis (Mega-PR #3)](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/4)
+- **[mcp-oauth21-security-gateway](https://thisiskp.in/work/mcp-oauth21-security-gateway)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)&nbsp;·&nbsp;last change 25 Dec 2026<br>
   OAuth 2.1 gateway for MCP servers: per-agent tokens, per-tool policy and an encrypted audit trail.<br>
-  Recent: [feat: OAuth 2.1 policy guardrails, encrypted audit, and MCP proxy](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/2) · [feat: contract-first OAuth 2.1 MCP gateway scaffold](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/1)<br>
-  <sub>Go</sub>
-- **ggml-org/llama.cpp**&nbsp;·&nbsp;[upstream](https://github.com/ggml-org/llama.cpp)&nbsp;·&nbsp;last change 19 Dec 2026<br>
-  Merged pull requests to an upstream repository.<br>
-  Recent: [mtmd : write the video buffer to ffmpeg in chunks](https://github.com/ggml-org/llama.cpp/pull/34199) · [gguf-py : allow copying empty arrays](https://github.com/ggml-org/llama.cpp/pull/34095)
-- **prometheus/prometheus**&nbsp;·&nbsp;[upstream](https://github.com/prometheus/prometheus)&nbsp;·&nbsp;last change 15 Dec 2026<br>
-  Merged pull requests to an upstream repository.<br>
-  Recent: [config: reject a zero remote\_timeout in remote write and remote read](https://github.com/prometheus/prometheus/pull/20786)
+  Recent: [release: prepare v0.2.0](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/32) · [demo: add a script that steals a refresh token two ways](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/30) · [docs: add runnable examples for Playwright MCP and GitHub MCP](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/16)<br>
+  <sub>Go, HCL</sub>
 <!-- profile-intel:recent:end -->
 
 <!-- profile-intel:updated:start -->
-<sub>Latest engineering work and In active use last changed on 21 Dec 2026, generated by <a href="https://github.com/kpdagrt22/kpdagrt22/tree/main/tools/profile-intel">profile-intel</a> from GitHub activity.</sub>
+<sub>Latest engineering work and In active use last changed on 25 Dec 2026, generated by <a href="https://github.com/kpdagrt22/kpdagrt22/tree/main/tools/profile-intel">profile-intel</a> from GitHub activity.</sub>
 <!-- profile-intel:updated:end -->
 
 </details>
