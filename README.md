@@ -42,7 +42,7 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 
 <!-- profile-intel:figures:start -->
 **Live figures**<br>
-**6,569** commits in 12 months <sub>(24 Dec 2026)</sub> · **2,802** merged pull requests <sub>(24 Dec 2026)</sub> · **12,135** GitHub contributions in the last year <sub>(25 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
+**6,569** commits in 12 months <sub>(24 Dec 2026)</sub> · **2,802** merged pull requests <sub>(24 Dec 2026)</sub> · **12,181** GitHub contributions in the last year <sub>(25 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
 <details>
@@ -58,7 +58,7 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 <!-- profile-intel:stack:start -->
 **In active use** <sub>(from projects with meaningful GitHub activity in the 90 days to 25 Dec 2026: languages by GitHub's byte count, frameworks only when a dependency manifest declares them and the code imports them)</sub><br>
 Languages: Go, HCL, JavaScript, PLpgSQL, Python, TypeScript<br>
-Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwright, PyArrow, Pydantic, pytest, React, Supabase, Tailwind CSS, three.js, Vite, Vitest, Zod
+Frameworks and libraries: Astro, FastAPI, Next.js, pandas, Playwright, PyArrow, Pydantic, pytest, React, Supabase, Tailwind CSS, three.js, Vite, Vitest, Zod
 <!-- profile-intel:stack:end -->
 
 <!-- profile-intel:recent:start -->
@@ -68,7 +68,7 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
 
 - **[aws-zero-trust-landing-zone-tf](https://thisiskp.in/work/aws-zero-trust-landing-zone)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf)&nbsp;·&nbsp;last change 25 Dec 2026<br>
   Modular Zero-Trust AWS Security Landing Zone in Terraform: GitHub Actions OIDC, KMS CMKs, VPC Endpoints, CloudTrail/GuardDuty/Security Hub, and ephemeral cost guardrails.<br>
-  Recent: [fix(iam): stop CI from changing audit logs and recorders](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/7) · [fix(iam): stop the plan role from writing the state](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/6) · [fix(iam-oidc): support immutable GitHub OIDC subject IDs](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/5)<br>
+  Recent: [test(iam): check who can assume the CI roles](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/8) · [fix(iam): stop CI from changing audit logs and recorders](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/7) · [fix(iam): stop the plan role from writing the state](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/6)<br>
   <sub>HCL</sub>
 - **[eks-gitops-platform-blueprint](https://thisiskp.in/work/eks-gitops-platform-blueprint)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/eks-gitops-platform-blueprint)&nbsp;·&nbsp;last change 25 Dec 2026<br>
   EKS GitOps platform blueprint: Terraform EKS foundation, Cilium, Karpenter, Argo CD, External Secrets, observability, and CKA runbooks.<br>
@@ -76,7 +76,7 @@ Frameworks and libraries: Astro, Claude API, FastAPI, Next.js, pandas, Playwrigh
   <sub>HCL</sub>
 - **[k8s-runtime-supplychain-hardening](https://thisiskp.in/work/k8s-runtime-supplychain-hardening)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)&nbsp;·&nbsp;last change 25 Dec 2026<br>
   CKS-aligned Kubernetes runtime, supply-chain, and sandboxing hardening blueprint (Kyverno, Cosign/Rekor, Syft, Trivy, Falco, gVisor)<br>
-  Recent: [fix(falco): alert on failed connections to the metadata service](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/6) · [fix(policies): accept signed images and check debug containers](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/5) · [feat: add red-team verification harness and portfolio synthesis (Mega-PR #3)](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/4)
+  Recent: [ci: attack a real cluster](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/7) · [fix(falco): alert on failed connections to the metadata service](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/6) · [fix(policies): accept signed images and check debug containers](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/5)
 - **[mcp-oauth21-security-gateway](https://thisiskp.in/work/mcp-oauth21-security-gateway)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)&nbsp;·&nbsp;last change 25 Dec 2026<br>
   OAuth 2.1 gateway for MCP servers: per-agent tokens, per-tool policy and an encrypted audit trail.<br>
   Recent: [release: prepare v0.2.0](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/32) · [demo: add a script that steals a refresh token two ways](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/30) · [docs: add runnable examples for Playwright MCP and GitHub MCP](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/16)<br>
