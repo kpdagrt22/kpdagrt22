@@ -44,7 +44,7 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 
 <!-- profile-intel:figures:start -->
 **Live figures**<br>
-**6,569** commits in 12 months <sub>(24 Dec 2026)</sub> · **2,802** merged pull requests <sub>(24 Dec 2026)</sub> · **12,309** GitHub contributions in the last year <sub>(26 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
+**6,910** commits in 12 months <sub>(26 Dec 2026)</sub> · **2,962** merged pull requests <sub>(26 Dec 2026)</sub> · **12,309** GitHub contributions in the last year <sub>(26 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
 <details>

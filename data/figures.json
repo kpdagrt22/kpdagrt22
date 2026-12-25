@@ -5,21 +5,21 @@
   "figures": [
     {
       "id": "commits-12m",
-      "value": 6569,
-      "display": "6,569",
+      "value": 6910,
+      "display": "6,910",
       "label": "commits in 12 months",
-      "measuredAt": "2026-12-24",
-      "method": "Default-branch commits, 24 Dec 2025 - 24 Dec 2026, every repo KP owns or belongs to; excludes automated profile-intel commits and two snapshot copies; unlinked-author aliases from FIGURES_SOURCES included",
+      "measuredAt": "2026-12-26",
+      "method": "Default-branch commits, 26 Dec 2025 - 26 Dec 2026, every repo KP owns or belongs to; excludes automated profile-intel commits and two snapshot copies; unlinked-author aliases from FIGURES_SOURCES included",
       "scope": "GitHub",
       "claim": "C201",
       "cadence": "weekly"
     },
     {
       "id": "merged-prs",
-      "value": 2802,
-      "display": "2,802",
+      "value": 2962,
+      "display": "2,962",
       "label": "merged pull requests",
-      "measuredAt": "2026-12-24",
+      "measuredAt": "2026-12-26",
       "method": "GitHub search: is:pr is:merged author:kpdagrt22",
       "scope": "GitHub",
       "claim": "C202",
