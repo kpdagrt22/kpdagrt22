@@ -447,8 +447,8 @@
       "source": "manual",
       "readmeSection": "Flagship work / Also built end to end",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-12-25",
-      "lastPortfolioUpdate": "2026-12-25",
+      "lastMeaningfulActivity": "2026-12-26",
+      "lastPortfolioUpdate": "2026-12-26",
       "technologyEvidence": {
         "Astro": {
           "kind": "framework",
@@ -486,6 +486,21 @@
           "date": "2026-10-28T14:09:19Z",
           "url": "https://github.com/kpdagrt22/kpdagrt22/blob/44ea5277331e2dfc3344c7611b3271405e0b431d/README.md",
           "title": "Owner-approved profile README, section \"Flagship work / Also built end to end\""
+        },
+        {
+          "type": "pr",
+          "ref": "private:d0d90ac5e989f4f3",
+          "date": "2026-12-25T20:53:47Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:c38a1adde5bc7cc4",
+          "date": "2026-12-25T20:38:13Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:ff15d204b5630217",
+          "date": "2026-12-25T17:39:17Z"
         },
         {
           "type": "pr",
@@ -531,21 +546,6 @@
           "type": "pr",
           "ref": "private:96df339da7d1ad87",
           "date": "2026-12-15T10:08:43Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:c90dc6d11bcf61fc",
-          "date": "2026-12-10T13:11:31Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:35c1776cc3cd90c5",
-          "date": "2026-12-10T10:10:24Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:0d421485bdada116",
-          "date": "2026-12-09T19:17:26Z"
         }
       ]
     },
@@ -1105,10 +1105,17 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-15",
-      "lastMeaningfulActivity": "2026-12-25",
-      "lastPortfolioUpdate": "2026-12-25",
+      "lastMeaningfulActivity": "2026-12-26",
+      "lastPortfolioUpdate": "2026-12-26",
       "technologyEvidence": {},
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7784",
+          "date": "2026-12-25T19:29:04Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7784",
+          "title": "[prometheus-postgres-exporter] Fix ServiceMonitor namespaceSelector and multipleTarget tlsConfig"
+        },
         {
           "type": "pr",
           "ref": "prometheus-community/helm-charts#7780",
@@ -1245,8 +1252,8 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-21",
-      "lastMeaningfulActivity": "2026-12-25",
-      "lastPortfolioUpdate": "2026-12-25",
+      "lastMeaningfulActivity": "2026-12-26",
+      "lastPortfolioUpdate": "2026-12-26",
       "technologyEvidence": {
         "Go": {
           "kind": "language",
@@ -1258,6 +1265,34 @@
         }
       },
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#38",
+          "date": "2026-12-25T21:11:24Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/38",
+          "title": "feat(audit): read and export the audit trail"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#36",
+          "date": "2026-12-25T20:52:57Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/36",
+          "title": "feat(deploy): add a Helm chart"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#37",
+          "date": "2026-12-25T20:48:16Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/37",
+          "title": "fix(oauth): end the sessions of a disabled client"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#34",
+          "date": "2026-12-25T20:43:01Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/34",
+          "title": "feat(mcp): show agents only the tools they may call"
+        },
         {
           "type": "pr",
           "ref": "kpdagrt22/mcp-oauth21-security-gateway#32",
@@ -1313,34 +1348,6 @@
           "date": "2026-12-23T09:52:12Z",
           "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/4",
           "title": "docs: lead with a one-command demo and state the limitations"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#3",
-          "date": "2026-12-21T11:27:20Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/3",
-          "title": "feat: observability, Terraform deployment, and architecture docs"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#2",
-          "date": "2026-12-21T09:30:43Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/2",
-          "title": "feat: OAuth 2.1 policy guardrails, encrypted audit, and MCP proxy"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#1",
-          "date": "2026-12-21T08:10:47Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/1",
-          "title": "feat: contract-first OAuth 2.1 MCP gateway scaffold"
-        },
-        {
-          "type": "repo",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway",
-          "date": "2026-12-21T07:26:19Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway",
-          "title": "Repository created"
         }
       ]
     },
@@ -1414,7 +1421,8 @@
       "status": null,
       "verifiedContributions": [],
       "technologies": [
-        "HCL"
+        "HCL",
+        "Python"
       ],
       "repo": "kpdagrt22/eks-gitops-platform-blueprint",
       "repoUrl": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint",
@@ -1423,15 +1431,33 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-25",
-      "lastMeaningfulActivity": "2026-12-25",
-      "lastPortfolioUpdate": "2026-12-25",
+      "lastMeaningfulActivity": "2026-12-26",
+      "lastPortfolioUpdate": "2026-12-26",
       "technologyEvidence": {
         "HCL": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        },
+        "Python": {
           "kind": "language",
           "reason": "GitHub linguist: at least 3% of the repository's code"
         }
       },
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#6",
+          "date": "2026-12-25T18:51:16Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/6",
+          "title": "feat(local): start the platform without AWS"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#5",
+          "date": "2026-12-25T18:45:09Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/5",
+          "title": "fix(gitops): let Argo CD install the platform on a new cluster"
+        },
         {
           "type": "pr",
           "ref": "kpdagrt22/eks-gitops-platform-blueprint#4",
@@ -1545,6 +1571,57 @@
           "date": "2026-12-21T17:29:55Z",
           "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening",
           "title": "Repository created"
+        }
+      ]
+    },
+    {
+      "id": "repo-mcp-order-guard",
+      "name": "mcp-order-guard",
+      "shortDescription": "Holds every Swiggy order from an AI agent until a person approves the exact cart. Lab project, not made by Swiggy.",
+      "detailedDescription": null,
+      "category": "project",
+      "role": "repository owner",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [
+        "TypeScript"
+      ],
+      "repo": "kpdagrt22/mcp-order-guard",
+      "repoUrl": "https://github.com/kpdagrt22/mcp-order-guard",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-26",
+      "lastMeaningfulActivity": "2026-12-26",
+      "lastPortfolioUpdate": "2026-12-26",
+      "technologyEvidence": {
+        "TypeScript": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        }
+      },
+      "evidence": [
+        {
+          "type": "repo",
+          "ref": "kpdagrt22/mcp-order-guard",
+          "date": "2026-12-25T19:52:27Z",
+          "url": "https://github.com/kpdagrt22/mcp-order-guard",
+          "title": "Repository created"
+        },
+        {
+          "type": "commit",
+          "ref": "kpdagrt22/mcp-order-guard@b4d93d7eab0d9d2bc002047fe00e32280ccae884",
+          "date": "2026-12-25T19:08:02Z",
+          "url": "https://github.com/kpdagrt22/mcp-order-guard/commit/b4d93d7eab0d9d2bc002047fe00e32280ccae884",
+          "title": "Fix the findings of a second review"
+        },
+        {
+          "type": "commit",
+          "ref": "kpdagrt22/mcp-order-guard@97dedf49bd0c8632b085c153d31744e409cc37c6",
+          "date": "2026-12-25T18:53:21Z",
+          "url": "https://github.com/kpdagrt22/mcp-order-guard/commit/97dedf49bd0c8632b085c153d31744e409cc37c6",
+          "title": "Order guard for Swiggy's MCP servers"
         }
       ]
     }
