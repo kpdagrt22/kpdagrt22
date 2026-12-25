@@ -1377,6 +1377,13 @@
       "evidence": [
         {
           "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#8",
+          "date": "2026-12-25T16:37:32Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/8",
+          "title": "test(iam): check who can assume the CI roles"
+        },
+        {
+          "type": "pr",
           "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#7",
           "date": "2026-12-25T16:16:30Z",
           "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/7",
@@ -1698,6 +1705,13 @@
       "lastPortfolioUpdate": "2026-12-25",
       "technologyEvidence": {},
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#7",
+          "date": "2026-12-25T16:58:33Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/7",
+          "title": "ci: attack a real cluster"
+        },
         {
           "type": "pr",
           "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#6",
