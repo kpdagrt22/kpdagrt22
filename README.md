@@ -14,6 +14,8 @@ Technical Product Manager at RVM CAD, where I own, lead and architect four platf
 
 **[mcp-oauth21-security-gateway](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)** decides which AI agent may call which tool, with which arguments, and keeps an encrypted audit trail. Written in Go. A tested lab project, not ready for production.
 
+Latest release: [v0.2.0](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/releases/tag/v0.2.0) (25 Dec 2026), with prebuilt binaries for Linux, macOS and Windows and a container image.
+
 Try it with Docker, in one command:
 
 ```bash
