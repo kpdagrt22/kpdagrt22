@@ -27,12 +27,14 @@ export const CONFIG = Object.freeze({
   // first StrikeHike frontend shell (now strikehike-monorepo) and the old
   // portfolio (now thisiskp.in).
   // Private, named in public nowhere (owner, 25 Dec 2026): the Chrome extension
-  // AI Job Copilot, whose case study is on thisiskp.in.
+  // AI Job Copilot, whose case study is on thisiskp.in; and two more private
+  // repositories (owner, 25 Dec 2026): an options-analytics prototype and a
+  // StrikeHike operations repository.
   // Technologies a repository declares and imports but does not run. StrikeHike
   // keeps retired model code that imports PyTorch; production never installs or
   // loads it (StrikeHike audit, 3 Nov 2026), so it is not listed as in use.
   technologyExclusions: { 'kpdagrt22/strikehike-monorepo': ['PyTorch'] },
-  excludeRepoIds: [1389863107, 1209242537, 1265079576, 1130359452, 1440697715],
+  excludeRepoIds: [1389863107, 1209242537, 1265079576, 1130359452, 1440697715, 1221098252, 1449063019],
   // Company organisations. Their work stays in the README's manual entries
   // (copied verbatim); merged pull requests there are counted in the report
   // but never read or published, even where a repository is public.
