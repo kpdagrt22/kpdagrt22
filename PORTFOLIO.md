@@ -236,9 +236,10 @@ Aviation taught me that an inspection only counts if it could have found the fau
 
 ### Upstream contributions
 
-**8** merged · **22** in review · eleven projects (Prometheus, Prometheus Operator, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik, Grafana Loki, pandas) <sub>(status checked 25 Dec 2026)</sub>
+**9** merged · **21** in review · eleven projects (Prometheus, Prometheus Operator, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik, Grafana Loki, pandas) <sub>(status checked 25 Dec 2026)</sub>
 
 **Merged**
+- [prometheus-community/helm-charts#7780](https://github.com/prometheus-community/helm-charts/pull/7780): prometheus-mongodb-exporter indents the ServiceMonitor `tlsConfig` under its key when `multiTarget` is on (December 2026).
 - [supabase/supabase#54855](https://github.com/supabase/supabase/pull/54855): fix the `onAuthStateChange` destructuring in the custom-claims guide (December 2026).
 - [ggml-org/llama.cpp#34199](https://github.com/ggml-org/llama.cpp/pull/34199): mtmd writes the video buffer to ffmpeg in 16 MiB chunks, so a single write of 4 GiB or more does not fail on Windows (December 2026).
 - [traefik/traefik#14545](https://github.com/traefik/traefik/pull/14545): the OpenTelemetry last-config-reload-success gauge uses the `s` unit (December 2026).
@@ -249,7 +250,7 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
 <details>
-<summary><b>22 in review</b> <sub>(opened 8-24 Dec 2026; listed until each is merged or closed)</sub></summary>
+<summary><b>21 in review</b> <sub>(opened 8-24 Dec 2026; listed until each is merged or closed)</sub></summary>
 <br>
 
 - **Prometheus:**
@@ -265,7 +266,6 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - **Prometheus community Helm charts** (opened 24 Dec 2026):
   - [helm-charts#7778](https://github.com/prometheus-community/helm-charts/pull/7778): kube-prometheus-stack renders the operator's documented `additionalPorts` and `scrapeTimeout` values, which no template used.
   - [helm-charts#7779](https://github.com/prometheus-community/helm-charts/pull/7779): prometheus-blackbox-exporter gives each HTTPRoute its own name, so a second route no longer clashes with the first.
-  - [helm-charts#7780](https://github.com/prometheus-community/helm-charts/pull/7780): prometheus-mongodb-exporter indents the ServiceMonitor `tlsConfig` under its key when `multiTarget` is on.
 - **Argo CD:** [argoproj/argo-cd#31606](https://github.com/argoproj/argo-cd/pull/31606): trim spaces around `exec.shells` and `resource.customLabels` entries.
 - **Supabase:**
   - [supabase/supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
@@ -345,7 +345,7 @@ From git, the GitHub API and CI logs, read-only: the headline numbers and contri
 - **6,569 commits:** default-branch commits in every repository I own or belong to, 24 Dec 2025 – 24 Dec 2026, across 38 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-24T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
 - **2,802 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including merged upstream ones.
 - **11,706 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API, read 21 Dec 2026.
-- **Upstream, 8 merged and 22 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 25 Dec 2026. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (25 Dec 2026) plus the four earlier entries listed above. In review: the 22 I opened from 8 to 24 Dec 2026 that were still open on 25 Dec 2026 (the latest eight opened 24 Dec); two older open pull requests from October 2026 are not listed.
+- **Upstream, 9 merged and 21 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 25 Dec 2026. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (25 Dec 2026) plus the four earlier entries listed above. In review: the 21 I opened from 8 to 24 Dec 2026 that were still open on 25 Dec 2026 (the latest seven opened 24 Dec); two older open pull requests from October 2026 are not listed.
 - **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp. The root commit of each (`git rev-list --max-parents=0`) is mine, and each has a successful production deployment and answered on its live address on 24 Dec 2026.
 - **53% of commits change a test:** 2,119 of my 3,985 non-merge commits on the default branch across 20 product repositories touch a test file, all history (BadaBhai counted from 26 Jun 2026): `git log --no-merges --name-only`, with test paths such as `tests/`, `__tests__/`, `spec/`, `e2e/`, `*.test.*`, `*.spec.*`, `test_*.py` and `*_test.go`.
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, with `git ls-tree` and `git grep`: route registrations, routed page modules, timestamped SQL migrations; test totals from CI on `main` that day.

@@ -29,7 +29,7 @@ New contributors are welcome: see the [good first issues](https://github.com/kpd
 - **Prometheus:** [reject a zero `remote_timeout`](https://github.com/prometheus/prometheus/pull/20786), which `promtool check config` used to pass while every request failed
 - **llama.cpp:** [video writes of 4 GiB or more no longer fail on Windows](https://github.com/ggml-org/llama.cpp/pull/34199), and [gguf-py can copy empty arrays](https://github.com/ggml-org/llama.cpp/pull/34095)
 - **Traefik:** [the right unit for an OpenTelemetry gauge](https://github.com/traefik/traefik/pull/14545)
-- **Prometheus Helm charts:** [templated kube-dns relabelings](https://github.com/prometheus-community/helm-charts/pull/7725) and [a distroless Alertmanager by default](https://github.com/prometheus-community/helm-charts/pull/7711)
+- **Prometheus Helm charts:** [templated kube-dns relabelings](https://github.com/prometheus-community/helm-charts/pull/7725), [a distroless Alertmanager by default](https://github.com/prometheus-community/helm-charts/pull/7711) and [a MongoDB exporter ServiceMonitor fix](https://github.com/prometheus-community/helm-charts/pull/7780)
 - **Kubernetes and Supabase:** documentation fixes ([1](https://github.com/kubernetes/kubernetes/pull/142729), [2](https://github.com/supabase/supabase/pull/54855))
 
 More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdagrt22+is%3Apublic+-user%3Akpdagrt22).
