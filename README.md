@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Prakash Kantumutchu (KP), Faridabad, Delhi NCR, India. Technical Product Manager at RVM CAD, where I own, lead and architect its four platforms. Also builds a public cloud, platform and Kubernetes security portfolio: zero-trust AWS in Terraform, Go security services for MCP, EKS GitOps, and Kubernetes supply-chain and runtime hardening. Roles: technical lead, backend and data, frontend, DevOps and infrastructure, cloud and Kubernetes security, AI guardrails, architecture, and product management. Former Air India A320 aircraft maintenance engineer. My rule: I verify, then ship.">
+  <img src="assets/hero-light.svg" width="100%" alt="Prakash Kantumutchu (KP), Faridabad, Delhi NCR, India. Technical Product Manager at RVM CAD, where I own, lead and architect its five platforms. Also builds a public cloud, platform and Kubernetes security portfolio: zero-trust AWS in Terraform, Go security services for MCP, EKS GitOps, and Kubernetes supply-chain and runtime hardening. Roles: technical lead, backend and data, frontend, DevOps and infrastructure, cloud and Kubernetes security, AI guardrails, architecture, and product management. Former Air India A320 aircraft maintenance engineer. My rule: I verify, then ship.">
 </picture>
 
 ### I build production platforms, and the guardrails that let AI touch them safely.
 
-Technical Product Manager at RVM CAD, where I own, lead and architect four platforms, from server to product. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
+Technical Product Manager at RVM CAD, where I own, lead and architect five platforms, from server to product. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
 
 **[thisiskp.in](https://thisiskp.in)** (case studies)&nbsp;&nbsp;·&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/prakash-kantumutchu)&nbsp;&nbsp;·&nbsp;&nbsp;[Email](mailto:k.prakashofficial@gmail.com)&nbsp;&nbsp;·&nbsp;&nbsp;[Full portfolio](PORTFOLIO.md)
 

@@ -6,7 +6,7 @@ The long version of [my profile](README.md).
 
 **Roles I cover:** technical lead · architecture · full-stack (backend, frontend, data) · DevOps and infrastructure · cloud and Kubernetes security · AI guardrails · technical product management
 
-By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and architect its four platforms. On my own products I run the whole chain myself, from DNS and mail records to the server, CI/CD, backend and frontend. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
+By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and architect its five platforms. On my own products I run the whole chain myself, from DNS and mail records to the server, CI/CD, backend and frontend. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
 
 <p align="center">
   <a href="https://thisiskp.in"><b>thisiskp.in</b></a> (case studies with sources)&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/prakash-kantumutchu">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:k.prakashofficial@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://strikehike.com">strikehike.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://paypal.me/kpdagrt22">Buy me a drink</a>
@@ -30,7 +30,7 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
   <sub>Live ranking via <a href="https://gitranks.com/profile/kpdagrt22">GitRanks</a> · updates automatically</sub>
 </p>
 
-- **Four platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal) and Team RVM ([live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam)).
+- **Five platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal), Team RVM ([live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam)) and the Student app (website live; Google Play release in progress).
 - **Guardrails before AI touches data:** read-only MCP connectors with bound identities and logged calls, an encrypted AI trace store, and model routing that falls back and caps spend.
 - **Solo, end to end, in public:** [strikehike.com](https://strikehike.com) ships from a [public repository](https://github.com/kpdagrt22/strikehike-monorepo) on every push to `main`, tests first.
 
@@ -124,7 +124,7 @@ A research site that sets the US macro record beside the planetary sky, date by 
 
 ### RVM CAD systems
 
-<sub>Company-owned code, described as on <a href="https://thisiskp.in/projects">thisiskp.in/projects</a>. Figures from git, the GitHub API and CI logs, 15 Nov 2026.</sub>
+<sub>Company-owned code, described as on <a href="https://thisiskp.in/projects">thisiskp.in/projects</a>. Figures from git, the GitHub API and CI logs, 15 Nov 2026 (Student app: 27 Dec 2026).</sub>
 
 | System | Status | Measured |
 | --- | --- | --- |
@@ -132,8 +132,9 @@ A research site that sets the US macro record beside the planetary sky, date by 
 | **[Job Portal](https://jobs.rvmcad.org)**: industrial hiring for candidates, verified employers and RVM's placement team | live | 399 of 866 commits, the most of anyone |
 | **Scheduler**: operations for a four-branch CAD/CAM training institute, from admissions and fees to attendance, HR and inventory | live, internal | API routes 116 → 692 and backend tests 0 → 3,640 since Apr 2026 |
 | **Team RVM**: RVM CAD's employee self-service Android app, [live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) | live on Google Play | 31 green deploys since 16 Oct 2026 |
+| **Student app**: RVM CAD's app for its own students; one Student API behind a website at [app.rvmcad.org](https://app.rvmcad.org) (English and Hindi) and a Flutter phone app | website live; Google Play release in progress | 131 of the Student API's 132 commits; a contract of 189 operations |
 
-On all four I am owner, lead and architect (BadaBhai with a team of three; the Scheduler since April 2026).
+On all five I am owner, lead and architect (BadaBhai with a team of three; the Scheduler since April 2026).
 
 <details>
 <summary>What I built on each, and what colleagues built</summary>
@@ -166,6 +167,12 @@ On all four I am owner, lead and architect (BadaBhai with a team of three; the S
 - Contract-first: OpenAPI 3.1 (137 paths, 163 operations), 1,321 contract tests, 2,735 tests on Node 20 and Node 24.
 - 41 additive, re-runnable migrations with rollback scripts; a merge to `main` deploys and waits until the health check reports the new commit.
 - Our mobile developer builds the Flutter app against my contract. The app is live on Google Play as [RVM Team](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) under RVM Beyond Private Limited (listing updated 21 Dec 2026). Push notifications are built and write to the log until the company's push-notification project is set up.
+
+**Student app**
+- The Student API lives inside the Scheduler's backend: 131 of its 132 commits are mine, including the first (14 Nov 2026).
+- Contract-first: a published OpenAPI 3.1 contract (RVM Student API 0.69.0, 164 paths, 189 operations) that the phone app and the website are built against.
+- Jobs with one-tap apply, a community with block and report, learning videos and interview packs, and fees by UPI or Razorpay.
+- Our mobile developer builds the Flutter app, and the website is shared work. The phone app's Google Play release is in progress; no user numbers are claimed.
 
 </details>
 
@@ -289,7 +296,7 @@ Aviation taught me that an inspection only counts if it could have found the fau
 **Air India**&nbsp;·&nbsp;Aircraft Maintenance Engineer (DGCA Category A), Airbus A320 family&nbsp;·&nbsp;Feb 2019 – Jan 2024<br>
 **Boven Technologies**&nbsp;·&nbsp;AIML Engineer: Python and LLM-backed services for client applications&nbsp;·&nbsp;Jan 2024 – Aug 2025<br>
 **Futurense Technologies**&nbsp;·&nbsp;ML-Ops Trainer for working engineers and postgraduate cohorts&nbsp;·&nbsp;Aug 2025 – Apr 2026<br>
-**RVM CAD** (RVM Beyond Private Limited)&nbsp;·&nbsp;Technical Product Manager; owner, lead and architect of its four platforms&nbsp;·&nbsp;Apr 2026 – present
+**RVM CAD** (RVM Beyond Private Limited)&nbsp;·&nbsp;Technical Product Manager; owner, lead and architect of its five platforms&nbsp;·&nbsp;Apr 2026 – present
 
 M.Tech, Cryogenics and Vacuum Technology, NIT Rourkela (2015–17)&nbsp;·&nbsp;B.Tech, Mechanical Engineering, JNTU Kakinada (2010–14)
 

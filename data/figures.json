@@ -554,6 +554,50 @@
       "cadence": "weekly"
     },
     {
+      "id": "student-api-commits-kp",
+      "value": 131,
+      "display": "131",
+      "label": "KP commits on the RVM Student API",
+      "measuredAt": "2026-12-27",
+      "method": "Default-branch commits to the Student API code in the Scheduler's backend, by login kpdagrt22",
+      "scope": "Student app",
+      "claim": "C247",
+      "cadence": "manual"
+    },
+    {
+      "id": "student-api-commits-all",
+      "value": 132,
+      "display": "132",
+      "label": "RVM Student API commits",
+      "measuredAt": "2026-12-27",
+      "method": "Default-branch commits to the Student API code in the Scheduler's backend",
+      "scope": "Student app",
+      "claim": "C247",
+      "cadence": "manual"
+    },
+    {
+      "id": "student-api-contract-paths",
+      "value": 164,
+      "display": "164",
+      "label": "paths in the RVM Student API contract",
+      "measuredAt": "2026-12-27",
+      "method": "Paths in the published OpenAPI 3.1 contract, RVM Student API 0.69.0",
+      "scope": "Student app",
+      "claim": "C247",
+      "cadence": "manual"
+    },
+    {
+      "id": "student-api-contract-operations",
+      "value": 189,
+      "display": "189",
+      "label": "operations in the RVM Student API contract",
+      "measuredAt": "2026-12-27",
+      "method": "Operations in the published OpenAPI 3.1 contract, RVM Student API 0.69.0",
+      "scope": "Student app",
+      "claim": "C247",
+      "cadence": "manual"
+    },
+    {
       "id": "sfc-commits-kp",
       "value": 99,
       "display": "99",
