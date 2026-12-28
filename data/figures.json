@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "CL15",
-  "measuredAt": "2026-12-26",
+  "measuredAt": "2026-12-28",
   "figures": [
     {
       "id": "commits-12m",
@@ -27,10 +27,10 @@
     },
     {
       "id": "github-contributions-12m",
-      "value": 12309,
-      "display": "12,309",
+      "value": 12738,
+      "display": "12,738",
       "label": "GitHub contributions in the last year",
-      "measuredAt": "2026-12-26",
+      "measuredAt": "2026-12-28",
       "method": "GitHub contribution graph total for the last year on github.com/kpdagrt22 (contributionCalendar.totalContributions); GitHub counts private-repository contributions without showing them",
       "scope": "GitHub",
       "claim": "C230",
@@ -624,7 +624,7 @@
       "value": 148,
       "display": "148",
       "label": "commits on StrikeHike main, all mine",
-      "measuredAt": "2026-12-26",
+      "measuredAt": "2026-12-28",
       "method": "git rev-list --count origin/main at e912a41",
       "scope": "StrikeHike",
       "claim": "C119",
@@ -635,7 +635,7 @@
       "value": 159,
       "display": "159",
       "label": "dated historical events in the StrikeHike archive",
-      "measuredAt": "2026-12-26",
+      "measuredAt": "2026-12-28",
       "method": "backend/data/historical_events.json in the public strikehike-monorepo",
       "scope": "StrikeHike",
       "claim": "C121",
