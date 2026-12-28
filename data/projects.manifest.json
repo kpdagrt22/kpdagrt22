@@ -447,8 +447,8 @@
       "source": "manual",
       "readmeSection": "Flagship work / Also built end to end",
       "firstDiscovered": "2026-11-03",
-      "lastMeaningfulActivity": "2026-12-26",
-      "lastPortfolioUpdate": "2026-12-26",
+      "lastMeaningfulActivity": "2026-12-27",
+      "lastPortfolioUpdate": "2026-12-28",
       "technologyEvidence": {
         "Astro": {
           "kind": "framework",
@@ -486,6 +486,21 @@
           "date": "2026-10-28T14:09:19Z",
           "url": "https://github.com/kpdagrt22/kpdagrt22/blob/44ea5277331e2dfc3344c7611b3271405e0b431d/README.md",
           "title": "Owner-approved profile README, section \"Flagship work / Also built end to end\""
+        },
+        {
+          "type": "pr",
+          "ref": "private:c99d231f029a279c",
+          "date": "2026-12-26T20:58:16Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:95ad812cc416b11f",
+          "date": "2026-12-26T20:23:10Z"
+        },
+        {
+          "type": "pr",
+          "ref": "private:2a1fa3b3371b5781",
+          "date": "2026-12-25T21:29:11Z"
         },
         {
           "type": "pr",
@@ -531,21 +546,6 @@
           "type": "pr",
           "ref": "private:876d384a7d5cd480",
           "date": "2026-12-21T20:49:46Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:e304dfe6cfc736b6",
-          "date": "2026-12-15T11:51:11Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:580c98cfdbb0c9b4",
-          "date": "2026-12-15T11:05:25Z"
-        },
-        {
-          "type": "pr",
-          "ref": "private:96df339da7d1ad87",
-          "date": "2026-12-15T10:08:43Z"
         }
       ]
     },
@@ -1105,10 +1105,38 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-15",
-      "lastMeaningfulActivity": "2026-12-26",
-      "lastPortfolioUpdate": "2026-12-26",
+      "lastMeaningfulActivity": "2026-12-28",
+      "lastPortfolioUpdate": "2026-12-28",
       "technologyEvidence": {},
       "evidence": [
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7797",
+          "date": "2026-12-28T08:14:11Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7797",
+          "title": "[prometheus-windows-exporter] Respect false for PodMonitor honorTimestamps and filterRunning"
+        },
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7789",
+          "date": "2026-12-27T18:00:44Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7789",
+          "title": "[prometheus] Render annotations of the server StatefulSet and DaemonSet"
+        },
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7786",
+          "date": "2026-12-26T19:30:17Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7786",
+          "title": "[prometheus-operator-admission-webhook] Use jobs.image.pullSecrets for the certgen jobs"
+        },
+        {
+          "type": "pr",
+          "ref": "prometheus-community/helm-charts#7779",
+          "date": "2026-12-26T19:17:10Z",
+          "url": "https://github.com/prometheus-community/helm-charts/pull/7779",
+          "title": "[prometheus-blackbox-exporter] Make HTTPRoute names unique"
+        },
         {
           "type": "pr",
           "ref": "prometheus-community/helm-charts#7784",
@@ -1142,14 +1170,15 @@
     {
       "id": "repo-aws-zero-trust-landing-zone-tf",
       "name": "aws-zero-trust-landing-zone-tf",
-      "shortDescription": "Modular Zero-Trust AWS Security Landing Zone in Terraform: GitHub Actions OIDC, KMS CMKs, VPC Endpoints, CloudTrail/GuardDuty/Security Hub, and ephemeral cost guardrails.",
+      "shortDescription": "A safe start for one AWS account, in Terraform: GitHub Actions without stored keys, a check for roles that trust too much, and an audit archive that nobody can delete.",
       "detailedDescription": null,
       "category": "project",
       "role": "repository owner",
       "status": null,
       "verifiedContributions": [],
       "technologies": [
-        "HCL"
+        "HCL",
+        "Python"
       ],
       "repo": "kpdagrt22/aws-zero-trust-landing-zone-tf",
       "repoUrl": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf",
@@ -1158,15 +1187,89 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-21",
-      "lastMeaningfulActivity": "2026-12-25",
-      "lastPortfolioUpdate": "2026-12-25",
+      "lastMeaningfulActivity": "2026-12-27",
+      "lastPortfolioUpdate": "2026-12-28",
       "technologyEvidence": {
         "HCL": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        },
+        "Python": {
           "kind": "language",
           "reason": "GitHub linguist: at least 3% of the repository's code"
         }
       },
       "evidence": [
+        {
+          "type": "release",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf@v0.2.0",
+          "date": "2026-12-27T10:21:19Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/releases/tag/v0.2.0",
+          "title": "v0.2.0"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#23",
+          "date": "2026-12-27T00:45:46Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/23",
+          "title": "feat(modules): let others use the modules in their own Terraform"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#22",
+          "date": "2026-12-27T00:18:24Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/22",
+          "title": "feat(bootstrap): lock the state with a file in S3 instead of DynamoDB"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#21",
+          "date": "2026-12-26T23:44:17Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/21",
+          "title": "feat(account-alerts): an email when somebody changes something dangerous"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#20",
+          "date": "2026-12-26T20:30:42Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/20",
+          "title": "fix(ci): keep the AWS account number out of public logs"
+        },
+        {
+          "type": "release",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf@v0.1.0",
+          "date": "2026-12-26T20:21:30Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/releases/tag/v0.1.0",
+          "title": "v0.1.0"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#18",
+          "date": "2026-12-26T06:42:58Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/18",
+          "title": "feat(audit-archive): keep records that nobody can delete"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#17",
+          "date": "2026-12-26T06:34:21Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/17",
+          "title": "feat(tools): find GitHub roles that trust too much"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#16",
+          "date": "2026-12-26T04:13:54Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/16",
+          "title": "docs: say what the project does, what it costs and what is not tested"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#15",
+          "date": "2026-12-26T04:11:10Z",
+          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/15",
+          "title": "fix(iam-oidc): ask for the GitHub repository instead of trusting this one"
+        },
         {
           "type": "pr",
           "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#8",
@@ -1180,55 +1283,6 @@
           "date": "2026-12-25T16:16:30Z",
           "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/7",
           "title": "fix(iam): stop CI from changing audit logs and recorders"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#6",
-          "date": "2026-12-25T16:11:42Z",
-          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/6",
-          "title": "fix(iam): stop the plan role from writing the state"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#5",
-          "date": "2026-12-21T07:04:21Z",
-          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/5",
-          "title": "fix(iam-oidc): support immutable GitHub OIDC subject IDs"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#4",
-          "date": "2026-12-20T14:13:56Z",
-          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/4",
-          "title": "feat(security): add security baseline and portfolio documentation"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#3",
-          "date": "2026-12-20T13:51:35Z",
-          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/3",
-          "title": "feat(foundation): add budgets, KMS, VPC, and live stacks"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#2",
-          "date": "2026-12-20T13:16:29Z",
-          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/2",
-          "title": "feat(iam-oidc): add GitHub OIDC plan and apply roles"
-        },
-        {
-          "type": "pr",
-          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf#1",
-          "date": "2026-12-20T12:33:49Z",
-          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/1",
-          "title": "feat(bootstrap): add hardened Terraform remote state backend"
-        },
-        {
-          "type": "repo",
-          "ref": "kpdagrt22/aws-zero-trust-landing-zone-tf",
-          "date": "2026-12-20T11:37:26Z",
-          "url": "https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf",
-          "title": "Repository created"
         }
       ]
     },
@@ -1252,8 +1306,8 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-21",
-      "lastMeaningfulActivity": "2026-12-26",
-      "lastPortfolioUpdate": "2026-12-26",
+      "lastMeaningfulActivity": "2026-12-27",
+      "lastPortfolioUpdate": "2026-12-28",
       "technologyEvidence": {
         "Go": {
           "kind": "language",
@@ -1267,87 +1321,87 @@
       "evidence": [
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#38",
-          "date": "2026-12-25T21:11:24Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/38",
-          "title": "feat(audit): read and export the audit trail"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#102",
+          "date": "2026-12-27T11:00:22Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/102",
+          "title": "docs: check release 0.5.0, and test against it"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#36",
-          "date": "2026-12-25T20:52:57Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/36",
-          "title": "feat(deploy): add a Helm chart"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#95",
+          "date": "2026-12-27T10:18:25Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/95",
+          "title": "release: prepare v0.5.0"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#37",
-          "date": "2026-12-25T20:48:16Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/37",
-          "title": "fix(oauth): end the sessions of a disabled client"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#94",
+          "date": "2026-12-27T08:56:53Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/94",
+          "title": "test: attack event streams, the policy and the search for personal data with random input"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#34",
-          "date": "2026-12-25T20:43:01Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/34",
-          "title": "feat(mcp): show agents only the tools they may call"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#91",
+          "date": "2026-12-27T08:44:07Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/91",
+          "title": "feat: releases that anyone can check, and scans of the project itself"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#32",
-          "date": "2026-12-25T05:33:27Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/32",
-          "title": "release: prepare v0.2.0"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#92",
+          "date": "2026-12-27T08:31:47Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/92",
+          "title": "fix: lose no requests while Kubernetes replaces the pods"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#30",
-          "date": "2026-12-24T16:58:29Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/30",
-          "title": "demo: add a script that steals a refresh token two ways"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#90",
+          "date": "2026-12-27T07:29:13Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/90",
+          "title": "fix: keep the shared rate limit when many calls arrive at once"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#16",
-          "date": "2026-12-24T06:04:41Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/16",
-          "title": "docs: add runnable examples for Playwright MCP and GitHub MCP"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#89",
+          "date": "2026-12-27T06:09:51Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/89",
+          "title": "test: upgrade from the last release while agents work, and go back"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#8",
-          "date": "2026-12-23T14:30:20Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/8",
-          "title": "guardrails: refuse requests that parsers read differently"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#88",
+          "date": "2026-12-27T06:01:46Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/88",
+          "title": "perf: handle almost three times as many calls"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#7",
-          "date": "2026-12-23T13:23:37Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/7",
-          "title": "release: build binaries and a container image from a version tag"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#87",
+          "date": "2026-12-27T05:48:43Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/87",
+          "title": "test: measure how fast the gateway is"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#6",
-          "date": "2026-12-23T13:10:56Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/6",
-          "title": "mcp: let standard MCP clients discover the gateway and connect"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#86",
+          "date": "2026-12-27T05:07:02Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/86",
+          "title": "feat: let the identity provider decide who may use which agent"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#5",
-          "date": "2026-12-23T09:55:07Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/5",
-          "title": "oauth: require an approver to sign in before issuing a code"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#85",
+          "date": "2026-12-27T03:47:54Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/85",
+          "title": "feat: put several MCP servers behind one gateway"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/mcp-oauth21-security-gateway#4",
-          "date": "2026-12-23T09:52:12Z",
-          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/4",
-          "title": "docs: lead with a one-command demo and state the limitations"
+          "ref": "kpdagrt22/mcp-oauth21-security-gateway#84",
+          "date": "2026-12-27T02:27:49Z",
+          "url": "https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/84",
+          "title": "feat: show agents only approved instructions of the MCP server"
         }
       ]
     },
@@ -1414,7 +1468,7 @@
     {
       "id": "repo-eks-gitops-platform-blueprint",
       "name": "eks-gitops-platform-blueprint",
-      "shortDescription": "EKS GitOps platform blueprint: Terraform EKS foundation, Cilium, Karpenter, Argo CD, External Secrets, observability, and CKA runbooks.",
+      "shortDescription": "A Kubernetes platform that gives AI agents access to internal tools, and limits what a tricked agent can do. With an attack you can replay. Argo CD, Cilium, Kyverno, Falco, MCP.",
       "detailedDescription": null,
       "category": "project",
       "role": "repository owner",
@@ -1431,8 +1485,8 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-25",
-      "lastMeaningfulActivity": "2026-12-26",
-      "lastPortfolioUpdate": "2026-12-26",
+      "lastMeaningfulActivity": "2026-12-28",
+      "lastPortfolioUpdate": "2026-12-28",
       "technologyEvidence": {
         "HCL": {
           "kind": "language",
@@ -1446,65 +1500,102 @@
       "evidence": [
         {
           "type": "pr",
-          "ref": "kpdagrt22/eks-gitops-platform-blueprint#6",
-          "date": "2026-12-25T18:51:16Z",
-          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/6",
-          "title": "feat(local): start the platform without AWS"
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#31",
+          "date": "2026-12-27T21:54:03Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/31",
+          "title": "feat(eks): use Cilium ENI pod networking for VPC-routable pods"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/eks-gitops-platform-blueprint#5",
-          "date": "2026-12-25T18:45:09Z",
-          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/5",
-          "title": "fix(gitops): let Argo CD install the platform on a new cluster"
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#30",
+          "date": "2026-12-27T11:29:57Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/30",
+          "title": "release: prepare v0.1.0"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/eks-gitops-platform-blueprint#4",
-          "date": "2026-12-25T06:16:11Z",
-          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/4",
-          "title": "fix(gateway): give the gateway its approvers and use the published image"
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#29",
+          "date": "2026-12-27T11:14:16Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/29",
+          "title": "feat: use version 0.5.0 of the gateway"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/eks-gitops-platform-blueprint#3",
-          "date": "2026-12-21T17:11:17Z",
-          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/3",
-          "title": "feat: add gateway chart, observability stack, and CKA runbooks (Mega-PR #3)"
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#25",
+          "date": "2026-12-27T02:23:34Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/25",
+          "title": "feat: test the backup and restore of the audit trail"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/eks-gitops-platform-blueprint#2",
-          "date": "2026-12-21T16:09:33Z",
-          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/2",
-          "title": "feat: add GitOps platform layer with Cilium, Karpenter, Argo CD, and ESO"
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#24",
+          "date": "2026-12-27T01:31:09Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/24",
+          "title": "feat: add an MCP server with one file"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/eks-gitops-platform-blueprint#1",
-          "date": "2026-12-21T12:10:31Z",
-          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/1",
-          "title": "feat: add EKS foundation Terraform and CI validation"
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#23",
+          "date": "2026-12-26T23:50:39Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/23",
+          "title": "feat(alerts): alerts and a dashboard for security events"
         },
         {
-          "type": "repo",
-          "ref": "kpdagrt22/eks-gitops-platform-blueprint",
-          "date": "2026-12-21T11:55:35Z",
-          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint",
-          "title": "Repository created"
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#22",
+          "date": "2026-12-26T22:34:59Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/22",
+          "title": "feat(gateway): use gateway 0.4.1"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#21",
+          "date": "2026-12-26T20:45:42Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/21",
+          "title": "feat(gateway): use gateway 0.4.0"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#20",
+          "date": "2026-12-26T07:08:26Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/20",
+          "title": "docs: rewrite the README for platform teams"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#19",
+          "date": "2026-12-26T06:57:51Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/19",
+          "title": "feat(local): replay an attack, and show what stops it"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#17",
+          "date": "2026-12-26T06:48:19Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/17",
+          "title": "feat(security): run the image policies and Falco in the cluster"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/eks-gitops-platform-blueprint#16",
+          "date": "2026-12-26T05:46:18Z",
+          "url": "https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/16",
+          "title": "feat(gateway): install the published chart"
         }
       ]
     },
     {
       "id": "repo-k8s-runtime-supplychain-hardening",
       "name": "k8s-runtime-supplychain-hardening",
-      "shortDescription": "CKS-aligned Kubernetes runtime, supply-chain, and sandboxing hardening blueprint (Kyverno, Cosign/Rekor, Syft, Trivy, Falco, gVisor)",
+      "shortDescription": "See which workloads break your security rules before you block anything. Then block, sandbox and watch: Kyverno policies, gVisor, Falco rules, signed images.",
       "detailedDescription": null,
       "category": "project",
       "role": "repository owner",
       "status": null,
       "verifiedContributions": [],
-      "technologies": [],
+      "technologies": [
+        "Go Template"
+      ],
       "repo": "kpdagrt22/k8s-runtime-supplychain-hardening",
       "repoUrl": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening",
       "liveUrl": "https://thisiskp.in/work/k8s-runtime-supplychain-hardening",
@@ -1512,65 +1603,98 @@
       "publication": "approved",
       "source": "auto",
       "firstDiscovered": "2026-12-25",
-      "lastMeaningfulActivity": "2026-12-25",
-      "lastPortfolioUpdate": "2026-12-25",
-      "technologyEvidence": {},
+      "lastMeaningfulActivity": "2026-12-27",
+      "lastPortfolioUpdate": "2026-12-28",
+      "technologyEvidence": {
+        "Go Template": {
+          "kind": "language",
+          "reason": "GitHub linguist: at least 3% of the repository's code"
+        }
+      },
       "evidence": [
         {
           "type": "pr",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#7",
-          "date": "2026-12-25T16:58:33Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/7",
-          "title": "ci: attack a real cluster"
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#37",
+          "date": "2026-12-27T10:21:12Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/37",
+          "title": "release: prepare v0.2.0"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#6",
-          "date": "2026-12-25T05:57:24Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/6",
-          "title": "fix(falco): alert on failed connections to the metadata service"
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#36",
+          "date": "2026-12-26T22:50:19Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/36",
+          "title": "feat: use the image of the new build workflow"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#5",
-          "date": "2026-12-25T05:50:52Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/5",
-          "title": "fix(policies): accept signed images and check debug containers"
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#35",
+          "date": "2026-12-26T22:32:38Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/35",
+          "title": "feat: a build workflow that any repository can use"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#4",
-          "date": "2026-12-21T19:16:19Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/4",
-          "title": "feat: add red-team verification harness and portfolio synthesis (Mega-PR #3)"
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#34",
+          "date": "2026-12-26T20:32:07Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/34",
+          "title": "docs: install the policies from the release"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#3",
-          "date": "2026-12-21T18:49:59Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/3",
-          "title": "feat: add gVisor sandboxing, Falco rules, and compliance benchmarks (Mega-PR #2)"
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#33",
+          "date": "2026-12-26T20:21:23Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/33",
+          "title": "release: prepare v0.1.0"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#2",
-          "date": "2026-12-21T18:12:38Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/2",
-          "title": "fix(ci): authenticate Cosign sign job to GHCR"
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#32",
+          "date": "2026-12-26T07:30:54Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/32",
+          "title": "feat(policies): exceptions that run out"
         },
         {
           "type": "pr",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#1",
-          "date": "2026-12-21T18:07:32Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/1",
-          "title": "feat: add supply-chain pipeline and Kyverno admission policies (Mega-PR #1)"
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#31",
+          "date": "2026-12-26T07:06:13Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/31",
+          "title": "ci: test with several versions of Kubernetes and Kyverno"
         },
         {
-          "type": "repo",
-          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening",
-          "date": "2026-12-21T17:29:55Z",
-          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening",
-          "title": "Repository created"
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#30",
+          "date": "2026-12-26T06:37:21Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/30",
+          "title": "fix(falco): report the shell of a debug container"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#29",
+          "date": "2026-12-26T06:22:12Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/29",
+          "title": "feat(policies): check which source code an image was built from"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#28",
+          "date": "2026-12-26T05:56:13Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/28",
+          "title": "feat(falco): watch any workload, and send the alerts to Slack"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#27",
+          "date": "2026-12-26T03:55:20Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/27",
+          "title": "docs: rewrite the README for people who run clusters"
+        },
+        {
+          "type": "pr",
+          "ref": "kpdagrt22/k8s-runtime-supplychain-hardening#26",
+          "date": "2026-12-26T03:43:37Z",
+          "url": "https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/26",
+          "title": "fix(policies): debug pods that are older than the policies"
         }
       ]
     },
@@ -1622,6 +1746,66 @@
           "date": "2026-12-25T18:53:21Z",
           "url": "https://github.com/kpdagrt22/mcp-order-guard/commit/97dedf49bd0c8632b085c153d31744e409cc37c6",
           "title": "Order guard for Swiggy's MCP servers"
+        }
+      ]
+    },
+    {
+      "id": "upstream-dexidp-dex",
+      "name": "dexidp/dex",
+      "shortDescription": "Merged pull requests to an upstream repository.",
+      "detailedDescription": null,
+      "category": "upstream",
+      "role": "contributor",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [],
+      "repo": "dexidp/dex",
+      "repoUrl": "https://github.com/dexidp/dex",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-28",
+      "lastMeaningfulActivity": "2026-12-26",
+      "lastPortfolioUpdate": "2026-12-28",
+      "technologyEvidence": {},
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "dexidp/dex#5349",
+          "date": "2026-12-26T14:22:56Z",
+          "url": "https://github.com/dexidp/dex/pull/5349",
+          "title": "fix: answer invalid_grant when the upstream issued no refresh token"
+        }
+      ]
+    },
+    {
+      "id": "upstream-project-zot-zot",
+      "name": "project-zot/zot",
+      "shortDescription": "Merged pull requests to an upstream repository.",
+      "detailedDescription": null,
+      "category": "upstream",
+      "role": "contributor",
+      "status": null,
+      "verifiedContributions": [],
+      "technologies": [],
+      "repo": "project-zot/zot",
+      "repoUrl": "https://github.com/project-zot/zot",
+      "liveUrl": null,
+      "visibility": "public",
+      "publication": "approved",
+      "source": "auto",
+      "firstDiscovered": "2026-12-28",
+      "lastMeaningfulActivity": "2026-12-27",
+      "lastPortfolioUpdate": "2026-12-28",
+      "technologyEvidence": {},
+      "evidence": [
+        {
+          "type": "pr",
+          "ref": "project-zot/zot#4904",
+          "date": "2026-12-26T19:02:19Z",
+          "url": "https://github.com/project-zot/zot/pull/4904",
+          "title": "fix(api): verify the LDAP server certificate over StartTLS"
         }
       ]
     }

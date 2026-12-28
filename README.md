@@ -45,7 +45,7 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 
 <!-- profile-intel:figures:start -->
 **Live figures**<br>
-**6,910** commits in 12 months <sub>(26 Dec 2026)</sub> · **2,962** merged pull requests <sub>(26 Dec 2026)</sub> · **12,309** GitHub contributions in the last year <sub>(26 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
+**6,910** commits in 12 months <sub>(26 Dec 2026)</sub> · **2,962** merged pull requests <sub>(26 Dec 2026)</sub> · **12,738** GitHub contributions in the last year <sub>(28 Dec 2026)</sub> · **5** deployed systems whose first commit is mine
 <!-- profile-intel:figures:end -->
 
 <details>
@@ -59,8 +59,8 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 </picture>
 
 <!-- profile-intel:stack:start -->
-**In active use** <sub>(from projects with meaningful GitHub activity in the 90 days to 26 Dec 2026: languages by GitHub's byte count, frameworks only when a dependency manifest declares them and the code imports them)</sub><br>
-Languages: Go, HCL, JavaScript, Python, TypeScript<br>
+**In active use** <sub>(from projects with meaningful GitHub activity in the 90 days to 28 Dec 2026: languages by GitHub's byte count, frameworks only when a dependency manifest declares them and the code imports them)</sub><br>
+Languages: Go, Go Template, HCL, JavaScript, Python, TypeScript<br>
 Frameworks and libraries: Astro, FastAPI, Next.js, pandas, Playwright, PyArrow, Pydantic, pytest, React, Tailwind CSS, three.js, Vitest, Zod
 <!-- profile-intel:stack:end -->
 
@@ -69,25 +69,25 @@ Frameworks and libraries: Astro, FastAPI, Next.js, pandas, Playwright, PyArrow, 
 
 <sub>Refreshed weekly from my GitHub activity by an automated job that filters out noise (bots, merges, formatting, lockfiles, small docs edits, reverts). Private repositories are named, never linked.</sub>
 
-- **[eks-gitops-platform-blueprint](https://thisiskp.in/work/eks-gitops-platform-blueprint)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/eks-gitops-platform-blueprint)&nbsp;·&nbsp;last change 26 Dec 2026<br>
-  EKS GitOps platform blueprint: Terraform EKS foundation, Cilium, Karpenter, Argo CD, External Secrets, observability, and CKA runbooks.<br>
-  Recent: [feat(local): start the platform without AWS](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/6) · [fix(gitops): let Argo CD install the platform on a new cluster](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/5) · [fix(gateway): give the gateway its approvers and use the published image](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/4)<br>
+- **[eks-gitops-platform-blueprint](https://thisiskp.in/work/eks-gitops-platform-blueprint)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/eks-gitops-platform-blueprint)&nbsp;·&nbsp;last change 28 Dec 2026<br>
+  A Kubernetes platform that gives AI agents access to internal tools, and limits what a tricked agent can do. With an attack you can replay. Argo CD, Cilium, Kyverno, Falco, MCP.<br>
+  Recent: [feat(eks): use Cilium ENI pod networking for VPC-routable pods](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/31) · [release: prepare v0.1.0](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/30) · [feat: use version 0.5.0 of the gateway](https://github.com/kpdagrt22/eks-gitops-platform-blueprint/pull/29)<br>
   <sub>HCL, Python</sub>
-- **[mcp-oauth21-security-gateway](https://thisiskp.in/work/mcp-oauth21-security-gateway)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)&nbsp;·&nbsp;last change 26 Dec 2026<br>
-  OAuth 2.1 gateway for MCP servers: per-agent tokens, per-tool policy and an encrypted audit trail.<br>
-  Recent: [feat(audit): read and export the audit trail](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/38) · [feat(deploy): add a Helm chart](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/36) · [fix(oauth): end the sessions of a disabled client](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/pull/37)<br>
-  <sub>Go, HCL</sub>
-- **mcp-order-guard**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/mcp-order-guard)&nbsp;·&nbsp;last change 26 Dec 2026<br>
-  Holds every Swiggy order from an AI agent until a person approves the exact cart. Lab project, not made by Swiggy.<br>
-  Recent: [Repository created](https://github.com/kpdagrt22/mcp-order-guard) · [Fix the findings of a second review](https://github.com/kpdagrt22/mcp-order-guard/commit/b4d93d7eab0d9d2bc002047fe00e32280ccae884) · [Order guard for Swiggy's MCP servers](https://github.com/kpdagrt22/mcp-order-guard/commit/97dedf49bd0c8632b085c153d31744e409cc37c6)<br>
-  <sub>TypeScript</sub>
-- **prometheus-community/helm-charts**&nbsp;·&nbsp;[upstream](https://github.com/prometheus-community/helm-charts)&nbsp;·&nbsp;last change 26 Dec 2026<br>
+- **prometheus-community/helm-charts**&nbsp;·&nbsp;[upstream](https://github.com/prometheus-community/helm-charts)&nbsp;·&nbsp;last change 28 Dec 2026<br>
   Merged pull requests to an upstream repository.<br>
-  Recent: [\[prometheus-postgres-exporter\] Fix ServiceMonitor namespaceSelector and multipleTarget tlsConfig](https://github.com/prometheus-community/helm-charts/pull/7784) · [\[prometheus-mongodb-exporter\] Fix ServiceMonitor tlsConfig indentation with multiTarget](https://github.com/prometheus-community/helm-charts/pull/7780) · [\[kube-prometheus-stack\] Render kubeDns dnsmasqRelabelings with tpl](https://github.com/prometheus-community/helm-charts/pull/7725)
+  Recent: [\[prometheus-windows-exporter\] Respect false for PodMonitor honorTimestamps and filterRunning](https://github.com/prometheus-community/helm-charts/pull/7797) · [\[prometheus\] Render annotations of the server StatefulSet and DaemonSet](https://github.com/prometheus-community/helm-charts/pull/7789) · [\[prometheus-operator-admission-webhook\] Use jobs.image.pullSecrets for the certgen jobs](https://github.com/prometheus-community/helm-charts/pull/7786)
+- **[aws-zero-trust-landing-zone-tf](https://thisiskp.in/work/aws-zero-trust-landing-zone)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf)&nbsp;·&nbsp;last change 27 Dec 2026<br>
+  A safe start for one AWS account, in Terraform: GitHub Actions without stored keys, a check for roles that trust too much, and an audit archive that nobody can delete.<br>
+  Recent: [v0.2.0](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/releases/tag/v0.2.0) · [feat(modules): let others use the modules in their own Terraform](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/23) · [feat(bootstrap): lock the state with a file in S3 instead of DynamoDB](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf/pull/22)<br>
+  <sub>HCL, Python</sub>
+- **[k8s-runtime-supplychain-hardening](https://thisiskp.in/work/k8s-runtime-supplychain-hardening)**&nbsp;·&nbsp;[source](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)&nbsp;·&nbsp;last change 27 Dec 2026<br>
+  See which workloads break your security rules before you block anything. Then block, sandbox and watch: Kyverno policies, gVisor, Falco rules, signed images.<br>
+  Recent: [release: prepare v0.2.0](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/37) · [feat: use the image of the new build workflow](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/36) · [feat: a build workflow that any repository can use](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening/pull/35)<br>
+  <sub>Go Template</sub>
 <!-- profile-intel:recent:end -->
 
 <!-- profile-intel:updated:start -->
-<sub>Latest engineering work and In active use last changed on 26 Dec 2026, generated by <a href="https://github.com/kpdagrt22/kpdagrt22/tree/main/tools/profile-intel">profile-intel</a> from GitHub activity.</sub>
+<sub>Latest engineering work and In active use last changed on 28 Dec 2026, generated by <a href="https://github.com/kpdagrt22/kpdagrt22/tree/main/tools/profile-intel">profile-intel</a> from GitHub activity.</sub>
 <!-- profile-intel:updated:end -->
 
 </details>
