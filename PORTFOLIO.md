@@ -15,7 +15,7 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
-  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API, measured 26 December 2026: 6,910 commits to main branches in the last 12 months across 41 repositories; 2,962 merged pull requests authored, across all repositories; 12,309 GitHub contributions in the last year; 5 deployed systems whose first commit is mine.">
+  <img src="assets/numbers-light.svg" width="100%" alt="By the numbers, from git and the GitHub API, measured 29 December 2026: 7,129 commits to main branches in the last 12 months across 41 repositories; 3,130 merged pull requests authored, across all repositories; 12,912 GitHub contributions in the last year; 5 deployed systems whose first commit is mine.">
 </picture>
 
 <sub>Method and commands at the end of the page.</sub>
@@ -243,9 +243,13 @@ Aviation taught me that an inspection only counts if it could have found the fau
 
 ### Upstream contributions
 
-**14** merged · **20** in review · thirteen projects (Prometheus, Prometheus Operator, Kubernetes, llama.cpp, Argo CD, Supabase, Deno, containerd, Traefik, Dex, zot, Grafana Loki, pandas) <sub>(status checked 27 Dec 2026)</sub>
+**18** merged across nine projects (Prometheus, Prometheus community Helm charts, Kubernetes, llama.cpp, Traefik, Supabase, Dex, zot, Home Assistant) · **39** in review across 28 projects <sub>(status checked 29 Dec 2026)</sub>
 
 **Merged**
+- [dexidp/dex#5354](https://github.com/dexidp/dex/pull/5354): with the Keystone connector, a mistyped password shows the login form with "Invalid username and password" instead of an HTTP 500 (December 2026).
+- [home-assistant/core#200125](https://github.com/home-assistant/core/pull/200125): the Whirlpool setup form keeps the values you entered after an error (December 2026).
+- [prometheus-community/helm-charts#7797](https://github.com/prometheus-community/helm-charts/pull/7797): prometheus-windows-exporter's PodMonitor keeps `honorTimestamps: false` and `filterRunning: false` instead of dropping or flipping them (December 2026).
+- [prometheus-community/helm-charts#7789](https://github.com/prometheus-community/helm-charts/pull/7789): the prometheus chart renders `server.statefulSet.annotations` and `server.daemonSet.annotations`, which `values.yaml` offered but no template used (December 2026).
 - [prometheus-community/helm-charts#7786](https://github.com/prometheus-community/helm-charts/pull/7786): prometheus-operator-admission-webhook gives the certgen jobs the documented `jobs.image.pullSecrets`, which no template used (December 2026).
 - [prometheus-community/helm-charts#7779](https://github.com/prometheus-community/helm-charts/pull/7779): prometheus-blackbox-exporter gives each HTTPRoute its own name, so a second route no longer clashes with the first (December 2026).
 - [project-zot/zot#4904](https://github.com/project-zot/zot/pull/4904): LDAP over StartTLS works with certificate verification on; before, it only worked with `skipVerify: true` (December 2026).
@@ -262,24 +266,23 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
 <details>
-<summary><b>20 in review</b> <sub>(opened 8-24 Dec 2026; listed until each is merged or closed)</sub></summary>
+<summary><b>39 in review</b> <sub>(opened 8-28 Dec 2026; listed until each is merged or closed)</sub></summary>
 <br>
 
 - **Prometheus:**
   - [prometheus#20871](https://github.com/prometheus/prometheus/pull/20871): reject a zero Alertmanager `timeout`, the follow-up to #20786.
   - [client_python#1316](https://github.com/prometheus/client_python/pull/1316): the multiprocess collector finds its files when the directory path contains glob characters, such as `[1]` (opened 24 Dec 2026).
-  - [postgres_exporter#1519](https://github.com/prometheus-community/postgres_exporter/pull/1519): the mixin's `PostgresTablesNotVaccumed` alert can fire; it compared the evaluation time, not the time of the last vacuum (opened 24 Dec 2026).
+  - [postgres_exporter#1519](https://github.com/prometheus-community/postgres_exporter/pull/1519): the mixin's `PostgresTablesNotVaccumed` alert can fire: it compared the evaluation time, not the time of the last vacuum (opened 24 Dec 2026).
   - [client_golang#2277](https://github.com/prometheus/client_golang/pull/2277): decode API errors sent with any status code.
   - [node_exporter#3946](https://github.com/prometheus/node_exporter/pull/3946): hwmon power-meter accuracy parsing and scaling.
   - [mysqld_exporter#1137](https://github.com/prometheus/mysqld_exporter/pull/1137): `/-/reload` returns 500 when the reload fails.
   - [statsd_exporter#781](https://github.com/prometheus/statsd_exporter/pull/781): the relay keeps relaying after a failed send.
   - [snmp_exporter#1747](https://github.com/prometheus/snmp_exporter/pull/1747): reject a non-hex `snmp_engineid` with 400.
 - **Prometheus Operator:** [prometheus-operator/prometheus-operator#9141](https://github.com/prometheus-operator/prometheus-operator/pull/9141): reject a zero `remoteTimeout` in remote write and remote read, the operator side of prometheus#20786 (opened 24 Dec 2026).
-- **Prometheus community Helm charts** (opened 24 Dec 2026):
-  - [helm-charts#7778](https://github.com/prometheus-community/helm-charts/pull/7778): kube-prometheus-stack renders the operator's documented `additionalPorts` and `scrapeTimeout` values, which no template used.
+- **Prometheus community Helm charts:** [prometheus-community/helm-charts#7778](https://github.com/prometheus-community/helm-charts/pull/7778): kube-prometheus-stack renders the operator's documented `additionalPorts` and `scrapeTimeout` values, which no template used (opened 24 Dec 2026).
 - **Argo CD:** [argoproj/argo-cd#31606](https://github.com/argoproj/argo-cd/pull/31606): trim spaces around `exec.shells` and `resource.customLabels` entries.
 - **Supabase:**
-  - [supabase/supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
+  - [supabase-js#3051](https://github.com/supabase/supabase-js/pull/3051): storage drops the client Content-Type for multipart uploads.
   - [supabase#55672](https://github.com/supabase/supabase/pull/55672): remove the nonexistent `pool_size` key from the Supabase branching config example (opened 21 Dec 2026).
   - [supabase-csharp#1234](https://github.com/supabase/supabase-csharp/pull/1234): the C# client quotes filter columns named like a request option, such as `limit`, which PostgREST otherwise reads as the option (opened 24 Dec 2026).
   - [wrappers#710](https://github.com/supabase/wrappers/pull/710): add five missing commas to the DuckDB, S3 and Slack examples, which saved the wrong Vault secret or did not parse (opened 24 Dec 2026).
@@ -288,6 +291,26 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - **containerd:** [containerd/containerd#14778](https://github.com/containerd/containerd/pull/14778): `ctr pull --local` honours `--max-concurrent-downloads`.
 - **Grafana Loki:** [grafana/loki#27184](https://github.com/grafana/loki/pull/27184): LogQL accepts `offset` as a label name, as in `unwrap offset`.
 - **pandas:** [pandas-dev/pandas#73089](https://github.com/pandas-dev/pandas/pull/73089): `json_normalize` no longer raises `TypeError` on a null partway along `record_path`.
+- **Datadog Operator:** [DataDog/datadog-operator#4014](https://github.com/DataDog/datadog-operator/pull/4014): with the Cluster Agent disabled, the controller no longer creates and deletes its RBAC on every reconcile (opened 25 Dec 2026).
+- **Argo Rollouts:** [argoproj/argo-rollouts#5342](https://github.com/argoproj/argo-rollouts/pull/5342): web metrics with `insecure: true` respect `HTTP_PROXY`, `HTTPS_PROXY` and `NO_PROXY` (opened 25 Dec 2026).
+- **AWS Controllers for Kubernetes:**
+  - [ec2-controller#435](https://github.com/aws-controllers-k8s/ec2-controller/pull/435): a VPC no longer detaches a removed CIDR block again on every reconcile, and the block can be added back (opened 25 Dec 2026).
+  - [rds-controller#346](https://github.com/aws-controllers-k8s/rds-controller/pull/346): a `DBInstance` ignores availability-zone changes, such as a Multi-AZ failover, that no update can resolve (opened 26 Dec 2026).
+- **melange:** [chainguard-dev/melange#2795](https://github.com/chainguard-dev/melange/pull/2795): a nested pipeline input resolves in the right pipeline when the parent and the child use the same input name (opened 25 Dec 2026).
+- **Cloud Custodian:** [cloud-custodian/cloud-custodian#11469](https://github.com/cloud-custodian/cloud-custodian/pull/11469): the `iam-analyzer` filter reads every page of findings and no longer fails when one resource name contains another (opened 25 Dec 2026).
+- **Elastic Cloud on Kubernetes:** [elastic/cloud-on-k8s#10011](https://github.com/elastic/cloud-on-k8s/pull/10011): reordering the SANs no longer issues a new HTTP certificate and restarts the Pods (opened 25 Dec 2026).
+- **Grafana Terraform provider:** [grafana/terraform-provider-grafana#3219](https://github.com/grafana/terraform-provider-grafana/pull/3219): the `grafana_dashboard` data source can read dashboards in the v2 schema, so tabs survive a read and a write (opened 25 Dec 2026).
+- **Istio:** [istio/istio#63606](https://github.com/istio/istio/pull/63606): istio-agent stops logging a failed application scrape at error level on every scrape while the application is down (opened 25 Dec 2026).
+- **CrowdStrike Terraform provider:** [CrowdStrike/terraform-provider-crowdstrike#561](https://github.com/CrowdStrike/terraform-provider-crowdstrike/pull/561): when attaching host groups to a prevention policy fails partway, the state keeps the groups that were attached (opened 26 Dec 2026).
+- **Keycloak Terraform provider:** [keycloak/terraform-provider-keycloak#1884](https://github.com/keycloak/terraform-provider-keycloak/pull/1884): importing a `keycloak_custom_identity_provider_mapper` fills in its `extra_config` (opened 26 Dec 2026).
+- **step-issuer:** [smallstep/step-issuer#397](https://github.com/smallstep/step-issuer/pull/397): step-issuer leaves CertificateRequests for cert-manager's own issuers alone instead of retrying or even signing them (opened 26 Dec 2026).
+- **Zscaler ZIA Terraform provider:** [zscaler/terraform-provider-zia#639](https://github.com/zscaler/terraform-provider-zia/pull/639): `capture_pcap` is sent for firewall DNS and IPS rules, so an update no longer turns packet capture off (opened 26 Dec 2026).
+- **Argo Workflows:** [argoproj/argo-workflows#18289](https://github.com/argoproj/argo-workflows/pull/18289): HTTP templates time out after 30 seconds by default (opened 27 Dec 2026).
+- **Flux:** [fluxcd/pkg#1418](https://github.com/fluxcd/pkg/pull/1418): submodule updates send the repository's credentials only to its own origin, not to every host in `.gitmodules` (opened 27 Dec 2026).
+- **llama.cpp:** [ggml-org/llama.cpp#36086](https://github.com/ggml-org/llama.cpp/pull/36086): the Jinja `format` filter fills printf-style fields such as `%s` and `%.1f` (opened 27 Dec 2026).
+- **Pomerium:** [pomerium/pomerium#7270](https://github.com/pomerium/pomerium/pull/7270): the disconnect and refresh endpoints of the MCP routes page require login, like the page itself (opened 27 Dec 2026).
+- **Google Cloud Terraform provider:** [GoogleCloudPlatform/magic-modules#21270](https://github.com/GoogleCloudPlatform/magic-modules/pull/21270): a Cloud SQL instance stops planning to remove an empty `psc_config` after Private Service Connect was turned off (opened 28 Dec 2026).
+- **Traefik:** [traefik/traefik#14701](https://github.com/traefik/traefik/pull/14701): the metrics reference lists the names Traefik really sends to Datadog, StatsD and InfluxDB2 (opened 28 Dec 2026).
 
 </details>
 
@@ -351,12 +374,12 @@ Based in Faridabad, Delhi NCR, India. Open to remote, hybrid and on-site roles, 
 <summary><sub>How the numbers on this page were measured</sub></summary>
 <br>
 
-From git, the GitHub API and CI logs, read-only: the headline numbers and upstream counts on 26 Dec 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
+From git, the GitHub API and CI logs, read-only: the headline numbers and upstream counts on 29 Dec 2026; per-project figures are dated where they appear. Only commits and pull requests made under my own identities count as mine, including the ones I made with AI coding agents; commits by colleagues, shared accounts and bots don't.
 
-- **6,910 commits:** default-branch commits in every repository I own or belong to, 26 Dec 2025 – 26 Dec 2026, across 41 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-26T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
-- **2,962 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including merged upstream ones.
-- **12,309 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API, read 26 Dec 2026 by the weekly profile-intel job.
-- **Upstream, 14 merged and 20 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 27 Dec 2026. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (27 Dec 2026). In review: the 20 I opened from 8 to 24 Dec 2026 that were still open on 27 Dec 2026 (the latest six opened 24 Dec); two older open pull requests from October 2026 and 13 newer ones opened on 25 and 26 Dec 2026 are not listed.
+- **7,129 commits:** default-branch commits in every repository I own or belong to, 29 Dec 2025 – 29 Dec 2026, across 41 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-29T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
+- **3,130 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including merged upstream ones.
+- **12,912 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API, read 29 Dec 2026.
+- **Upstream, 18 merged and 39 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 29 Dec 2026. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (29 Dec 2026). In review: the 39 I opened from 8 to 28 Dec 2026 that were still open on 29 Dec 2026; two older open pull requests from October 2026 are not listed. Not counted: a SigNoz fix of mine that a maintainer merged on 29 Dec 2026 inside their own pull request, [SigNoz/signoz-mcp-server#584](https://github.com/SigNoz/signoz-mcp-server/pull/584), with me as co-author.
 - **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp. The root commit of each (`git rev-list --max-parents=0`) is mine, and each has a successful production deployment and answered on its live address on 24 Dec 2026.
 - **53% of commits change a test:** 2,119 of my 3,985 non-merge commits on the default branch across 20 product repositories touch a test file, all history (BadaBhai counted from 26 Jun 2026): `git log --no-merges --name-only`, with test paths such as `tests/`, `__tests__/`, `spec/`, `e2e/`, `*.test.*`, `*.spec.*`, `test_*.py` and `*_test.go`.
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, with `git ls-tree` and `git grep`: route registrations, routed page modules, timestamped SQL migrations; test totals from CI on `main` that day.
