@@ -35,6 +35,7 @@ New contributors are welcome: see the [good first issues](https://github.com/kpd
 - **Dex and zot:** [a clear answer when a login can no longer be refreshed](https://github.com/dexidp/dex/pull/5349), [a login form instead of a 500 after a mistyped Keystone password](https://github.com/dexidp/dex/pull/5354), and [LDAP over StartTLS with certificate checks on](https://github.com/project-zot/zot/pull/4904)
 - **Home Assistant:** [the Whirlpool setup form keeps what you typed after an error](https://github.com/home-assistant/core/pull/200125)
 - **SigNoz:** co-author of a merged fix in its MCP server. Documentation sections are no longer cut off at code comments ([1](https://github.com/SigNoz/signoz-mcp-server/pull/584))
+- **pandas:** [`json_normalize` no longer fails on a null partway along `record_path`](https://github.com/pandas-dev/pandas/pull/73089)
 - **Kubernetes and Supabase:** documentation fixes ([1](https://github.com/kubernetes/kubernetes/pull/142729), [2](https://github.com/supabase/supabase/pull/54855))
 
 More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdagrt22+is%3Apublic+-user%3Akpdagrt22).

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "CL15",
-  "measuredAt": "2026-12-29",
+  "measuredAt": "2026-12-31",
   "figures": [
     {
       "id": "commits-12m",
@@ -38,22 +38,22 @@
     },
     {
       "id": "upstream-merged-prs",
-      "value": 18,
-      "display": "18",
+      "value": 19,
+      "display": "19",
       "label": "merged upstream pull requests",
-      "measuredAt": "2026-12-29",
-      "method": "GitHub search: merged PRs authored by kpdagrt22 in repositories outside kpdagrt22 and outside the organisations KP works for, re-checked 29 Dec 2026",
+      "measuredAt": "2026-12-31",
+      "method": "GitHub search: merged PRs authored by kpdagrt22 in repositories outside kpdagrt22 and outside the organisations KP works for, re-checked 31 Dec 2026",
       "scope": "GitHub",
       "claim": "C231",
       "cadence": "manual"
     },
     {
       "id": "upstream-open-prs",
-      "value": 39,
-      "display": "39",
+      "value": 38,
+      "display": "38",
       "label": "upstream pull requests in review",
-      "measuredAt": "2026-12-29",
-      "method": "Open upstream PRs opened 8-28 Dec 2026, listed on the page and still open 29 Dec 2026; two older open PRs from October 2026 are not listed",
+      "measuredAt": "2026-12-31",
+      "method": "Open upstream PRs opened 8-28 Dec 2026, listed on the page and still open 31 Dec 2026; two older open PRs from October 2026 are not listed",
       "scope": "GitHub",
       "claim": "C232",
       "cadence": "manual"

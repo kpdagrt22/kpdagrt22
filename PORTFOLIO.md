@@ -243,9 +243,10 @@ Aviation taught me that an inspection only counts if it could have found the fau
 
 ### Upstream contributions
 
-**18** merged across nine projects (Prometheus, Prometheus community Helm charts, Kubernetes, llama.cpp, Traefik, Supabase, Dex, zot, Home Assistant) · **39** in review across 28 projects <sub>(status checked 29 Dec 2026)</sub>
+**19** merged across ten projects (Prometheus, Prometheus community Helm charts, Kubernetes, llama.cpp, Traefik, Supabase, Dex, zot, Home Assistant, pandas) · **38** in review across 27 projects <sub>(status checked 31 Dec 2026)</sub>
 
 **Merged**
+- [pandas-dev/pandas#73089](https://github.com/pandas-dev/pandas/pull/73089): `json_normalize` no longer raises `TypeError` on a null partway along `record_path` (December 2026).
 - [dexidp/dex#5354](https://github.com/dexidp/dex/pull/5354): with the Keystone connector, a mistyped password shows the login form with "Invalid username and password" instead of an HTTP 500 (December 2026).
 - [home-assistant/core#200125](https://github.com/home-assistant/core/pull/200125): the Whirlpool setup form keeps the values you entered after an error (December 2026).
 - [prometheus-community/helm-charts#7797](https://github.com/prometheus-community/helm-charts/pull/7797): prometheus-windows-exporter's PodMonitor keeps `honorTimestamps: false` and `filterRunning: false` instead of dropping or flipping them (December 2026).
@@ -266,7 +267,7 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
 <details>
-<summary><b>39 in review</b> <sub>(opened 8-28 Dec 2026; listed until each is merged or closed)</sub></summary>
+<summary><b>38 in review</b> <sub>(opened 8-28 Dec 2026; listed until each is merged or closed)</sub></summary>
 <br>
 
 - **Prometheus:**
@@ -290,7 +291,6 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - **Deno:** [denoland/deno#37324](https://github.com/denoland/deno/pull/37324): Node-compatible zstd decompression decodes every frame, not only the first.
 - **containerd:** [containerd/containerd#14778](https://github.com/containerd/containerd/pull/14778): `ctr pull --local` honours `--max-concurrent-downloads`.
 - **Grafana Loki:** [grafana/loki#27184](https://github.com/grafana/loki/pull/27184): LogQL accepts `offset` as a label name, as in `unwrap offset`.
-- **pandas:** [pandas-dev/pandas#73089](https://github.com/pandas-dev/pandas/pull/73089): `json_normalize` no longer raises `TypeError` on a null partway along `record_path`.
 - **Datadog Operator:** [DataDog/datadog-operator#4014](https://github.com/DataDog/datadog-operator/pull/4014): with the Cluster Agent disabled, the controller no longer creates and deletes its RBAC on every reconcile (opened 25 Dec 2026).
 - **Argo Rollouts:** [argoproj/argo-rollouts#5342](https://github.com/argoproj/argo-rollouts/pull/5342): web metrics with `insecure: true` respect `HTTP_PROXY`, `HTTPS_PROXY` and `NO_PROXY` (opened 25 Dec 2026).
 - **AWS Controllers for Kubernetes:**
@@ -379,7 +379,7 @@ From git, the GitHub API and CI logs, read-only: the headline numbers and upstre
 - **7,129 commits:** default-branch commits in every repository I own or belong to, 29 Dec 2025 – 29 Dec 2026, across 41 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-29T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
 - **3,130 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including merged upstream ones.
 - **12,912 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API, read 29 Dec 2026.
-- **Upstream, 18 merged and 39 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 29 Dec 2026. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (29 Dec 2026). In review: the 39 I opened from 8 to 28 Dec 2026 that were still open on 29 Dec 2026; two older open pull requests from October 2026 are not listed. Not counted: a SigNoz fix of mine that a maintainer merged on 29 Dec 2026 inside their own pull request, [SigNoz/signoz-mcp-server#584](https://github.com/SigNoz/signoz-mcp-server/pull/584), with me as co-author.
+- **Upstream, 19 merged and 38 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 31 Dec 2026. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (31 Dec 2026). In review: the 38 I opened from 8 to 28 Dec 2026 that were still open on 31 Dec 2026; two older open pull requests from October 2026 are not listed. Not counted: a SigNoz fix of mine that a maintainer merged on 29 Dec 2026 inside their own pull request, [SigNoz/signoz-mcp-server#584](https://github.com/SigNoz/signoz-mcp-server/pull/584), with me as co-author.
 - **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp. The root commit of each (`git rev-list --max-parents=0`) is mine, and each has a successful production deployment and answered on its live address on 24 Dec 2026.
 - **53% of commits change a test:** 2,119 of my 3,985 non-merge commits on the default branch across 20 product repositories touch a test file, all history (BadaBhai counted from 26 Jun 2026): `git log --no-merges --name-only`, with test paths such as `tests/`, `__tests__/`, `spec/`, `e2e/`, `*.test.*`, `*.spec.*`, `test_*.py` and `*_test.go`.
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, with `git ls-tree` and `git grep`: route registrations, routed page modules, timestamped SQL migrations; test totals from CI on `main` that day.
