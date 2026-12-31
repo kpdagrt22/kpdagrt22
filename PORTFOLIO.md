@@ -6,7 +6,7 @@ The long version of [my profile](README.md).
 
 **Roles I cover:** technical lead · architecture · full-stack (backend, frontend, data) · DevOps and infrastructure · cloud and Kubernetes security · AI guardrails · technical product management
 
-By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and architect its five platforms. On my own products I run the whole chain myself, from DNS and mail records to the server, CI/CD, backend and frontend. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
+I'm Lead Platform & Security Engineer at RVM CAD, where I own, lead and architect its five platforms. On my own products I run the whole chain myself, from DNS and mail records to the server, CI/CD, backend and frontend. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
 
 <p align="center">
   <a href="https://thisiskp.in"><b>thisiskp.in</b></a> (case studies with sources)&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/prakash-kantumutchu">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:k.prakashofficial@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://strikehike.com">strikehike.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://paypal.me/kpdagrt22">Buy me a drink</a>
@@ -38,13 +38,13 @@ By title I'm a Technical Product Manager at RVM CAD; in practice I own, lead and
 
 ## Cloud, Platform & Kubernetes Security Portfolio
 
-**Platform & Security Engineer** focused on zero-trust AWS, Go security services, production-oriented EKS GitOps, and Kubernetes supply-chain and runtime hardening. Public case studies with sources: **[thisiskp.in](https://thisiskp.in)**.
+**Lead Platform & Security Engineer** focused on zero-trust AWS, Go security services, production-oriented EKS GitOps, and Kubernetes supply-chain and runtime hardening. Public case studies with sources: **[thisiskp.in](https://thisiskp.in)**.
 
 | # | Project | Verified engineering proof |
 | --- | --- | --- |
 | 1 | **[aws-zero-trust-landing-zone-tf](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf)** | GitHub Actions OIDC plan/apply roles (no static keys); the plan role cannot write the Terraform state, and a permissions boundary denies 24 actions on CloudTrail, Config, GuardDuty, Security Hub, KMS keys, log groups and the audit bucket. A NAT-less two-AZ VPC with S3/STS/ECR endpoints, a rotating KMS CMK, and a multi-region CloudTrail / GuardDuty / AWS Config / Security Hub baseline. CI runs Gitleaks, `terraform fmt`/`validate`, TFLint, Checkov and `terraform test` (8/0, with fake credentials, so no AWS account); one-command teardown fails if any resource remains in state. |
-| 2 | **[mcp-oauth21-security-gateway](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)** | Go OAuth 2.1 + PKCE `S256` + RFC 8707 audience binding, Ed25519 JWTs, rotating SHA-256 refresh-token families that revoke on reuse, deny-overrides-allow tool policy, and AES-256-GCM envelope-encrypted append-only audit in PostgreSQL 16; no code is issued until a listed approver signs in. `go test -race` with real PostgreSQL 16 integration: 85.0%–100% statement coverage across the nine core app packages; distroless, non-root runtime. Release v0.2.0 (25 Dec 2026) ships binaries for Linux, macOS and Windows and an amd64/arm64 image, with signed build provenance. |
-| 3 | **[eks-gitops-platform-blueprint](https://github.com/kpdagrt22/eks-gitops-platform-blueprint)** | Terraform EKS `1.36` foundation with KMS envelope encryption and Pod Identity, Argo CD App-of-Apps, Cilium `1.20.6` (kube-proxy replacement), Karpenter, External Secrets Operator, a hardened gateway Helm chart on the gateway v0.2.0 image pinned by digest, and Prometheus/Loki/Alloy observability. CI lints and renders 10 charts; strict kubeconform reports 0 invalid across 353 resources, and Checkov passes Terraform 103/0 and rendered gateway 183/0. |
+| 2 | **[mcp-oauth21-security-gateway](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)** | Go OAuth 2.1 + PKCE `S256` + RFC 8707 audience binding, Ed25519 JWTs, rotating SHA-256 refresh-token families that revoke on reuse, deny-overrides-allow tool policy, and AES-256-GCM envelope-encrypted append-only audit in PostgreSQL 16; no code is issued until a listed approver signs in. `go test -race` with real PostgreSQL 16 integration: 85.0%–100% statement coverage across the nine core app packages; distroless, non-root runtime. Release v0.5.0 (27 Dec 2026) ships binaries for Linux, macOS and Windows and an amd64/arm64 image, with signed build provenance. |
+| 3 | **[eks-gitops-platform-blueprint](https://github.com/kpdagrt22/eks-gitops-platform-blueprint)** | Terraform EKS `1.36` foundation with KMS envelope encryption and Pod Identity, Argo CD App-of-Apps, Cilium `1.20.6` (kube-proxy replacement), Karpenter, External Secrets Operator, the gateway's published Helm chart, version 0.5.0, and Prometheus/Loki/Alloy observability. CI lints and renders 10 charts; strict kubeconform reports 0 invalid across 353 resources, and Checkov passes Terraform 103/0 and rendered gateway 183/0. |
 | 4 | **[k8s-runtime-supplychain-hardening](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)** | Syft SPDX SBOM → Trivy CRITICAL gates → keyless Cosign + Rekor verification (threshold 1); Kyverno `v1.20.0` CEL admission; gVisor `runsc` sandboxing; Falco modern-eBPF runtime rules; kube-bench EKS and Trivy Operator `eks-cis-1.4` benchmarks. Offline red-team harness: 10/10 checks passed in CI. A second CI job attacks a throwaway k3s cluster with gVisor: 13/13 live checks passed. |
 
 <sub>All four are public, CI-validated lab blueprints, not live production clusters; CI never runs `terraform apply`. Reproducible evidence is in each repository and its case study on thisiskp.in.</sub>
@@ -124,11 +124,11 @@ A research site that sets the US macro record beside the planetary sky, date by 
 
 ### RVM CAD systems
 
-<sub>Company-owned code, described as on <a href="https://thisiskp.in/projects">thisiskp.in/projects</a>. Figures from git, the GitHub API and CI logs, 15 Nov 2026 (Student app: 27 Dec 2026).</sub>
+<sub>Company-owned code, described as on <a href="https://thisiskp.in/projects">thisiskp.in/projects</a>. Figures from git, the GitHub API and CI logs, 15 Nov 2026 (Student app: 27 Dec 2026; BadaBhai: 31 Dec 2026).</sub>
 
 | System | Status | Measured |
 | --- | --- | --- |
-| **BadaBhai**: AI placement for skilled-trade workers; a Hinglish chat turns a worker with no résumé into a profile and a one-page trade résumé | live alpha | first commit mine; 869 of 1,812 merged PRs |
+| **BadaBhai**: AI placement for skilled-trade workers; a Hinglish chat turns a worker with no résumé into a profile and a one-page trade résumé | live alpha | first commit mine; 1,015 of 2,300 merged PRs |
 | **[Job Portal](https://jobs.rvmcad.org)**: industrial hiring for candidates, verified employers and RVM's placement team | live | 399 of 866 commits, the most of anyone |
 | **Scheduler**: operations for a four-branch CAD/CAM training institute, from admissions and fees to attendance, HR and inventory | live, internal | API routes 116 → 692 and backend tests 0 → 3,640 since Apr 2026 |
 | **Team RVM**: RVM CAD's employee self-service Android app, [live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) | live on Google Play | 31 green deploys since 16 Oct 2026 |
@@ -141,11 +141,11 @@ On all five I am owner, lead and architect (BadaBhai with a team of three; the S
 <br>
 
 **BadaBhai**
-- 1,217 of the 2,381 commits on its main branch are mine.
+- 1,419 of the 3,159 commits on its main branch are mine.
 - Organisation tenancy across 15 tables with no new column, no backfill and no API change.
 - An encrypted trace store for six AI call sites: the database rejects anything that isn't AES-256-GCM ciphertext, and erasing a worker removes their traces by construction.
 - A deterministic one-page résumé engine (56 of 56 fixture sheets fit one A4 page; 32 tests guard against invented facts), a relay that keeps workers' phone numbers off the employer path, and Gemini-first routing with Claude as fallback behind spend caps.
-- Continuous deployment with health gates (934 commits deployed since 18 Aug 2026) and most of the CI.
+- Continuous deployment with health gates (1,265 commits deployed from 18 Aug to 26 Dec 2026) and most of the CI.
 - Teammates built the profiling interview, the free-chat assistant, the chat evaluation harness, most of the Flutter worker app and the skills taxonomy. Live alpha: no revenue, retention or scale claims.
 
 **Job Portal**
@@ -319,7 +319,7 @@ Aviation taught me that an inspection only counts if it could have found the fau
 **Air India**&nbsp;·&nbsp;Aircraft Maintenance Engineer (DGCA Category A), Airbus A320 family&nbsp;·&nbsp;Feb 2019 – Jan 2024<br>
 **Boven Technologies**&nbsp;·&nbsp;AIML Engineer: Python and LLM-backed services for client applications&nbsp;·&nbsp;Jan 2024 – Aug 2025<br>
 **Futurense Technologies**&nbsp;·&nbsp;ML-Ops Trainer for working engineers and postgraduate cohorts&nbsp;·&nbsp;Aug 2025 – Apr 2026<br>
-**RVM CAD** (RVM Beyond Private Limited)&nbsp;·&nbsp;Technical Product Manager; owner, lead and architect of its five platforms&nbsp;·&nbsp;Apr 2026 – present
+**RVM CAD** (RVM Beyond Private Limited)&nbsp;·&nbsp;Lead Platform & Security Engineer; owner, lead and architect of its five platforms&nbsp;·&nbsp;Apr 2026 – present
 
 M.Tech, Cryogenics and Vacuum Technology, NIT Rourkela (2015–17)&nbsp;·&nbsp;B.Tech, Mechanical Engineering, JNTU Kakinada (2010–14)
 
