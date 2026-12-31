@@ -8,7 +8,7 @@
 
 Lead Platform & Security Engineer at RVM CAD, where I own, lead and architect five platforms, from server to product. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
 
-**[thisiskp.in](https://thisiskp.in)** (case studies)&nbsp;&nbsp;·&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/prakash-kantumutchu)&nbsp;&nbsp;·&nbsp;&nbsp;[Email](mailto:k.prakashofficial@gmail.com)&nbsp;&nbsp;·&nbsp;&nbsp;[Full portfolio](PORTFOLIO.md)
+**[thisiskp.in](https://thisiskp.in)** (case studies)&nbsp;&nbsp;·&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/prakash-kantumutchu)&nbsp;&nbsp;·&nbsp;&nbsp;[Full portfolio](PORTFOLIO.md)
 
 ## Main project: MCP OAuth 2.1 Security Gateway
 
