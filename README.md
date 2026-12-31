@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Prakash Kantumutchu (KP), Faridabad, Delhi NCR, India. Technical Product Manager at RVM CAD, where I own, lead and architect its five platforms. Also builds a public cloud, platform and Kubernetes security portfolio: zero-trust AWS in Terraform, Go security services for MCP, EKS GitOps, and Kubernetes supply-chain and runtime hardening. Roles: technical lead, backend and data, frontend, DevOps and infrastructure, cloud and Kubernetes security, AI guardrails, architecture, and product management. Former Air India A320 aircraft maintenance engineer. My rule: I verify, then ship.">
+  <img src="assets/hero-light.svg" width="100%" alt="Prakash Kantumutchu (KP), Faridabad, Delhi NCR, India. Lead Platform &amp; Security Engineer at RVM CAD, where I own, lead and architect its five platforms. Also builds a public cloud, platform and Kubernetes security portfolio: zero-trust AWS in Terraform, Go security services for MCP, EKS GitOps, and Kubernetes supply-chain and runtime hardening. Roles: technical lead, backend and data, frontend, DevOps and infrastructure, cloud and Kubernetes security, AI guardrails, architecture, and product management. Former Air India A320 aircraft maintenance engineer. My rule: I verify, then ship.">
 </picture>
 
 ### I build production platforms, and the guardrails that let AI touch them safely.
 
-Technical Product Manager at RVM CAD, where I own, lead and architect five platforms, from server to product. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
+Lead Platform & Security Engineer at RVM CAD, where I own, lead and architect five platforms, from server to product. Before software I signed off Airbus A320 maintenance at Air India, and I still don't ship what I haven't verified.
 
 **[thisiskp.in](https://thisiskp.in)** (case studies)&nbsp;&nbsp;·&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/prakash-kantumutchu)&nbsp;&nbsp;·&nbsp;&nbsp;[Email](mailto:k.prakashofficial@gmail.com)&nbsp;&nbsp;·&nbsp;&nbsp;[Full portfolio](PORTFOLIO.md)
 
@@ -14,7 +14,7 @@ Technical Product Manager at RVM CAD, where I own, lead and architect five platf
 
 **[mcp-oauth21-security-gateway](https://github.com/kpdagrt22/mcp-oauth21-security-gateway)** decides which AI agent may call which tool, with which arguments, and keeps an encrypted audit trail. Written in Go. A tested lab project, not ready for production.
 
-Latest release: [v0.2.0](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/releases/tag/v0.2.0) (25 Dec 2026), with prebuilt binaries for Linux, macOS and Windows and a container image.
+Latest release: [v0.5.0](https://github.com/kpdagrt22/mcp-oauth21-security-gateway/releases/tag/v0.5.0) (27 Dec 2026), with prebuilt binaries for Linux, macOS and Windows and a container image.
 
 Try it with Docker, in one command:
 
