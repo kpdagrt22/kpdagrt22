@@ -42,7 +42,7 @@ More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdag
 
 ## Also running
 
-- **RVM CAD:** the [Job Portal](https://jobs.rvmcad.org) (live), [Team RVM](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) (on Google Play), the Scheduler (internal) and BadaBhai (live alpha)
+- **RVM CAD:** the [Job Portal](https://jobs.rvmcad.org) (live), [Team RVM](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) and the [Student app](https://play.google.com/store/apps/details?id=com.rvm.rvmstudent) (both on Google Play), the Scheduler (internal) and BadaBhai (live alpha)
 - **[strikehike.com](https://strikehike.com):** built and run solo, from DNS to frontend ([source](https://github.com/kpdagrt22/strikehike-monorepo))
 - **Security blueprints:** [zero-trust AWS](https://github.com/kpdagrt22/aws-zero-trust-landing-zone-tf), [EKS GitOps](https://github.com/kpdagrt22/eks-gitops-platform-blueprint) and [Kubernetes supply-chain hardening](https://github.com/kpdagrt22/k8s-runtime-supplychain-hardening)
 

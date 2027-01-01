@@ -30,7 +30,7 @@ I'm Lead Platform & Security Engineer at RVM CAD, where I own, lead and architec
   <sub>Live ranking via <a href="https://gitranks.com/profile/kpdagrt22">GitRanks</a> · updates automatically</sub>
 </p>
 
-- **Five platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal), Team RVM ([live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam)) and the Student app (website live; Google Play release in progress).
+- **Five platforms at RVM CAD, owned, led and architected by me:** BadaBhai (live alpha), the Job Portal (live), the Scheduler (live, internal), Team RVM ([live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam)) and the Student app ([live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmstudent); website live).
 - **Guardrails before AI touches data:** read-only MCP connectors with bound identities and logged calls, an encrypted AI trace store, and model routing that falls back and caps spend.
 - **Solo, end to end, in public:** [strikehike.com](https://strikehike.com) ships from a [public repository](https://github.com/kpdagrt22/strikehike-monorepo) on every push to `main`, tests first.
 
@@ -124,7 +124,7 @@ A research site that sets the US macro record beside the planetary sky, date by 
 
 ### RVM CAD systems
 
-<sub>Company-owned code, described as on <a href="https://thisiskp.in/projects">thisiskp.in/projects</a>. Figures from git, the GitHub API and CI logs, 15 Nov 2026 (Student app: 27 Dec 2026; BadaBhai: 31 Dec 2026).</sub>
+<sub>Company-owned code, described as on <a href="https://thisiskp.in/projects">thisiskp.in/projects</a>. Figures from git, the GitHub API and CI logs, 15 Nov 2026 (BadaBhai: 31 Dec 2026; Student app: 1 Jan 2027).</sub>
 
 | System | Status | Measured |
 | --- | --- | --- |
@@ -132,7 +132,7 @@ A research site that sets the US macro record beside the planetary sky, date by 
 | **[Job Portal](https://jobs.rvmcad.org)**: industrial hiring for candidates, verified employers and RVM's placement team | live | 399 of 866 commits, the most of anyone |
 | **Scheduler**: operations for a four-branch CAD/CAM training institute, from admissions and fees to attendance, HR and inventory | live, internal | API routes 116 → 692 and backend tests 0 → 3,640 since Apr 2026 |
 | **Team RVM**: RVM CAD's employee self-service Android app, [live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) | live on Google Play | 31 green deploys since 16 Oct 2026 |
-| **Student app**: RVM CAD's app for its own students; one Student API behind a website at [app.rvmcad.org](https://app.rvmcad.org) (English and Hindi) and a Flutter phone app | website live; Google Play release in progress | 131 of the Student API's 132 commits; a contract of 189 operations |
+| **Student app**: RVM CAD's app for the students enrolled at its centres, [live on Google Play](https://play.google.com/store/apps/details?id=com.rvm.rvmstudent); one Student API behind it and a website at [app.rvmcad.org](https://app.rvmcad.org) (English and Hindi) | live on Google Play; website live | 160 of the Student API's 163 commits; 332 of the app's 653 commits, the most of anyone |
 
 On all five I am owner, lead and architect (BadaBhai with a team of three; the Scheduler since April 2026).
 
@@ -169,10 +169,10 @@ On all five I am owner, lead and architect (BadaBhai with a team of three; the S
 - Our mobile developer builds the Flutter app against my contract. The app is live on Google Play as [RVM Team](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) under RVM Beyond Private Limited (listing updated 21 Dec 2026). Push notifications are built and write to the log until the company's push-notification project is set up.
 
 **Student app**
-- The Student API lives inside the Scheduler's backend: 131 of its 132 commits are mine, including the first (14 Nov 2026).
-- Contract-first: a published OpenAPI 3.1 contract (RVM Student API 0.69.0, 164 paths, 189 operations) that the phone app and the website are built against.
-- Jobs with one-tap apply, a community with block and report, learning videos and interview packs, and fees by UPI or Razorpay.
-- Our mobile developer builds the Flutter app, and the website is shared work. The phone app's Google Play release is in progress; no user numbers are claimed.
+- I own and lead it, and I built the Student API and its integration with the Scheduler: the API lives inside the Scheduler's backend, and 160 of its 163 commits are mine, including the first (14 Nov 2026).
+- Contract-first: a published OpenAPI 3.1 contract (RVM Student API 0.73.0, 172 paths, 198 operations) that the phone app and the website are built against.
+- Live on Google Play as [RVM Beyond](https://play.google.com/store/apps/details?id=com.rvm.rvmstudent) under RVM Beyond Private Limited (listing updated 1 Jan 2027), for students enrolled at RVM CAD's centres: the course fee schedule and receipts, with a UPI payment screenshot sent to the centre for checking; a call about class timing on request; timetable, attendance and centre notices; class recordings and placement updates once the centre opens them; complaints and their replies; and the RVM CAD community. It sells no digital items.
+- I am the largest contributor to the app's own code, 332 of its 653 commits. The Flutter app is built with our mobile developer, and the website is shared work. No user, download or rating numbers are claimed.
 
 </details>
 
@@ -325,8 +325,8 @@ M.Tech, Cryogenics and Vacuum Technology, NIT Rourkela (2015–17)&nbsp;·&nbsp;
 
 ## Now and next
 
-<sub>AS OF 22 DEC 2026</sub><br>
-**Now:** Team RVM is live on Google Play as [RVM Team](https://play.google.com/store/apps/details?id=com.rvm.rvmteam) under RVM Beyond Private Limited (listing updated 21 Dec 2026).
+<sub>AS OF 1 JAN 2027</sub><br>
+**Now:** The RVM Student app is live on Google Play as [RVM Beyond](https://play.google.com/store/apps/details?id=com.rvm.rvmstudent) under RVM Beyond Private Limited (listing updated 1 Jan 2027), with its website, [app.rvmcad.org](https://app.rvmcad.org), live in English and Hindi.
 
 <sub>AS OF 14 NOV 2026</sub><br>
 **Next:** Kubernetes certification (in training; [upstream docs PR #142729](https://github.com/kubernetes/kubernetes/pull/142729)), a Terraform certification and in-house GPU inference (planned). Intentions, not experience.
