@@ -36,6 +36,7 @@ New contributors are welcome: see the [good first issues](https://github.com/kpd
 - **Home Assistant:** [the Whirlpool setup form keeps what you typed after an error](https://github.com/home-assistant/core/pull/200125)
 - **SigNoz:** co-author of a merged fix in its MCP server. Documentation sections are no longer cut off at code comments ([1](https://github.com/SigNoz/signoz-mcp-server/pull/584))
 - **pandas:** [`json_normalize` no longer fails on a null partway along `record_path`](https://github.com/pandas-dev/pandas/pull/73089)
+- **Supabase C# client:** [filter columns named like a request option, such as `limit`, are quoted](https://github.com/supabase/supabase-csharp/pull/1234) so PostgREST no longer reads them as the option
 - **Kubernetes and Supabase:** documentation fixes ([1](https://github.com/kubernetes/kubernetes/pull/142729), [2](https://github.com/supabase/supabase/pull/54855))
 
 More are [in review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Akpdagrt22+is%3Apublic+-user%3Akpdagrt22).
