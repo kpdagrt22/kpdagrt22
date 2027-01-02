@@ -243,9 +243,10 @@ Aviation taught me that an inspection only counts if it could have found the fau
 
 ### Upstream contributions
 
-**21** merged in eleven repositories (Prometheus, Prometheus community Helm charts, Kubernetes, llama.cpp, Traefik, Supabase, the Supabase C# client, Dex, zot, Home Assistant, pandas) · **36** in review across 26 projects <sub>(status checked 2 Jan 2027)</sub>
+**22** merged in eleven repositories (Prometheus, Prometheus community Helm charts, Kubernetes, llama.cpp, Traefik, Supabase, the Supabase C# client, Dex, zot, Home Assistant, pandas) · **35** in review across 25 projects <sub>(status checked 3 Jan 2027)</sub>
 
 **Merged**
+- [ggml-org/llama.cpp#36086](https://github.com/ggml-org/llama.cpp/pull/36086): the Jinja `format` filter fills printf-style fields such as `%s` and `%.1f` (January 2027).
 - [supabase/supabase-csharp#1234](https://github.com/supabase/supabase-csharp/pull/1234): the C# client quotes filter columns named like a request option, such as `limit`, which PostgREST otherwise read as the option (January 2027).
 - [prometheus-community/helm-charts#7778](https://github.com/prometheus-community/helm-charts/pull/7778): kube-prometheus-stack renders the operator's documented `additionalPorts` and `scrapeTimeout` values, which no template used (December 2026).
 - [pandas-dev/pandas#73089](https://github.com/pandas-dev/pandas/pull/73089): `json_normalize` no longer raises `TypeError` on a null partway along `record_path` (December 2026).
@@ -269,7 +270,7 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - [kubernetes/kubernetes#142729](https://github.com/kubernetes/kubernetes/pull/142729): cloud-provider docs on when `HasClusterID` is checked and what it gates (October 2026).
 
 <details>
-<summary><b>36 in review</b> <sub>(opened 8-28 Dec 2026; listed until each is merged or closed)</sub></summary>
+<summary><b>35 in review</b> <sub>(opened 8-28 Dec 2026; listed until each is merged or closed)</sub></summary>
 <br>
 
 - **Prometheus:**
@@ -307,7 +308,6 @@ Aviation taught me that an inspection only counts if it could have found the fau
 - **Zscaler ZIA Terraform provider:** [zscaler/terraform-provider-zia#639](https://github.com/zscaler/terraform-provider-zia/pull/639): `capture_pcap` is sent for firewall DNS and IPS rules, so an update no longer turns packet capture off (opened 26 Dec 2026).
 - **Argo Workflows:** [argoproj/argo-workflows#18289](https://github.com/argoproj/argo-workflows/pull/18289): HTTP templates time out after 30 seconds by default (opened 27 Dec 2026).
 - **Flux:** [fluxcd/pkg#1418](https://github.com/fluxcd/pkg/pull/1418): submodule updates send the repository's credentials only to its own origin, not to every host in `.gitmodules` (opened 27 Dec 2026).
-- **llama.cpp:** [ggml-org/llama.cpp#36086](https://github.com/ggml-org/llama.cpp/pull/36086): the Jinja `format` filter fills printf-style fields such as `%s` and `%.1f` (opened 27 Dec 2026).
 - **Pomerium:** [pomerium/pomerium#7270](https://github.com/pomerium/pomerium/pull/7270): the disconnect and refresh endpoints of the MCP routes page require login, like the page itself (opened 27 Dec 2026).
 - **Google Cloud Terraform provider:** [GoogleCloudPlatform/magic-modules#21270](https://github.com/GoogleCloudPlatform/magic-modules/pull/21270): a Cloud SQL instance stops planning to remove an empty `psc_config` after Private Service Connect was turned off (opened 28 Dec 2026).
 - **Traefik:** [traefik/traefik#14701](https://github.com/traefik/traefik/pull/14701): the metrics reference lists the names Traefik really sends to Datadog, StatsD and InfluxDB2 (opened 28 Dec 2026).
@@ -379,7 +379,7 @@ From git, the GitHub API and CI logs, read-only: the headline numbers and upstre
 - **7,129 commits:** default-branch commits in every repository I own or belong to, 29 Dec 2025 – 29 Dec 2026, across 41 repositories: `gh api "repos/<owner>/<repo>/commits?sha=<default>&author=kpdagrt22&since=2025-12-29T00:00:00Z&per_page=1"`, reading the last page from the Link header, plus commits from my unlinked e-mail addresses. Forks, automated `profile-intel` commits in `kpdagrt22` and personal snapshot copies of company repositories are excluded; merge commits count.
 - **3,130 merged pull requests:** `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22"`, all repositories, including merged upstream ones.
 - **12,912 contributions in the last year:** the number on my GitHub profile, which counts private-repository contributions without showing them; `contributionsCollection { contributionCalendar { totalContributions } }` in the GraphQL API, read 29 Dec 2026.
-- **Upstream, 21 merged and 36 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 2 Jan 2027. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (2 Jan 2027). In review: the 36 I opened from 8 to 28 Dec 2026 that were still open on 2 Jan 2027; two older open pull requests from October 2026 are not listed. Not counted: a SigNoz fix of mine that a maintainer merged on 29 Dec 2026 inside their own pull request, [SigNoz/signoz-mcp-server#584](https://github.com/SigNoz/signoz-mcp-server/pull/584), with me as co-author.
+- **Upstream, 22 merged and 35 in review:** pull requests I authored outside my own account and the organisations I work for, status checked 3 Jan 2027. Merged: `gh api -X GET search/issues -f q="is:pr is:merged author:kpdagrt22 -user:kpdagrt22 -org:<each of those organisations>"` (3 Jan 2027). In review: the 35 I opened from 8 to 28 Dec 2026 that were still open on 3 Jan 2027; two older open pull requests from October 2026 are not listed. Not counted: a SigNoz fix of mine that a maintainer merged on 29 Dec 2026 inside their own pull request, [SigNoz/signoz-mcp-server#584](https://github.com/SigNoz/signoz-mcp-server/pull/584), with me as co-author.
 - **5 deployed systems whose first commit is mine:** BadaBhai, Team RVM, a client system, strikehike-monorepo and thisiskp. The root commit of each (`git rev-list --max-parents=0`) is mine, and each has a successful production deployment and answered on its live address on 24 Dec 2026.
 - **53% of commits change a test:** 2,119 of my 3,985 non-merge commits on the default branch across 20 product repositories touch a test file, all history (BadaBhai counted from 26 Jun 2026): `git log --no-merges --name-only`, with test paths such as `tests/`, `__tests__/`, `spec/`, `e2e/`, `*.test.*`, `*.spec.*`, `test_*.py` and `*_test.go`.
 - **The Scheduler before and after:** the committed tree at the parent of my first commit in each repository (30 Apr 2026) against `main` on 15 Nov 2026, with `git ls-tree` and `git grep`: route registrations, routed page modules, timestamped SQL migrations; test totals from CI on `main` that day.
